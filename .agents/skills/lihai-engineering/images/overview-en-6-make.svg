@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="850" viewBox="0 0 1100 850">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1090" viewBox="0 0 1100 1090">
 <style>:root{color-scheme:light dark;--bg:light-dark(#fff,#111614);--ink:light-dark(#12201b,#eef4f1);--dim:light-dark(#4b5a54,#a9b8b1);--soft:light-dark(#f1f5f3,#1a211e);--line:light-dark(#d5dfda,#33403b);
 --ag:light-dark(#d3e8de,#24483c);--agi:light-dark(#123a2e,#dcefe6);--you:light-dark(#d6e4f5,#26405a);--youi:light-dark(#14304d,#dde9f8)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -51,8 +51,8 @@ section h3{margin-block-start:30px;border:0;padding:0}
 footer{color:var(--dim);font-size:15px}
 
 .soft{background:var(--soft)}</style>
-<foreignObject x="0" y="0" width="1100" height="850">
-<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="en" dir="ltr" style="height:850px">
+<foreignObject x="0" y="0" width="1100" height="1090">
+<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="en" dir="ltr" style="height:1090px">
 <section><h2>The make commands</h2>
 <p class="lead">The same commands in every project, as far as they apply to it. They are the CI: everything needed to build and check.</p>
 <div class="three"><div class="bx"><b>Run</b><bdi>up</bdi> starts everything<br/><bdi>health</bdi> what is up<br/><bdi>logs-SERVICE</bdi> one service's logs<br/><bdi>stop</bdi> stops</div><div class="bx"><b>Check the code</b><bdi>lint</bdi> mistakes and style<br/><bdi>secret-scan</bdi> no secret in the code<br/><bdi>build</bdi> builds everything</div><div class="bx"><b>Tests</b><bdi>test-SERVICE</bdi> one service<br/><bdi>test-feature</bdi> one feature<br/><bdi>test-system</bdi> the full system, with UI<br/><bdi>test-sanity</bdi> against Google or Facebook<br/><bdi>test</bdi> all the tests</div></div>
@@ -63,6 +63,9 @@ footer{color:var(--dim);font-size:15px}
 <div class="three"><div class="bx a"><b><bdi>stop</bdi> and <bdi>clean</bdi></b>don't delete data. If a project already does it differently, that's fine</div><div class="bx a"><b><bdi>docker compose down -v</bdi></b>deletes only the project's own volumes</div><div class="bx y"><b>Other projects</b>no command may touch their containers or data</div></div>
 <h3>What a container looks like</h3>
 <div class="three"><div class="bx a"><b>A fixed version</b>no <bdi>latest</bdi> tag, which changes by itself</div><div class="bx a"><b>health check</b>an automatic check that the container works</div><div class="bx a"><b>No root</b>runs without admin permissions, where possible</div></div>
+<h3>Something you will want again, like demo screenshots</h3>
+<div class="five"><div class="bx a"><b>1. Recognizes</b>that you will want it again, without waiting to be asked</div><div class="bx a"><b>2. A script</b>one <bdi>make</bdi> command, and all the settings fixed</div><div class="bx a"><b>3. A guide</b>an MD file in the docs, next to the results</div><div class="bx a"><b>4. A link</b>a line in <bdi>AGENTS.md</bdi></div><div class="bx a"><b>5. Improves</b>the script and the guide, when there is a better way</div></div>
+<p class="cap">For example <bdi>make screenshots</bdi>: the same screens, order, size and data every time. The project already has such a command? It is used.</p>
 </section>
 </div>
 </foreignObject>

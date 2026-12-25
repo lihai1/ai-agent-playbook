@@ -87,7 +87,7 @@ footer{color:var(--dim);font-size:15px}
 <section><h2>What the agent reads</h2>
 <p class="lead">One skill. The core is always read, and it points only to the file the work needs.</p>
 <div class="dia"><div class="bx a"><b>The core: <bdi>SKILL.md</bdi></b>approvals, spec, tasks and bugs, request boundaries, safety and reporting</div><i>↓</i>
-<div class="four"><div class="bx"><b>Planning</b><bdi>planning.md</bdi><br>a plan, choosing technology</div><div class="bx"><b>Building</b><bdi>building.md</bdi><br>writing code</div><div class="bx"><b>UI</b><bdi>ui.md</bdi><br>building and changing a screen</div><div class="bx"><b>Tests</b><bdi>testing.md</bdi><br>what to test and how</div><div class="bx"><b>Debugging</b><bdi>debugging.md</bdi><br>bugs and looking for bugs</div><div class="bx"><b>DevOps</b><bdi>devops.md</bdi><br>running, make, Docker, keys</div><div class="bx"><b>Upkeep</b><bdi>upkeep.md</bdi><br>changing a rule, <bdi>AGENTS.md</bdi></div></div></div></section>
+<div class="four"><div class="bx"><b>Planning</b><bdi>planning.md</bdi><br>a plan, choosing technology</div><div class="bx"><b>Building</b><bdi>building.md</bdi><br>writing code, and things made again</div><div class="bx"><b>UI</b><bdi>ui.md</bdi><br>building and changing a screen</div><div class="bx"><b>Tests</b><bdi>testing.md</bdi><br>what to test and how</div><div class="bx"><b>Debugging</b><bdi>debugging.md</bdi><br>bugs and looking for bugs</div><div class="bx"><b>DevOps</b><bdi>devops.md</bdi><br>running, make, Docker, keys</div><div class="bx"><b>Upkeep</b><bdi>upkeep.md</bdi><br>changing a rule, <bdi>AGENTS.md</bdi></div></div></div></section>
 
 <section><h2>What doesn't happen without your yes</h2>
 <ul class="yes">
@@ -143,6 +143,9 @@ footer{color:var(--dim);font-size:15px}
 <div class="three"><div class="bx a"><b><bdi>stop</bdi> and <bdi>clean</bdi></b>don't delete data. If a project already does it differently, that's fine</div><div class="bx a"><b><bdi>docker compose down -v</bdi></b>deletes only the project's own volumes</div><div class="bx y"><b>Other projects</b>no command may touch their containers or data</div></div>
 <h3>What a container looks like</h3>
 <div class="three"><div class="bx a"><b>A fixed version</b>no <bdi>latest</bdi> tag, which changes by itself</div><div class="bx a"><b>health check</b>an automatic check that the container works</div><div class="bx a"><b>No root</b>runs without admin permissions, where possible</div></div>
+<h3>Something you will want again, like demo screenshots</h3>
+<div class="five"><div class="bx a"><b>1. Recognizes</b>that you will want it again, without waiting to be asked</div><div class="bx a"><b>2. A script</b>one <bdi>make</bdi> command, and all the settings fixed</div><div class="bx a"><b>3. A guide</b>an MD file in the docs, next to the results</div><div class="bx a"><b>4. A link</b>a line in <bdi>AGENTS.md</bdi></div><div class="bx a"><b>5. Improves</b>the script and the guide, when there is a better way</div></div>
+<p class="cap">For example <bdi>make screenshots</bdi>: the same screens, order, size and data every time. The project already has such a command? It is used.</p>
 </section>
 
 <section><h2>Looking for bugs</h2>
@@ -162,6 +165,7 @@ footer{color:var(--dim);font-size:15px}
 <div class="three"><div class="bx a"><b>True for all projects</b>goes into the skill, after your yes</div><div class="bx a"><b>Only for this project</b>goes into its <bdi>AGENTS.md</bdi>, and the agent shows you the line</div><div class="bx y"><b>Not clear</b>the agent asks you</div></div></div>
 <h3>A new rule in the skill</h3>
 <div class="four"><div class="bx a"><b>1. The agent suggests</b>one line</div><div class="bx y"><b>2. You say yes</b>and only then something changes</div><div class="bx a"><b>3. Everything updates together</b>the rule, this page in Hebrew and in English, and the pictures</div><div class="bx a"><b>4. The agent shows</b>only what changed, with a translation</div></div>
+<p class="cap">One script builds the pictures, and checks that both languages have the same structure.</p>
 <h3><bdi>AGENTS.md</bdi> of a project</h3>
 <div class="four"><div class="bx"><b>Written from the code</b>only what is really in it</div><div class="bx"><b>Stands on its own</b>works without the skill too, and doesn't mention it</div><div class="bx"><b>Learns from the work</b>A more efficient way was found after long work? It is written there</div><div class="bx"><b>A copy of the rules</b>in <bdi>docs/agent/rules/</bdi>. When the skill is loaded, it is skipped</div></div>
 <p class="cap">In <bdi>AGENTS.md</bdi> too, you see every new line, and the commit waits for your approval. You asked about several projects? The agent first reads the file of each one.</p>

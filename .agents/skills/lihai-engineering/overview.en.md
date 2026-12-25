@@ -12,7 +12,7 @@ These are pictures of the page [`overview.en.html`](overview.en.html), so it can
 
 ![The tests: what an integration test checks, the order of work and what happens in every run](images/overview-en-5-tests.svg)
 
-![The make commands: run, check the code, tests, what may be deleted and what a container looks like](images/overview-en-6-make.svg)
+![The make commands: run, check the code, tests, what may be deleted, what a container looks like and what is done with things made again and again](images/overview-en-6-make.svg)
 
 ![Looking for bugs: what happens in order, and when you are asked](images/overview-en-7-bugs.svg)
 

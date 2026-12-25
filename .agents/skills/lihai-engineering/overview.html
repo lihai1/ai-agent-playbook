@@ -87,7 +87,7 @@ footer{color:var(--dim);font-size:15px}
 <section><h2>מה הסוכן קורא</h2>
 <p class="lead">סקיל אחד. הליבה נקראת תמיד, והיא מפנה רק לקובץ שהעבודה צריכה.</p>
 <div class="dia"><div class="bx a"><b>הליבה: <bdi>SKILL.md</bdi></b>אישורים, spec, משימות ובאגים, גבולות הבקשה, בטיחות ודיווח</div><i>↓</i>
-<div class="four"><div class="bx"><b>תכנון</b><bdi>planning.md</bdi><br>תוכנית ובחירת טכנולוגיה</div><div class="bx"><b>בנייה</b><bdi>building.md</bdi><br>כתיבת קוד</div><div class="bx"><b>UI</b><bdi>ui.md</bdi><br>בנייה ושינוי של מסך</div><div class="bx"><b>טסטים</b><bdi>testing.md</bdi><br>מה בודקים ואיך</div><div class="bx"><b>דיבאג</b><bdi>debugging.md</bdi><br>באגים וחיפוש באגים</div><div class="bx"><b>DevOps</b><bdi>devops.md</bdi><br>הרצה, make, Docker, מפתחות</div><div class="bx"><b>תחזוקה</b><bdi>upkeep.md</bdi><br>שינוי כלל, <bdi>AGENTS.md</bdi></div></div></div></section>
+<div class="four"><div class="bx"><b>תכנון</b><bdi>planning.md</bdi><br>תוכנית ובחירת טכנולוגיה</div><div class="bx"><b>בנייה</b><bdi>building.md</bdi><br>כתיבת קוד, ודברים שחוזרים</div><div class="bx"><b>UI</b><bdi>ui.md</bdi><br>בנייה ושינוי של מסך</div><div class="bx"><b>טסטים</b><bdi>testing.md</bdi><br>מה בודקים ואיך</div><div class="bx"><b>דיבאג</b><bdi>debugging.md</bdi><br>באגים וחיפוש באגים</div><div class="bx"><b>DevOps</b><bdi>devops.md</bdi><br>הרצה, make, Docker, מפתחות</div><div class="bx"><b>תחזוקה</b><bdi>upkeep.md</bdi><br>שינוי כלל, <bdi>AGENTS.md</bdi></div></div></div></section>
 
 <section><h2>מה לא קורה בלי כן שלך</h2>
 <ul class="yes">
@@ -143,6 +143,9 @@ footer{color:var(--dim);font-size:15px}
 <div class="three"><div class="bx a"><b><bdi>stop</bdi> ו-<bdi>clean</bdi></b>לא מוחקות נתונים. אם בפרויקט זה כבר אחרת, זה בסדר</div><div class="bx a"><b><bdi>docker compose down -v</bdi></b>מוחק רק את הווליומים של הפרויקט עצמו</div><div class="bx y"><b>פרויקטים אחרים</b>אסור לשום פקודה לגעת בקונטיינרים או בנתונים שלהם</div></div>
 <h3>איך נראה קונטיינר</h3>
 <div class="three"><div class="bx a"><b>גרסה קבועה</b>בלי התגית <bdi>latest</bdi>, שמשתנה לבד</div><div class="bx a"><b>health check</b>בדיקה אוטומטית שהקונטיינר תקין</div><div class="bx a"><b>בלי root</b>רץ בלי הרשאות מנהל, כשאפשר</div></div>
+<h3>משהו שתרצה שוב, כמו צילומי מסך לדמו</h3>
+<div class="five"><div class="bx a"><b>1. מזהה</b>שתרצה את זה שוב, בלי לחכות שתבקש</div><div class="bx a"><b>2. סקריפט</b>פקודת <bdi>make</bdi> אחת, וכל ההגדרות קבועות</div><div class="bx a"><b>3. מדריך</b>קובץ MD במסמכים, ליד התוצאות</div><div class="bx a"><b>4. קישור</b>שורה ב-<bdi>AGENTS.md</bdi></div><div class="bx a"><b>5. משפר</b>את הסקריפט והמדריך, כשיש דרך טובה יותר</div></div>
+<p class="cap">למשל <bdi>make screenshots</bdi>: אותם מסכים, אותו סדר, אותו גודל ואותם נתונים בכל פעם. בפרויקט כבר יש פקודה כזאת? משתמשים בה.</p>
 </section>
 
 <section><h2>חיפוש באגים</h2>
@@ -162,6 +165,7 @@ footer{color:var(--dim);font-size:15px}
 <div class="three"><div class="bx a"><b>נכונה לכל הפרויקטים</b>נכנסת לסקיל, אחרי כן שלך</div><div class="bx a"><b>רק לפרויקט הזה</b>נכנסת ל-<bdi>AGENTS.md</bdi> שלו, והסוכן מראה לך את השורה</div><div class="bx y"><b>לא ברור</b>הסוכן שואל אותך</div></div></div>
 <h3>כלל חדש בסקיל</h3>
 <div class="four"><div class="bx a"><b>1. הסוכן מציע</b>שורה אחת</div><div class="bx y"><b>2. אתה אומר כן</b>ורק אז משהו משתנה</div><div class="bx a"><b>3. הכל מתעדכן יחד</b>הכלל, הדף הזה בעברית ובאנגלית, והתמונות</div><div class="bx a"><b>4. הסוכן מראה</b>רק את מה שהשתנה, עם תרגום</div></div>
+<p class="cap">סקריפט אחד בונה את התמונות, ובודק ששתי השפות באותו מבנה.</p>
 <h3><bdi>AGENTS.md</bdi> של פרויקט</h3>
 <div class="four"><div class="bx"><b>נכתב מהקוד</b>רק מה שבאמת נמצא בו</div><div class="bx"><b>עומד לבד</b>עובד גם בלי הסקיל, ולא מזכיר אותו</div><div class="bx"><b>לומד מהעבודה</b>נמצאה דרך יעילה יותר אחרי עבודה ארוכה? היא נרשמת בו</div><div class="bx"><b>עותק של הכללים</b>ב-<bdi>docs/agent/rules/</bdi>. כשהסקיל טעון, מדלגים עליו</div></div>
 <p class="cap">גם ב-<bdi>AGENTS.md</bdi> אתה רואה כל שורה חדשה, והקומיט מחכה לאישור שלך. שאלת על כמה פרויקטים? הסוכן קורא קודם את הקובץ של כל אחד.</p>
