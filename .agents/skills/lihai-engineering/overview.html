@@ -62,7 +62,7 @@ footer{color:var(--dim);font-size:15px}
 <div class="bx y"><b>1. אתה מבקש</b>משהו</div><i>↓</i>
 <div class="bx a"><b>2. הסוכן מביא אפשרויות</b>מה כל אחת עולה, והמלצה</div><i>↓</i>
 <div class="bx y"><b>3. אתה בוחר</b></div><i>↓</i>
-<div class="bx a"><b>4. הסוכן מכין תוכנית</b>עם תרשימים וטסטים, ושומר אותה במסמכי הפרויקט</div><i>↓</i>
+<div class="bx a"><b>4. הסוכן כותב spec ותוכנית</b>עם תרשימים, מסמכים וטסטים</div><i>↓</i>
 <div class="bx y"><b>5. אתה מאשר להתחיל</b></div>
 </div></div>
 <i>←</i>
@@ -82,11 +82,11 @@ footer{color:var(--dim);font-size:15px}
 </div></div>
 </div>
 <p class="cap">כחול זה אתה, ירוק זה הסוכן.</p>
-<p class="note">משימה קטנה מדלגת על התהליך. גם אז אין קומיט בלי תשובה שלך.</p></header>
+<p class="note">משימה קטנה מדלגת על התהליך, ואם היא משנה את מה שכתוב במסמכים, הם מתעדכנים איתה. גם אז אין קומיט בלי תשובה שלך.</p></header>
 
 <section><h2>מה הסוכן קורא</h2>
-<p class="lead">סקיל אחד. הליבה נקראת תמיד, והיא מפנה רק לקובץ שהעבודה צריכה. בדיבאג זה בערך חצי ממה שנטען קודם.</p>
-<div class="dia"><div class="bx a"><b>הליבה: <bdi>SKILL.md</bdi></b>אישורים, גבולות הבקשה, בטיחות ודיווח</div><i>↓</i>
+<p class="lead">סקיל אחד. הליבה נקראת תמיד, והיא מפנה רק לקובץ שהעבודה צריכה.</p>
+<div class="dia"><div class="bx a"><b>הליבה: <bdi>SKILL.md</bdi></b>אישורים, spec, משימות ובאגים, גבולות הבקשה, בטיחות ודיווח</div><i>↓</i>
 <div class="four"><div class="bx"><b>תכנון</b><bdi>planning.md</bdi><br>תוכנית ובחירת טכנולוגיה</div><div class="bx"><b>בנייה</b><bdi>building.md</bdi><br>כתיבת קוד</div><div class="bx"><b>UI</b><bdi>ui.md</bdi><br>בנייה ושינוי של מסך</div><div class="bx"><b>טסטים</b><bdi>testing.md</bdi><br>מה בודקים ואיך</div><div class="bx"><b>דיבאג</b><bdi>debugging.md</bdi><br>באגים וחיפוש באגים</div><div class="bx"><b>DevOps</b><bdi>devops.md</bdi><br>הרצה, make, Docker, מפתחות</div><div class="bx"><b>תחזוקה</b><bdi>upkeep.md</bdi><br>שינוי כלל, <bdi>AGENTS.md</bdi></div></div></div></section>
 
 <section><h2>מה לא קורה בלי כן שלך</h2>
@@ -99,6 +99,18 @@ footer{color:var(--dim);font-size:15px}
 <li><b>עבודה של יותר מכמה דקות</b><span>עם הערכת זמן</span></li>
 <li><b>עצירה של פרויקט אחר שרץ</b><span>או הרצה של שני פרויקטים יחד</span></li>
 </ul></section>
+
+<section><h2>קודם כותבים, אחר כך בונים</h2>
+<p class="lead">כל עבודה היא spec driven: קודם spec, מסמך שאומר מה בונים, ורק אחריו הקוד. גם בפרויקט חדש, וגם במשימה שרק הגיעה.</p>
+<h3>הסדר</h3>
+<div class="five"><div class="bx a"><b>1. קורא</b>את המשימות והבאגים הפתוחים</div><div class="bx a"><b>2. כותב spec</b>עם תרשימים ומסמכים. אין spec? הוא נכתב קודם</div><div class="bx y"><b>3. אתה מאשר</b></div><div class="bx a"><b>4. בונה</b>כל הקוד, ואחריו הטסטים</div><div class="bx a"><b>5. מעדכן</b>את המסמכים, המשימות והבאגים</div></div>
+<h3>המסמכים של הפרויקט</h3>
+<div class="four"><div class="bx"><b><bdi>REQUIREMENTS.md</bdi></b>מה המערכת צריכה לעשות</div><div class="bx"><b><bdi>FLOWS.md</bdi></b>התהליכים, עם תרשימים</div><div class="bx"><b><bdi>ARCHITECTURE.md</bdi></b>איך המערכת בנויה</div><div class="bx"><b><bdi>ADR-001-name.md</bdi></b>החלטה גדולה אחת, והסיבה לה</div></div>
+<p class="cap">אלה לפרויקט בלי מסמכים. פרויקט שכבר יש לו ממשיך במבנה שלו, ומוסיפים רק מה שחסר.</p>
+<h3>ה-backlog: משימות ובאגים, כל אחד בקובץ שלו</h3>
+<div class="two w"><div class="bx"><b><bdi>docs/backlog/tasks.md</bdi></b>משימות שנדחו או שעלו בדרך</div><div class="bx"><b><bdi>docs/backlog/bugs.md</bdi></b>באגים שנמצאו</div></div>
+<p class="cap">לכל פריט יש מזהה, מה זה ומה לעשות, לפי דחיפות. פריט שנגמר עובר ל-Done. בפרויקט כבר יש רשימה? ממשיכים איתה.</p>
+</section>
 
 <section><h2>הטסטים</h2>
 <p class="lead">טסט אינטגרציה בודק שירות שלם דרך הממשק האמיתי שלו: כל הקלטים מול התוצאות הצפויות. זה חשוב יותר מכל יוניט טסט. התוכנית שאתה מאשר מראה מראש אילו טסטים יהיו, בציור כמו אלה.</p>
@@ -136,11 +148,23 @@ footer{color:var(--dim);font-size:15px}
 <section><h2>חיפוש באגים</h2>
 <p class="lead">ביקשת למצוא באגים, בלי לכוון לבאג מסוים. בדרך כלל הסוכן רק מוצא ומדווח, ושום דבר לא מתוקן עד שאתה בוחר.</p>
 <h3>מה קורה, לפי הסדר</h3>
-<div class="five"><div class="bx a"><b>1. קורא את הרשימה</b>הבאגים שכבר ידועים בפרויקט</div><div class="bx a"><b>2. בודק</b>את המערכת עצמה, עם הוכחה לכל באג</div><div class="bx a"><b>3. מדווח</b>בצ'אט, ומעדכן את הרשימה</div><div class="bx y"><b>4. אתה בוחר</b>מה לתקן</div><div class="bx a"><b>5. מתקן</b>מראה הוכחה, ומחכה לאישור קומיט</div></div>
+<div class="five"><div class="bx a"><b>1. קורא את הבאגים</b>שכבר ידועים בפרויקט</div><div class="bx a"><b>2. בודק</b>את המערכת עצמה, עם הוכחה לכל באג</div><div class="bx a"><b>3. מדווח</b>בצ'אט, ומעדכן את קובץ הבאגים</div><div class="bx y"><b>4. אתה בוחר</b>מה לתקן</div><div class="bx a"><b>5. מתקן</b>מראה הוכחה, ומחכה לאישור קומיט</div></div>
 <h3>מתי שואלים אותך לפני שמתחילים</h3>
 <div class="two w"><div class="bx y"><b>בקשה כללית</b>כמה לבדוק: סניטי, רק UI או הכל? ומותר לשנות נתונים?</div><div class="bx a"><b>הפרויקט כבר רץ ב-dev, ואמרת מה לבדוק</b>מתחילים בלי לשאול. מותר לשנות נתוני בדיקה</div></div>
 <h3>איפה הבאגים מופיעים</h3>
-<div class="two w"><div class="bx"><b>הדוח, בצ'אט</b>כמה יש, החמורים קודם. שורה לכל באג: מה נשבר ואיפה</div><div class="bx"><b>הבקלוג, קובץ אחד בפרויקט</b>מזהה, מה לא עובד ומה לעשות, לפי דחיפות. באג שתוקן עובר ל-Done</div></div>
+<div class="two w"><div class="bx"><b>הדוח, בצ'אט</b>כמה יש, החמורים קודם. שורה לכל באג: מה נשבר ואיפה</div><div class="bx"><b>קובץ הבאגים, <bdi>docs/backlog/bugs.md</bdi></b>מזהה, מה לא עובד ומה לעשות, לפי דחיפות. באג שתוקן עובר ל-Done</div></div>
+</section>
+
+<section><h2>איך הכללים מתעדכנים</h2>
+<p class="lead">יש שני מקומות: הסקיל, לכל הפרויקטים, וקובץ <bdi>AGENTS.md</bdi> בכל פרויקט. כל אחד מהם משתפר בנפרד.</p>
+<h3>לאן נכנסת הנחיה חדשה</h3>
+<div class="dia"><div class="bx y"><b>אתה נותן הנחיה קבועה</b>או מתקן את הסוכן, או מבקש שוב אותו דבר</div><i>↓</i>
+<div class="three"><div class="bx a"><b>נכונה לכל הפרויקטים</b>נכנסת לסקיל, אחרי כן שלך</div><div class="bx a"><b>רק לפרויקט הזה</b>נכנסת ל-<bdi>AGENTS.md</bdi> שלו, והסוכן מראה לך את השורה</div><div class="bx y"><b>לא ברור</b>הסוכן שואל אותך</div></div></div>
+<h3>כלל חדש בסקיל</h3>
+<div class="four"><div class="bx a"><b>1. הסוכן מציע</b>שורה אחת</div><div class="bx y"><b>2. אתה אומר כן</b>ורק אז משהו משתנה</div><div class="bx a"><b>3. הכל מתעדכן יחד</b>הכלל, הדף הזה בעברית ובאנגלית, והתמונות</div><div class="bx a"><b>4. הסוכן מראה</b>רק את מה שהשתנה, עם תרגום</div></div>
+<h3><bdi>AGENTS.md</bdi> של פרויקט</h3>
+<div class="four"><div class="bx"><b>נכתב מהקוד</b>רק מה שבאמת נמצא בו</div><div class="bx"><b>עומד לבד</b>עובד גם בלי הסקיל, ולא מזכיר אותו</div><div class="bx"><b>לומד מהעבודה</b>נמצאה דרך יעילה יותר אחרי עבודה ארוכה? היא נרשמת בו</div><div class="bx"><b>עותק של הכללים</b>ב-<bdi>docs/agent/rules/</bdi>. כשהסקיל טעון, מדלגים עליו</div></div>
+<p class="cap">גם ב-<bdi>AGENTS.md</bdi> אתה רואה כל שורה חדשה, והקומיט מחכה לאישור שלך. שאלת על כמה פרויקטים? הסוכן קורא קודם את הקובץ של כל אחד.</p>
 </section>
 
 <section class="deep"><h2>הפרטים</h2>
@@ -181,9 +205,6 @@ footer{color:var(--dim);font-size:15px}
 <dt>לוגים</dt><dd>כל שגיאה נרשמת. פונקציות חשובות רושמות גם התחלה ותוצאה</dd>
 <dt>הנחיות לסוכנים</dt><dd>קובץ <bdi>AGENTS.md</bdi> אחד בכל פרויקט, לכל הכלים</dd>
 <dt>WSL</dt><dd>תמיד למעלה. הסוכן אף פעם לא מכבה אותו</dd></dl></div></article>
-<article class="q"><div class="qh"><div><b>איך משנים כלל?</b><span>הסוכן מציע שורה אחת, ומחכה לכן שלך.</span></div></div><div class="in">
-<div class="cases"><div class="bx y"><b>1. אתה</b>נותן הנחיה קבועה, מתקן אותו או מבקש שוב אותו דבר</div><div class="bx a"><b>2. הסוכן מציע</b>שורה אחת</div><div class="bx y"><b>3. אתה אומר כן</b>ורק אז זה נשמר</div></div>
-<p class="cap">הנחיה של פרויקט אחד נשמרת בפרויקט הזה, לא בסקיל.</p></div></article>
 </section>
 <footer><div>26 בדצמבר 2026. הכללים המלאים נמצאים ב-<bdi>SKILL.md</bdi> ובשבעת הקבצים שלידו.</div></footer>
 </body></html>

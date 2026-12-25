@@ -62,7 +62,7 @@ footer{color:var(--dim);font-size:15px}
 <div class="bx y"><b>1. You ask</b>for something</div><i>↓</i>
 <div class="bx a"><b>2. The agent brings options</b>what each one costs, and a recommendation</div><i>↓</i>
 <div class="bx y"><b>3. You choose</b></div><i>↓</i>
-<div class="bx a"><b>4. The agent prepares a plan</b>with diagrams and tests, and saves it in the project's docs</div><i>↓</i>
+<div class="bx a"><b>4. The agent writes a spec and a plan</b>with diagrams, docs and tests</div><i>↓</i>
 <div class="bx y"><b>5. You approve the start</b></div>
 </div></div>
 <i>→</i>
@@ -82,11 +82,11 @@ footer{color:var(--dim);font-size:15px}
 </div></div>
 </div>
 <p class="cap">Blue is you, green is the agent.</p>
-<p class="note">A small task skips the process. Even then, there is no commit without your answer.</p></header>
+<p class="note">A small task skips the process, and if it changes what the docs say, they change with it. Even then, there is no commit without your answer.</p></header>
 
 <section><h2>What the agent reads</h2>
-<p class="lead">One skill. The core is always read, and it points only to the file the work needs. For debugging, that is about half of what was loaded before.</p>
-<div class="dia"><div class="bx a"><b>The core: <bdi>SKILL.md</bdi></b>approvals, request boundaries, safety and reporting</div><i>↓</i>
+<p class="lead">One skill. The core is always read, and it points only to the file the work needs.</p>
+<div class="dia"><div class="bx a"><b>The core: <bdi>SKILL.md</bdi></b>approvals, spec, tasks and bugs, request boundaries, safety and reporting</div><i>↓</i>
 <div class="four"><div class="bx"><b>Planning</b><bdi>planning.md</bdi><br>a plan, choosing technology</div><div class="bx"><b>Building</b><bdi>building.md</bdi><br>writing code</div><div class="bx"><b>UI</b><bdi>ui.md</bdi><br>building and changing a screen</div><div class="bx"><b>Tests</b><bdi>testing.md</bdi><br>what to test and how</div><div class="bx"><b>Debugging</b><bdi>debugging.md</bdi><br>bugs and looking for bugs</div><div class="bx"><b>DevOps</b><bdi>devops.md</bdi><br>running, make, Docker, keys</div><div class="bx"><b>Upkeep</b><bdi>upkeep.md</bdi><br>changing a rule, <bdi>AGENTS.md</bdi></div></div></div></section>
 
 <section><h2>What doesn't happen without your yes</h2>
@@ -99,6 +99,18 @@ footer{color:var(--dim);font-size:15px}
 <li><b>Work of more than a few minutes</b><span>with a time estimate</span></li>
 <li><b>Stopping another project that is running</b><span>or running two projects together</span></li>
 </ul></section>
+
+<section><h2>Write first, then build</h2>
+<p class="lead">All work is spec driven: first a spec, a document that says what is being built, and only then the code. Also in a new project, and also for a task that has just come in.</p>
+<h3>The order</h3>
+<div class="five"><div class="bx a"><b>1. Reads</b>the open tasks and bugs</div><div class="bx a"><b>2. Writes a spec</b>with diagrams and docs. No spec yet? It is written first</div><div class="bx y"><b>3. You approve</b></div><div class="bx a"><b>4. Builds</b>all the code, and then the tests</div><div class="bx a"><b>5. Updates</b>the docs, the tasks and the bugs</div></div>
+<h3>The project's docs</h3>
+<div class="four"><div class="bx"><b><bdi>REQUIREMENTS.md</bdi></b>what the system must do</div><div class="bx"><b><bdi>FLOWS.md</bdi></b>the flows, with diagrams</div><div class="bx"><b><bdi>ARCHITECTURE.md</bdi></b>how the system is built</div><div class="bx"><b><bdi>ADR-001-name.md</bdi></b>one big decision, and the reason for it</div></div>
+<p class="cap">These are for a project with no docs. A project that already has them keeps its own structure, and only what is missing is added.</p>
+<h3>The backlog: tasks and bugs, each in its own file</h3>
+<div class="two w"><div class="bx"><b><bdi>docs/backlog/tasks.md</bdi></b>tasks that were postponed or came up on the way</div><div class="bx"><b><bdi>docs/backlog/bugs.md</bdi></b>bugs that were found</div></div>
+<p class="cap">Each item has an ID, what it is and what to do, by urgency. A finished item moves to Done. The project already has a list? Work continues with it.</p>
+</section>
 
 <section><h2>The tests</h2>
 <p class="lead">An integration test checks a whole service through its real interface: all the inputs against the expected results. It matters more than any unit test. The plan you approve shows up front which tests there will be, in a drawing like these.</p>
@@ -136,11 +148,23 @@ footer{color:var(--dim);font-size:15px}
 <section><h2>Looking for bugs</h2>
 <p class="lead">You asked to find bugs, without pointing to a specific one. The agent usually only finds and reports, and nothing is fixed until you choose.</p>
 <h3>What happens, in order</h3>
-<div class="five"><div class="bx a"><b>1. Reads the list</b>the bugs already known in the project</div><div class="bx a"><b>2. Checks</b>the system itself, with proof for every bug</div><div class="bx a"><b>3. Reports</b>in the chat, and updates the list</div><div class="bx y"><b>4. You choose</b>what to fix</div><div class="bx a"><b>5. Fixes</b>shows proof, and waits for commit approval</div></div>
+<div class="five"><div class="bx a"><b>1. Reads the bugs</b>already known in the project</div><div class="bx a"><b>2. Checks</b>the system itself, with proof for every bug</div><div class="bx a"><b>3. Reports</b>in the chat, and updates the bugs file</div><div class="bx y"><b>4. You choose</b>what to fix</div><div class="bx a"><b>5. Fixes</b>shows proof, and waits for commit approval</div></div>
 <h3>When you are asked before starting</h3>
 <div class="two w"><div class="bx y"><b>A general request</b>How much to check: sanity, only the UI, or everything? May data change?</div><div class="bx a"><b>The project already runs in dev, and you said what to check</b>starts without asking. Test data may change</div></div>
 <h3>Where the bugs appear</h3>
-<div class="two w"><div class="bx"><b>The report, in the chat</b>how many there are, the serious ones first. One line per bug: what breaks and where</div><div class="bx"><b>The backlog, one file in the project</b>an ID, what doesn't work and what to do, by urgency. A fixed bug moves to Done</div></div>
+<div class="two w"><div class="bx"><b>The report, in the chat</b>how many there are, the serious ones first. One line per bug: what breaks and where</div><div class="bx"><b>The bugs file, <bdi>docs/backlog/bugs.md</bdi></b>an ID, what doesn't work and what to do, by urgency. A fixed bug moves to Done</div></div>
+</section>
+
+<section><h2>How the rules are updated</h2>
+<p class="lead">There are two places: the skill, for all projects, and an <bdi>AGENTS.md</bdi> file in each project. Each of them improves separately.</p>
+<h3>Where a new guideline goes</h3>
+<div class="dia"><div class="bx y"><b>You give a lasting guideline</b>or correct the agent, or ask for the same thing again</div><i>↓</i>
+<div class="three"><div class="bx a"><b>True for all projects</b>goes into the skill, after your yes</div><div class="bx a"><b>Only for this project</b>goes into its <bdi>AGENTS.md</bdi>, and the agent shows you the line</div><div class="bx y"><b>Not clear</b>the agent asks you</div></div></div>
+<h3>A new rule in the skill</h3>
+<div class="four"><div class="bx a"><b>1. The agent suggests</b>one line</div><div class="bx y"><b>2. You say yes</b>and only then something changes</div><div class="bx a"><b>3. Everything updates together</b>the rule, this page in Hebrew and in English, and the pictures</div><div class="bx a"><b>4. The agent shows</b>only what changed, with a translation</div></div>
+<h3><bdi>AGENTS.md</bdi> of a project</h3>
+<div class="four"><div class="bx"><b>Written from the code</b>only what is really in it</div><div class="bx"><b>Stands on its own</b>works without the skill too, and doesn't mention it</div><div class="bx"><b>Learns from the work</b>A more efficient way was found after long work? It is written there</div><div class="bx"><b>A copy of the rules</b>in <bdi>docs/agent/rules/</bdi>. When the skill is loaded, it is skipped</div></div>
+<p class="cap">In <bdi>AGENTS.md</bdi> too, you see every new line, and the commit waits for your approval. You asked about several projects? The agent first reads the file of each one.</p>
 </section>
 
 <section class="deep"><h2>The details</h2>
@@ -181,9 +205,6 @@ footer{color:var(--dim);font-size:15px}
 <dt>Logs</dt><dd>every error is logged. Important functions also log their start and result</dd>
 <dt>Instructions for agents</dt><dd>one <bdi>AGENTS.md</bdi> in each project, for all the tools</dd>
 <dt>WSL</dt><dd>always up. The agent never shuts it down</dd></dl></div></article>
-<article class="q"><div class="qh"><div><b>How is a rule changed?</b><span>The agent suggests one line, and waits for your yes.</span></div></div><div class="in">
-<div class="cases"><div class="bx y"><b>1. You</b>give a lasting guideline, correct the agent or ask for the same thing again</div><div class="bx a"><b>2. The agent suggests</b>one line</div><div class="bx y"><b>3. You say yes</b>and only then it is saved</div></div>
-<p class="cap">A guideline for one project is saved in that project, not in the skill.</p></div></article>
 </section>
 <footer><div>December 26, 2026. The full rules are in <bdi>SKILL.md</bdi> and in the seven files next to it.</div></footer>
 </body></html>

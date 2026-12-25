@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="3400" viewBox="0 0 1100 3400">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="3230" viewBox="0 0 1100 3230">
 <style>:root{color-scheme:light dark;--bg:light-dark(#fff,#111614);--ink:light-dark(#12201b,#eef4f1);--dim:light-dark(#4b5a54,#a9b8b1);--soft:light-dark(#f1f5f3,#1a211e);--line:light-dark(#d5dfda,#33403b);
 --ag:light-dark(#d3e8de,#24483c);--agi:light-dark(#123a2e,#dcefe6);--you:light-dark(#d6e4f5,#26405a);--youi:light-dark(#14304d,#dde9f8)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -51,8 +51,8 @@ section h3{margin-block-start:30px;border:0;padding:0}
 footer{color:var(--dim);font-size:15px}
 
 .soft{background:var(--soft)}</style>
-<foreignObject x="0" y="0" width="1100" height="3400">
-<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="en" dir="ltr" style="height:3400px">
+<foreignObject x="0" y="0" width="1100" height="3230">
+<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="en" dir="ltr" style="height:3230px">
 <section class="deep"><h2>The details</h2>
 <article class="q"><div class="qh"><div><b>How do I know it works?</b><span>You see proof, after the work and after every fix.</span></div></div><div class="in">
 <div class="dia"><div class="bx a"><b>The work or the fix is ready</b></div><i>↓</i>
@@ -91,9 +91,6 @@ footer{color:var(--dim);font-size:15px}
 <dt>Logs</dt><dd>every error is logged. Important functions also log their start and result</dd>
 <dt>Instructions for agents</dt><dd>one <bdi>AGENTS.md</bdi> in each project, for all the tools</dd>
 <dt>WSL</dt><dd>always up. The agent never shuts it down</dd></dl></div></article>
-<article class="q"><div class="qh"><div><b>How is a rule changed?</b><span>The agent suggests one line, and waits for your yes.</span></div></div><div class="in">
-<div class="cases"><div class="bx y"><b>1. You</b>give a lasting guideline, correct the agent or ask for the same thing again</div><div class="bx a"><b>2. The agent suggests</b>one line</div><div class="bx y"><b>3. You say yes</b>and only then it is saved</div></div>
-<p class="cap">A guideline for one project is saved in that project, not in the skill.</p></div></article>
 </section><footer><div>December 26, 2026. The full rules are in <bdi>SKILL.md</bdi> and in the seven files next to it.</div></footer>
 </div>
 </foreignObject>

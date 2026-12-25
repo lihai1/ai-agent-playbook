@@ -59,7 +59,7 @@ footer{color:var(--dim);font-size:15px}
 <div class="bx y"><b>1. אתה מבקש</b>משהו</div><i>↓</i>
 <div class="bx a"><b>2. הסוכן מביא אפשרויות</b>מה כל אחת עולה, והמלצה</div><i>↓</i>
 <div class="bx y"><b>3. אתה בוחר</b></div><i>↓</i>
-<div class="bx a"><b>4. הסוכן מכין תוכנית</b>עם תרשימים וטסטים, ושומר אותה במסמכי הפרויקט</div><i>↓</i>
+<div class="bx a"><b>4. הסוכן כותב spec ותוכנית</b>עם תרשימים, מסמכים וטסטים</div><i>↓</i>
 <div class="bx y"><b>5. אתה מאשר להתחיל</b></div>
 </div></div>
 <i>←</i>
@@ -79,7 +79,7 @@ footer{color:var(--dim);font-size:15px}
 </div></div>
 </div>
 <p class="cap">כחול זה אתה, ירוק זה הסוכן.</p>
-<p class="note">משימה קטנה מדלגת על התהליך. גם אז אין קומיט בלי תשובה שלך.</p></header>
+<p class="note">משימה קטנה מדלגת על התהליך, ואם היא משנה את מה שכתוב במסמכים, הם מתעדכנים איתה. גם אז אין קומיט בלי תשובה שלך.</p></header>
 </div>
 </foreignObject>
 </svg>

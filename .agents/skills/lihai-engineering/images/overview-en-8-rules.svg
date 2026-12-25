@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="625" viewBox="0 0 1100 625">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="930" viewBox="0 0 1100 930">
 <style>:root{color-scheme:light dark;--bg:light-dark(#fff,#111614);--ink:light-dark(#12201b,#eef4f1);--dim:light-dark(#4b5a54,#a9b8b1);--soft:light-dark(#f1f5f3,#1a211e);--line:light-dark(#d5dfda,#33403b);
 --ag:light-dark(#d3e8de,#24483c);--agi:light-dark(#123a2e,#dcefe6);--you:light-dark(#d6e4f5,#26405a);--youi:light-dark(#14304d,#dde9f8)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -51,16 +51,18 @@ section h3{margin-block-start:30px;border:0;padding:0}
 footer{color:var(--dim);font-size:15px}
 
 .soft{background:var(--soft)}</style>
-<foreignObject x="0" y="0" width="1100" height="625">
-<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="he" dir="rtl" style="height:625px">
-<section><h2>חיפוש באגים</h2>
-<p class="lead">ביקשת למצוא באגים, בלי לכוון לבאג מסוים. בדרך כלל הסוכן רק מוצא ומדווח, ושום דבר לא מתוקן עד שאתה בוחר.</p>
-<h3>מה קורה, לפי הסדר</h3>
-<div class="five"><div class="bx a"><b>1. קורא את הרשימה</b>הבאגים שכבר ידועים בפרויקט</div><div class="bx a"><b>2. בודק</b>את המערכת עצמה, עם הוכחה לכל באג</div><div class="bx a"><b>3. מדווח</b>בצ'אט, ומעדכן את הרשימה</div><div class="bx y"><b>4. אתה בוחר</b>מה לתקן</div><div class="bx a"><b>5. מתקן</b>מראה הוכחה, ומחכה לאישור קומיט</div></div>
-<h3>מתי שואלים אותך לפני שמתחילים</h3>
-<div class="two w"><div class="bx y"><b>בקשה כללית</b>כמה לבדוק: סניטי, רק UI או הכל? ומותר לשנות נתונים?</div><div class="bx a"><b>הפרויקט כבר רץ ב-dev, ואמרת מה לבדוק</b>מתחילים בלי לשאול. מותר לשנות נתוני בדיקה</div></div>
-<h3>איפה הבאגים מופיעים</h3>
-<div class="two w"><div class="bx"><b>הדוח, בצ'אט</b>כמה יש, החמורים קודם. שורה לכל באג: מה נשבר ואיפה</div><div class="bx"><b>הבקלוג, קובץ אחד בפרויקט</b>מזהה, מה לא עובד ומה לעשות, לפי דחיפות. באג שתוקן עובר ל-Done</div></div>
+<foreignObject x="0" y="0" width="1100" height="930">
+<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="en" dir="ltr" style="height:930px">
+<section><h2>How the rules are updated</h2>
+<p class="lead">There are two places: the skill, for all projects, and an <bdi>AGENTS.md</bdi> file in each project. Each of them improves separately.</p>
+<h3>Where a new guideline goes</h3>
+<div class="dia"><div class="bx y"><b>You give a lasting guideline</b>or correct the agent, or ask for the same thing again</div><i>↓</i>
+<div class="three"><div class="bx a"><b>True for all projects</b>goes into the skill, after your yes</div><div class="bx a"><b>Only for this project</b>goes into its <bdi>AGENTS.md</bdi>, and the agent shows you the line</div><div class="bx y"><b>Not clear</b>the agent asks you</div></div></div>
+<h3>A new rule in the skill</h3>
+<div class="four"><div class="bx a"><b>1. The agent suggests</b>one line</div><div class="bx y"><b>2. You say yes</b>and only then something changes</div><div class="bx a"><b>3. Everything updates together</b>the rule, this page in Hebrew and in English, and the pictures</div><div class="bx a"><b>4. The agent shows</b>only what changed, with a translation</div></div>
+<h3><bdi>AGENTS.md</bdi> of a project</h3>
+<div class="four"><div class="bx"><b>Written from the code</b>only what is really in it</div><div class="bx"><b>Stands on its own</b>works without the skill too, and doesn't mention it</div><div class="bx"><b>Learns from the work</b>A more efficient way was found after long work? It is written there</div><div class="bx"><b>A copy of the rules</b>in <bdi>docs/agent/rules/</bdi>. When the skill is loaded, it is skipped</div></div>
+<p class="cap">In <bdi>AGENTS.md</bdi> too, you see every new line, and the commit waits for your approval. You asked about several projects? The agent first reads the file of each one.</p>
 </section>
 </div>
 </foreignObject>
