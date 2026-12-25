@@ -31,6 +31,7 @@ Comes on top of `SKILL.md`, which always applies.
 
   - When the user gives a lasting guideline for this project, corrects you, or asks for the same thing again, add it to this file.
   - When something took long work or a lot of thinking and you found a more efficient way, add that way here in one or two lines, without being asked, so the next session starts from it. Only a way that you ran and that worked.
+  - When the work makes something the user is likely to want again, such as demo screenshots, add a script with one `make` command and a guide in the docs, and link them here. When a better way is found, improve them too.
   - Merge it with a similar rule if there is one, and remove what it replaces.
   - Show the user the exact line. The commit still waits for approval.
   - If it may hold for all projects, ask the user where it belongs.
@@ -48,5 +49,12 @@ Comes on top of `SKILL.md`, which always applies.
 - Put a new rule in the `references/` file it belongs to. A rule that applies to all work goes in `SKILL.md`. A new file also gets its line in the list in `SKILL.md`.
 - Once the user approves a rule, update everything that shows it in the same change, without being asked: the overview pages for people in Hebrew (`overview.html`, `overview.md`) and in English (`overview.en.html`, `overview.en.md`), their pictures in `images/`, and the README if it is affected. They all say the same as the rules.
 - On the overview pages, draw the new rule as part of the process it belongs to, not only as a line of text. Keep the style: little to read, everything open without clicking, soft green and blue.
+- Make the pages with these steps, always the same way:
+  1. Change the text or drawing in `overview.html` (Hebrew).
+  2. Make the same change in the same place in `overview.en.html` (English).
+  3. Run `python3 scripts/build_overview.py` from the skill's folder. It stops if the two pages differ in structure, and otherwise builds all the pictures. A new part of the page first needs its picture's line in both `.md` files.
+  4. Look at each picture it lists as changed. If text is cut or there is empty space, set the height with `--height` and look again.
+  5. Run it with `--check`. It must say that all the pictures are up to date.
+- When you find a better way to make the pages, improve the script and these steps.
 - Then show the user exactly what changed, only the change, as a diff with a translation into the user's language.
 - Save the change to the skill in the user's Claude account, so every session gets the same version. If you can only edit a local copy, say that the change is not saved to the account yet.

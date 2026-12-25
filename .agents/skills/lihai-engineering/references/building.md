@@ -20,3 +20,17 @@ Comes on top of `SKILL.md`, which always applies.
 
 - Run `/code-review` before every commit or pull request. Rank what it finds as blocker, major or minor, each with the file and the fix.
 - Write a detailed commit message, after going over all the changes in the commit.
+
+## Things made again and again
+
+The aim: the same request gives the same result, without working the steps out again.
+
+- **Recognize it:** when the work makes something the user is likely to want made again or changed later, such as demo screenshots, generated pictures or a report, build this into the project as part of the work, without waiting to be asked twice.
+- Look first for the project's own command and guide, and use them.
+- If there are none, make them once, to fit that project:
+  - **A script,** run by one `make` command, with everything that affects the result fixed: the data, the order, the sizes and the file names.
+  - **A guide,** an `.md` file in the project's docs, next to the results: the settings, what each result shows and how it is made, and how to run it again.
+  - **A line in `AGENTS.md`** with the command and a link to the guide.
+- Asked for a change, change the script and the guide together, run it, and show the user the new result.
+- When a step breaks or you find a better way, fix the script and the guide, so the next run starts from it.
+- **Demo screenshots:** `make screenshots` walks through the running system in a fixed order, with a fixed screen size, language, theme, user and test data, and waits for each result to appear. It saves numbered pictures (`01-name.png`) in `docs/screenshots/`, next to the guide `SCREENSHOTS.md`.
