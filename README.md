@@ -4,7 +4,7 @@ A curated library of agent skills and a reusable project-context template for De
 
 ## Latest: `lihai-engineering`
 
-One engineer's working rules for any software work: approvals, request boundaries, planning, building, testing, debugging, DevOps, and secrets. See the [visual overview](.agents/skills/lihai-engineering/overview.md) (in Hebrew) or the [skill itself](.agents/skills/lihai-engineering/SKILL.md).
+One engineer's working rules for any software work: approvals, request boundaries, planning, building, testing, debugging, DevOps, and secrets. See the visual overview, [in English](.agents/skills/lihai-engineering/overview.en.md) or [in Hebrew](.agents/skills/lihai-engineering/overview.md), or the [skill itself](.agents/skills/lihai-engineering/SKILL.md).
 
 Install it for all your projects with one of these commands.
 
