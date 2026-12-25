@@ -45,6 +45,22 @@ A curated library of agent skills and a reusable project-context template for De
 2. **Skills**: copy the skill directories you need from `.agents/skills/` into the same path in the target repository.
 3. **Invocation**: call the skill by name in your agent prompt, e.g. `run repo-scout` or `run angular-developer`.
 
+### Install `lihai-engineering`
+
+`lihai-engineering` can also be installed for all your projects with one of these commands.
+
+With [`npx skills`](https://github.com/vercel-labs/skills), in a terminal:
+
+```bash
+npx skills add lihai1/ai-agent-playbook --skill lihai-engineering -g -a claude-code
+```
+
+As a plugin, inside a Claude Code session (2.1.275 or later):
+
+```
+/plugin install lihai-engineering --marketplace lihai1/ai-agent-playbook
+```
+
 ## Repository layout
 
 ```
