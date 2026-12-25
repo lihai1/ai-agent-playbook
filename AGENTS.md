@@ -52,8 +52,8 @@ See `docs/agent/customer-requirements/[requirements_file].md` for the full busin
 
 - **Backend Conventions:** Keep API routers thin; isolate use cases under `[package_name]/application/` and business rules / value objects under `[package_name]/domain/`.
 - **Frontend Conventions:** Modern framework using standalone components, signals for local/reactive state, and function-based dependency injection.
-- **Development Workflow:** Strictly follow **Test-Driven Development (TDD)**.
-  - Write or update integration tests **before** implementation when adding new features.
+- **Development Workflow:** Follow **Test-Driven Development (TDD)**: develop every feature together with its tests.
+  - Write or update integration tests when adding new features. Ask the user whether to write them before or after the code.
   - Do not alter existing test assertions unless explicitly requested or refactoring relevant domain logic.
 - **Legacy Code:** Do not support, maintain, or re-introduce legacy patterns; adhere strictly to the target architecture.
 
@@ -78,4 +78,4 @@ See `docs/agent/customer-requirements/[requirements_file].md` for the full busin
     2. Add a `## Completion Log` section detailing the commits/changes made and test results.
 - **Chaining & Autonomy:**
   - When instructed to *"run next task"* or *"run all remaining tasks"*, scan the task directory for the lowest numbered non-completed task.
-  - Execute tasks **one at a time**, applying the strict TDD cycle (Red -> Green -> Refactor -> Verify -> Update Task File) before proceeding to the next.
+  - Execute tasks **one at a time**, applying the TDD cycle (code and tests, in the order the user chose -> Refactor -> Verify -> Update Task File) before proceeding to the next.
