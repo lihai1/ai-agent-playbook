@@ -13,6 +13,7 @@ This file holds the rules that apply to all work. The rest is in `references/`. 
 
 - `references/planning.md`: a plan, or a choice of architecture or technology.
 - `references/building.md`: writing or changing code.
+- `references/ui.md`: building or changing a screen, in any framework.
 - `references/testing.md`: writing tests or choosing which to run.
 - `references/debugging.md`: a failure, a bug, or QA of an existing system.
 - `references/devops.md`: running a project, `make`, CI, Docker, deployment, shared keys.

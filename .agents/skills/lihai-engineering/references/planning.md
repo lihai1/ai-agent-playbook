@@ -7,6 +7,7 @@ Comes on top of `SKILL.md`, which always applies.
 - Base recommendations on real online research with sources: compare approaches, similar products and current best practice. Memory alone is not enough.
 - Name every new service or container in the plan before adding it.
 - Record each decision in the same turn, in memory and in the repository: what was chosen and what was rejected.
+- When a design crosses services, also settle what happens on failure, on a retry and when the same message arrives twice, how it stays compatible with what already runs, and how it rolls out.
 
 ## The plan
 

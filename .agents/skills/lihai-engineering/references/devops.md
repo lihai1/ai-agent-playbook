@@ -20,6 +20,8 @@ Comes on top of `SKILL.md`, which always applies.
 
 - **Docker Compose:** one complete file per type of deployment (production, local, testing), rather than a base file with overrides. Keep the number of these files per project small.
 - Do not assume the final deployment is Docker Compose. Follow the project's documentation or guidelines already agreed with the user. If neither covers it, discuss it with the user per microservice.
+- Pin versions. No floating `latest` tag.
+- Containers have a health check, and run without root where possible.
 
 ## Shared keys
 
