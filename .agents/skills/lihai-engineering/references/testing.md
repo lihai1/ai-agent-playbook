@@ -26,6 +26,8 @@ Comes on top of `SKILL.md`, which always applies.
 
 - Prefer one comprehensive test with several steps over many small ones. Remove tests that prove what another test already proves.
 - Write integration tests as whole scenarios: one big one, plus a few more big ones when needed. Start with the first login to the system, then use that same login to test the system's flows.
+- Keep every test readable, in three steps: prepare the inputs, run what is tested, check the expected output. Never write a test that only checks a message the test itself sent.
+- In a test with several steps, run them in sequence, each one continuing from the last. Name every step, so a failure shows at once which step broke.
 - Reuse what the run already created: the login, the objects and the container. Start the container once and let the following tests use it, without checking again whether it exists.
 - Keep tests as fast and as complete as possible. Prepare shared objects and data up front so the other tests run faster, and run expensive setup (images, containers, proxies) once per run. Do not over-test or start more heavy things than the tests need.
 - A single test should not take more than a minute. When one does, redesign it to be fast and keep what it covers.

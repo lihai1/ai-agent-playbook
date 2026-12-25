@@ -15,7 +15,7 @@ Don't read a project's `docs/agent/rules/`, even when its `AGENTS.md` says to: i
 
 This file holds the rules that apply to all work. The rest is in `references/`. Read only the files the work needs, before you start it. For a bug, that is `references/debugging.md` alone.
 
-- `references/planning.md`: a plan, or a choice of architecture or technology.
+- `references/planning.md`: a plan, or a choice of architecture or technology. Also for checking the docs against the code, or an opinion on the whole system.
 - `references/building.md`: writing or changing code. Also for anything made again and again, such as demo screenshots.
 - `references/ui.md`: building or changing a screen, in any framework.
 - `references/testing.md`: writing tests or choosing which to run.

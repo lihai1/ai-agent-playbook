@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="3030" viewBox="0 0 1100 3030">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="3335" viewBox="0 0 1100 3335">
 <style>:root{color-scheme:light dark;--bg:light-dark(#fff,#111614);--ink:light-dark(#12201b,#eef4f1);--dim:light-dark(#4b5a54,#a9b8b1);--soft:light-dark(#f1f5f3,#1a211e);--line:light-dark(#d5dfda,#33403b);
 --ag:light-dark(#d3e8de,#24483c);--agi:light-dark(#123a2e,#dcefe6);--you:light-dark(#d6e4f5,#26405a);--youi:light-dark(#14304d,#dde9f8)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -51,8 +51,8 @@ section h3{margin-block-start:30px;border:0;padding:0}
 footer{color:var(--dim);font-size:15px}
 
 .soft{background:var(--soft)}</style>
-<foreignObject x="0" y="0" width="1100" height="3030">
-<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="he" dir="rtl" style="height:3030px">
+<foreignObject x="0" y="0" width="1100" height="3335">
+<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="he" dir="rtl" style="height:3335px">
 <section class="deep"><h2>הפרטים</h2>
 <article class="q"><div class="qh"><div><b>איך אני יודע שזה עובד?</b><span>אתה רואה הוכחה, אחרי העבודה ואחרי כל תיקון.</span></div></div><div class="in">
 <div class="dia"><div class="bx a"><b>העבודה או התיקון מוכנים</b></div><i>↓</i>
@@ -61,7 +61,8 @@ footer{color:var(--dim);font-size:15px}
 <div class="two w"><div class="bx a"><b>1. השורות עצמן</b>בצ'אט, כמו שהן נראות ב-GitHub</div><div class="bx a"><b>2. הלינק</b>רק אחרי השורות</div></div></div></div></article>
 <article class="q"><div class="qh"><div><b>מה קורה כשיש באג?</b><span>באג שהעבודה שלנו גרמה, הסוכן מתקן. בשאר אתה מחליט.</span></div></div><div class="in">
 <div class="dia"><div class="bx"><b>נמצא באג</b>איזה סוג?</div><i>↓</i>
-<div class="cases"><div class="bx a"><b>אנחנו גרמנו</b>הסוכן מתקן וממשיך</div><div class="bx a"><b>התנגשות קלה עם הדרישות</b>הסוכן פותר, ומספר לך בשורה</div><div class="bx y"><b>יכול לפגוע</b>הסוכן עוצר ומסביר, אתה מחליט</div><div class="bx y"><b>ביקשת לטפל בו</b>הסבר ואפשרויות, אתה בוחר</div><div class="bx y"><b>לא קשור לבקשה</b>הסוכן מדווח, אתה מחליט</div></div></div></div></article>
+<div class="cases"><div class="bx a"><b>אנחנו גרמנו</b>הסוכן מתקן וממשיך</div><div class="bx a"><b>התנגשות קלה עם הדרישות</b>הסוכן פותר, ומספר לך בשורה</div><div class="bx y"><b>יכול לפגוע</b>הסוכן עוצר ומסביר, אתה מחליט</div><div class="bx y"><b>ביקשת לטפל בו</b>הסבר ואפשרויות, אתה בוחר</div><div class="bx y"><b>לא קשור לבקשה</b>הסוכן מדווח, אתה מחליט</div></div></div>
+<p class="cap">משהו עבד ואז נשבר? הסוכן מוצא את הקומיט האחרון שעבד, ומראה איזה שינוי שבר אותו ומה האפשרויות לתיקון.</p></div></article>
 <article class="q"><div class="qh"><div><b>מה קובעים כשעיצוב חוצה שירותים?</b><span>את המקרים הקשים, כבר בתוכנית.</span></div></div><div class="in">
 <div class="dia"><div class="three"><div class="bx a"><b>כישלון</b>מה קורה כשמשהו נופל</div><div class="bx a"><b>ניסיון חוזר</b>מה קורה כשמנסים שוב</div><div class="bx a"><b>הודעה כפולה</b>מה קורה כשאותה הודעה מגיעה פעמיים</div></div>
 <div class="two w"><div class="bx a"><b>תאימות</b>איך זה עובד עם מה שכבר רץ</div><div class="bx a"><b>עלייה לאוויר</b>איך השינוי נכנס למערכת</div></div></div></div></article>
@@ -70,8 +71,11 @@ footer{color:var(--dim);font-size:15px}
 <div class="bx a"><b>2. כותב בלי לשכפל</b>קוד משותף יוצא לפונקציות עזר</div><i>↓</i>
 <div class="bx a"><b>3. מעדכן את המסמכים</b>באותו שינוי עם הקוד</div></div>
 <div class="three" style="margin-block-start:22px"><div class="bx a"><b>לא בולע שגיאות</b>מטפל בהן, או מעביר הלאה עם מה שנעשה כשזה קרה</div><div class="bx a"><b>סוגר מה שפתח</b>חיבורים, מנויים ועבודות רקע</div><div class="bx a"><b>קבצים שנוצרו אוטומטית</b>לא עורך ביד, אלא מריץ את הגנרטור</div></div>
+<div class="two w" style="margin-block-start:22px"><div class="bx a"><b>שמות ברורים</b>השם אומר מה הדבר עושה. שינוי שם או העברת קוד לא משנים את ההתנהגות</div><div class="bx a"><b>תלויות שלא בשימוש</b>תלות שהשינוי השאיר בלי שימוש מוסרת, מהקוד ומה-image של הקונטיינר. על אחרות מדווחים לך</div></div>
 <div class="two w" style="margin-block-start:22px"><div class="dia"><div class="bx"><b>משתנה מבנה הדאטהבייס?</b></div><i>↓</i><div class="bx a"><b>רק ב-<bdi>migration</bdi></b>קובץ שמתעד כל שינוי בטבלאות</div></div>
 <div class="dia"><div class="bx"><b>שירותים מדברים ביניהם?</b></div><i>↓</i><div class="bx a"><b>קובץ חוזה אחד</b>למשל <bdi>proto</bdi>, והקוד של כל שירות נוצר ממנו</div></div></div></div></article>
+<article class="q"><div class="qh"><div><b>מה אני מקבל כשאני מבקש סקירה?</b><span>תשובה כנה, ואתה בוחר מה לתקן.</span></div></div><div class="in">
+<div class="two w"><div class="bx a"><b>התיעוד מול הקוד</b>כל פער: מה כתוב בתיעוד, מה הקוד עושה ומה האפשרויות לתיקון</div><div class="bx a"><b>המערכת כולה</b>ארכיטקטורה, קוד וטסטים: מה טוב, מה חלש ומה לתקן קודם</div></div></div></article>
 <article class="q"><div class="qh"><div><b>איך בונים מסך?</b><span>בכל פריימוורק, עם מה שכבר יש בפרויקט.</span></div></div><div class="in">
 <div class="dia"><div class="bx a"><b>1. משתמש במה שקיים</b>הרכיבים, הצבעים, הרווחים והסגנונות של הפרויקט</div><i>↓</i>
 <div class="bx a"><b>2. מטפל בכל מצב של המסך</b></div>
@@ -88,7 +92,7 @@ footer{color:var(--dim);font-size:15px}
 <dl><dt>עצמאי</dt><dd>רץ גם במחשב של מישהו אחר, מכל תיקייה</dd>
 <dt>CI</dt><dd>בדיקה ובנייה אוטומטיות. אלה פקודות make, בלי סקריפט של Jenkins</dd>
 <dt>Docker Compose</dt><dd>קובץ מלא אחד לכל סוג של דיפלוי</dd>
-<dt>לוגים</dt><dd>כל שגיאה נרשמת. פונקציות חשובות רושמות גם התחלה ותוצאה</dd>
+<dt>לוגים</dt><dd>כל שגיאה נרשמת. פונקציות חשובות רושמות גם התחלה ותוצאה. הודעה בין שירותים נרשמת אצל השולח ואצל המקבל</dd>
 <dt>הנחיות לסוכנים</dt><dd>קובץ <bdi>AGENTS.md</bdi> אחד בכל פרויקט, לכל הכלים</dd>
 <dt>WSL</dt><dd>תמיד למעלה. הסוכן אף פעם לא מכבה אותו</dd></dl></div></article>
 </section><footer><div>26 בדצמבר 2026. הכללים המלאים נמצאים ב-<bdi>SKILL.md</bdi> ובשבעת הקבצים שלידו.</div></footer>
