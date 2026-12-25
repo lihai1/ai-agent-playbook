@@ -56,7 +56,7 @@ footer{color:var(--dim);font-size:15px}
 <section><h2>What the agent reads</h2>
 <p class="lead">One skill. The core is always read, and it points only to the file the work needs.</p>
 <div class="dia"><div class="bx a"><b>The core: <bdi>SKILL.md</bdi></b>approvals, spec, tasks and bugs, request boundaries, safety and reporting</div><i>↓</i>
-<div class="four"><div class="bx"><b>Planning</b><bdi>planning.md</bdi><br/>a plan, choosing technology</div><div class="bx"><b>Building</b><bdi>building.md</bdi><br/>writing code, and things made again</div><div class="bx"><b>UI</b><bdi>ui.md</bdi><br/>building and changing a screen</div><div class="bx"><b>Tests</b><bdi>testing.md</bdi><br/>what to test and how</div><div class="bx"><b>Debugging</b><bdi>debugging.md</bdi><br/>bugs and looking for bugs</div><div class="bx"><b>DevOps</b><bdi>devops.md</bdi><br/>running, make, Docker, keys</div><div class="bx"><b>Upkeep</b><bdi>upkeep.md</bdi><br/>changing a rule, <bdi>AGENTS.md</bdi></div></div></div></section>
+<div class="four"><div class="bx"><b>Planning</b><bdi>planning.md</bdi><br/>a plan, choosing technology</div><div class="bx"><b>Building</b><bdi>building.md</bdi><br/>code, and repeated work</div><div class="bx"><b>UI</b><bdi>ui.md</bdi><br/>building and changing a screen</div><div class="bx"><b>Tests</b><bdi>testing.md</bdi><br/>what to test and how</div><div class="bx"><b>Debugging</b><bdi>debugging.md</bdi><br/>bugs and looking for bugs</div><div class="bx"><b>DevOps</b><bdi>devops.md</bdi><br/>running, make, Docker, keys</div><div class="bx"><b>Upkeep</b><bdi>upkeep.md</bdi><br/>changing a rule, <bdi>AGENTS.md</bdi></div></div></div></section>
 </div>
 </foreignObject>
 </svg>
