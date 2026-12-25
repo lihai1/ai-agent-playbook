@@ -2,6 +2,24 @@
 
 A curated library of agent skills and a reusable project-context template for Devin, Windsurf, and other agent-first workflows.
 
+## Latest: `lihai-engineering`
+
+One engineer's working rules for any software work: approvals, request boundaries, planning, building, testing, debugging, DevOps, and secrets. See the [visual overview](.agents/skills/lihai-engineering/overview.md) (in Hebrew) or the [skill itself](.agents/skills/lihai-engineering/SKILL.md).
+
+Install it for all your projects with one of these commands.
+
+With [`npx skills`](https://github.com/vercel-labs/skills), in a terminal:
+
+```bash
+npx skills add lihai1/ai-agent-playbook --skill lihai-engineering -g -a claude-code
+```
+
+As a plugin, inside a Claude Code session (2.1.275 or later):
+
+```
+/plugin install lihai-engineering --marketplace lihai1/ai-agent-playbook
+```
+
 ## What's inside
 
 - `.agents/skills/` — role- and task-specific skill definitions. Drop the ones you need into a repo's `.agents/skills/`, or install them in your agent's global skills path.
@@ -33,7 +51,6 @@ A curated library of agent skills and a reusable project-context template for De
 | `devops-developer` | Implement scoped Docker, Compose, Kubernetes, Helm, Makefile, CI/CD, and deployment changes using existing repository conventions and safe defaults. |
 | `go-developer` | Implement scoped Go backend changes and focused tests using the repository's current Go version, architecture, naming, and libraries. |
 | `langgraph-human-in-the-loop` | Use when implementing human-in-the-loop patterns, pausing for approval, or handling errors in LangGraph. Covers `interrupt()`, `Command(resume=...)`, approval/validation workflows, and the 4-tier error handling strategy. |
-| `lihai-engineering` | Apply one engineer's working rules to any software work: approvals, request boundaries, planning, code first and then integration tests, debugging, `make` as CI, Docker, and secrets. Detailed rules load on demand from `references/`; `overview.html` is a visual summary for people, in Hebrew. |
 | `python-developer` | Implement scoped Python changes and focused tests using `pytest-describe`, the repository's current Python version, and existing libraries. |
 | `repo-scout` | Inspect a repository without editing it and return the exact files, conventions, dependencies, and commands needed for a requested change. |
 | `solution-planner` | Produce a minimal file-level implementation plan with acceptance criteria from a request and repository findings. Do not implement. |
@@ -44,22 +61,6 @@ A curated library of agent skills and a reusable project-context template for De
 1. **Project context**: copy `AGENTS.md` to a project root and fill in the placeholders.
 2. **Skills**: copy the skill directories you need from `.agents/skills/` into the same path in the target repository.
 3. **Invocation**: call the skill by name in your agent prompt, e.g. `run repo-scout` or `run angular-developer`.
-
-### Install `lihai-engineering`
-
-`lihai-engineering` can also be installed for all your projects with one of these commands.
-
-With [`npx skills`](https://github.com/vercel-labs/skills), in a terminal:
-
-```bash
-npx skills add lihai1/ai-agent-playbook --skill lihai-engineering -g -a claude-code
-```
-
-As a plugin, inside a Claude Code session (2.1.275 or later):
-
-```
-/plugin install lihai-engineering --marketplace lihai1/ai-agent-playbook
-```
 
 ## Repository layout
 
