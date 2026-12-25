@@ -1,0 +1,22 @@
+# Planning
+
+Comes on top of `SKILL.md`, which always applies.
+
+## Decisions
+
+- Base recommendations on real online research with sources: compare approaches, similar products and current best practice. Memory alone is not enough.
+- Name every new service or container in the plan before adding it.
+- Record each decision in the same turn, in memory and in the repository: what was chosen and what was rejected.
+
+## The plan
+
+- Show the plan, with its diagrams, and wait for the user's approval before executing.
+- The plan also shows the tests up front, in a friendly, visual way: one diagram of what a test covers (the service, what is real, what is mocked, input and expected result) and one of the order of work. The overview page for people, `overview.html` next to `SKILL.md`, shows the style.
+- Save the work plan in the project's docs before starting the work.
+- **Real feature or change:** spec, then all the code, then the tests, then verify. Use the Superpowers flow to brainstorm, plan and verify, but its test-first step does not apply to new features: the order in `testing.md` does.
+- Keep diagrams with the specs: one high-level architecture, the flows, and one per service showing the external services it talks to.
+
+## Carrying it out
+
+- Whether to carry on alone after that is decided case by case. Ask the user each time, and never take an earlier go-ahead from another plan or project as the answer.
+- Once the user says to carry on with this plan until it is done, work through it without asking at each step. Make small reversible choices yourself and log them.

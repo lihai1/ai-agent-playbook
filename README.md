@@ -33,6 +33,7 @@ A curated library of agent skills and a reusable project-context template for De
 | `devops-developer` | Implement scoped Docker, Compose, Kubernetes, Helm, Makefile, CI/CD, and deployment changes using existing repository conventions and safe defaults. |
 | `go-developer` | Implement scoped Go backend changes and focused tests using the repository's current Go version, architecture, naming, and libraries. |
 | `langgraph-human-in-the-loop` | Use when implementing human-in-the-loop patterns, pausing for approval, or handling errors in LangGraph. Covers `interrupt()`, `Command(resume=...)`, approval/validation workflows, and the 4-tier error handling strategy. |
+| `lihai-engineering` | Apply one engineer's working rules to any software work: approvals, request boundaries, planning, code first and then integration tests, debugging, `make` as CI, Docker, and secrets. Detailed rules load on demand from `references/`; `overview.html` is a visual summary for people, in Hebrew. |
 | `python-developer` | Implement scoped Python changes and focused tests using `pytest-describe`, the repository's current Python version, and existing libraries. |
 | `repo-scout` | Inspect a repository without editing it and return the exact files, conventions, dependencies, and commands needed for a requested change. |
 | `solution-planner` | Produce a minimal file-level implementation plan with acceptance criteria from a request and repository findings. Do not implement. |
