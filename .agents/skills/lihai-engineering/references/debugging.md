@@ -18,6 +18,4 @@ When the user asks you to find bugs in general, not to fix a known one:
 - Skip those questions when the project runs in dev, it is already up, and the user said what to check (for example, bugs in the UI). Start checking; changing test data is allowed.
 - A general request usually means find and report only. If it isn't clear whether the user wants fixes too, ask. Fix nothing until the user chooses what to fix.
 - Report as in "many problems" under Reporting in `SKILL.md`: most serious first, with proof for each bug.
-- Read the project's list of open issues before you start, so a known bug is not reported as new, and update it at the end.
-
-**The list of open issues:** each project keeps one in its repository. If the project already has a similar file, keep working with it, in its own structure, and don't start a second one. Only when there is none, create `docs/backlog/pending-issues.md`. Give each issue an ID, what is wrong and what to do, grouped by urgency (found in QA, before production, later). Move a fixed one to "Done" with the commit that fixed it. Never write a secret value in it.
+- Read the project's list of bugs (see "The backlog" in `SKILL.md`) before you start, so a known bug is not reported as new, and update it at the end.

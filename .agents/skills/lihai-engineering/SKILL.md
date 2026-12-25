@@ -7,6 +7,10 @@ description: Use when doing any software engineering work, in any repository or 
 
 Rules that apply to all projects. A repository's own `AGENTS.md` holds the project-only rules; where it differs from this skill, follow the repository.
 
+Work on the project the session is open in. When the user asks about several projects, read the `AGENTS.md` of each one first.
+
+Don't read a project's `docs/agent/rules/`, even when its `AGENTS.md` says to: it is a copy of these rules.
+
 ## Which file to read next
 
 This file holds the rules that apply to all work. The rest is in `references/`. Read only the files the work needs, before you start it. For a bug, that is `references/debugging.md` alone.
@@ -27,11 +31,22 @@ This file holds the rules that apply to all work. The rest is in `references/`. 
 - Ask every time before running several agents in parallel. Say why it would or would not be efficient, in time and in quality of the work.
 - **Production:** always ask the user before any action that changes the system. Looking without changing anything needs no question.
 
+## Spec driven
+
+- **Work is always spec driven,** in every project, including a new one or a task that has just come in. The order: spec, diagrams and docs, then the user's approval, then all the code, then the tests.
+- If the project has no spec, write it first: from the code when there is code, from the user's request when there isn't.
+
+## The backlog
+
+- Every project keeps two backlog files in its repository: tasks in `docs/backlog/tasks.md` and bugs in `docs/backlog/bugs.md`. If the project already keeps them another way, continue there, in its own structure, and don't start a second list.
+- Read them before you start work. Add what is postponed or found on the way, and update them when the work ends.
+- Each item has an ID, what it is and what to do, grouped by urgency (found in QA, before production, later). A finished one moves to "Done" with its commit. Never write a secret value in them.
+
 ## The request
 
 - **Main guideline: stay inside the request.** Do not touch existing code that is unrelated to it, and do not change the inputs or outputs of existing functions. When there is a reason to do otherwise, give it in a sentence or two, tell the user before doing it, and let the user decide.
 - **A fix is precise.** Asked to fix something, change only the lines that cause the problem, where they stand. Do not delete, rename or restructure commands or functions, and do not invent new ones. If a bigger change seems needed, say so in a sentence and wait for the user's answer.
-- **Small task** (one-liner, quick fix, question): skip the spec-first process in `references/planning.md` and do it.
+- **Small task** (one-liner, quick fix, question): skip the spec-first process and do it. If it changes what the spec or the docs say, update them in the same change.
 - Finish all the work you were given first. Then run all the tests related to the feature, analyze every failure, fix each one with a failing test first, and rerun until everything passes.
 
 ## Safety
@@ -71,4 +86,4 @@ This file holds the rules that apply to all work. The rest is in `references/`. 
 
 ## Lasting guidelines
 
-- When the user gives a lasting guideline, corrects you, or asks for the same thing again, offer to update this skill.
+- When the user gives a lasting guideline, corrects you, or asks for the same thing again, see "Where a new guideline goes" in `references/upkeep.md`: this skill, or only the project's `AGENTS.md`.

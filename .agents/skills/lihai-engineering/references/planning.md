@@ -15,6 +15,9 @@ Comes on top of `SKILL.md`, which always applies.
 - The plan also shows the tests up front, in a friendly, visual way: one diagram of what a test covers (the service, what is real, what is mocked, input and expected result) and one of the order of work. The overview page for people, `overview.html` next to `SKILL.md`, shows the style.
 - Save the work plan in the project's docs before starting the work.
 - **Real feature or change:** spec, then all the code, then the tests, then verify. Use the Superpowers flow to brainstorm, plan and verify, but its test-first step does not apply to new features: the order in `testing.md` does.
+- Before the code of a feature, update the project's spec, diagrams and docs. If the code ends up different, update them again in the same change.
+- Keep the project's own docs structure, and don't reorganize it. Whatever the structure, the docs must cover four things: what the system must do, the flows with diagrams, the architecture, and the decisions with their reasons. Add only what is missing.
+- A project with no docs gets: `docs/REQUIREMENTS.md`, `docs/FLOWS.md`, `docs/ARCHITECTURE.md`, and one `docs/ADR-001-name.md` per big decision (ADR: architecture decision record).
 - Keep diagrams with the specs: one high-level architecture, the flows, and one per service showing the external services it talks to.
 
 ## Carrying it out
