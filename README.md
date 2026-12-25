@@ -2,6 +2,24 @@
 
 A curated library of agent skills and a reusable project-context template for Devin, Windsurf, and other agent-first workflows.
 
+## Latest: `lihai-engineering`
+
+One engineer's working rules for any software work: approvals, request boundaries, planning, building, testing, debugging, DevOps, and secrets. See the visual overview, [in English](docs/lihai-engineering/overview.en.md) or [in Hebrew](docs/lihai-engineering/overview.md), or the [skill itself](.agents/skills/lihai-engineering/SKILL.md).
+
+Install it for all your projects with one of these commands.
+
+With [`npx skills`](https://github.com/vercel-labs/skills), in a terminal:
+
+```bash
+npx skills add lihai1/ai-agent-playbook --skill lihai-engineering -g -a claude-code
+```
+
+As a plugin, inside a Claude Code session (2.1.275 or later):
+
+```
+/plugin install lihai-engineering --marketplace lihai1/ai-agent-playbook
+```
+
 ## What's inside
 
 - `.agents/skills/` — role- and task-specific skill definitions. Drop the ones you need into a repo's `.agents/skills/`, or install them in your agent's global skills path.

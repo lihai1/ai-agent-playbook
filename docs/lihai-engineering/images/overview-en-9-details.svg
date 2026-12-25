@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="3230" viewBox="0 0 1100 3230">
+<style>:root{color-scheme:light dark;--bg:light-dark(#fff,#111614);--ink:light-dark(#12201b,#eef4f1);--dim:light-dark(#4b5a54,#a9b8b1);--soft:light-dark(#f1f5f3,#1a211e);--line:light-dark(#d5dfda,#33403b);
+--ag:light-dark(#d3e8de,#24483c);--agi:light-dark(#123a2e,#dcefe6);--you:light-dark(#d6e4f5,#26405a);--youi:light-dark(#14304d,#dde9f8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+.page{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Rubik,Arial,sans-serif;min-height:100%}
+section,header,footer{padding:44px 55px}
+section>*,header>*,footer>*{max-width:1040px;margin-inline:auto}
+header{background:var(--soft)}
+h1{font-size:46px;line-height:1.1;margin-block:0 24px}
+h2{font-size:30px;line-height:1.2;margin-block:0 14px}
+h3{font-size:19px;margin:0 0 12px;padding-block-end:8px;border-block-end:1px solid var(--line)}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s}
+.chat{display:grid;gap:0;align-content:start}
+.m{display:grid;grid-template-columns:26px 64px 1fr;gap:10px;align-items:baseline;padding:9px 0;line-height:1.35;border-block-end:1px solid var(--line)}
+.m::before{counter-increment:s;content:counter(s,decimal-leading-zero);font:500 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--dim)}
+.m small{justify-self:start;font-size:14px;font-weight:500;padding:1px 9px;border-radius:99px}
+.m.y,.m.a{background:none;color:var(--ink);justify-self:stretch;border-radius:0}
+.m.y small{background:var(--you);color:var(--youi)}.m.a small{background:var(--ag);color:var(--agi)}
+.y{background:var(--you);color:var(--youi);justify-self:start;border-start-start-radius:4px}
+.a{background:var(--ag);color:var(--agi);justify-self:end;border-start-end-radius:4px}
+.note{color:var(--dim);margin-block:22px 0}
+ul{list-style:none;padding:0;margin-block:0}
+.yes{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+.yes li{padding-block:11px;border-block-end:1px solid var(--line)}
+.yes b{font-weight:500}.yes span{color:var(--dim);display:block;font-size:15px}
+.deep{background:var(--soft)}
+.q{border-block-end:1px solid var(--line);padding-block:20px;display:grid;grid-template-columns:minmax(200px,1fr) 2fr;gap:8px 32px}
+.qh b{display:block;font-size:19px;font-weight:700;margin-block-end:4px}.qh span{color:var(--dim)}
+bdi{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em}
+.in{padding:0}.in p{margin-block:0 10px;max-width:66ch}
+dl{margin:0;display:grid;grid-template-columns:minmax(120px,1fr) 2fr;gap:0 20px}
+dt,dd{margin:0;padding-block:9px;border-block-start:1px solid var(--line)}dt{font-weight:500}
+.t{display:inline-block;padding:2px 10px;border-radius:99px;font-size:15px;font-weight:500}
+.t.y{border-radius:99px}.t.a{border-radius:99px}
+.lead{color:var(--dim);margin-block:0 24px}
+section h3{margin-block-start:30px;border:0;padding:0}
+.bx{background:var(--soft);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px;line-height:1.35;justify-self:stretch}
+.bx b{display:block;font-size:16px;font-weight:700}
+.bx.a{background:var(--ag);color:var(--agi);border-color:transparent}.bx.y{background:var(--you);color:var(--youi);border-color:transparent}
+.bx.mk{border:1.5px dashed var(--youi)}
+.dia{display:grid;gap:6px;text-align:center}.dia i{font-style:normal;color:var(--dim);align-self:center}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(100%,640px);margin-inline:auto}
+.io{display:grid;grid-template-columns:1fr 20px 1.3fr 20px 1fr;gap:4px}
+.two.w{width:100%;margin-inline:auto}
+.cap{margin:8px 0 0;color:var(--dim);font-size:15px}
+.flow{display:grid;grid-template-columns:1fr 24px 1fr 24px 1fr;gap:8px;align-items:start}.flow>i{font-style:normal;color:var(--dim);align-self:center;text-align:center;font-size:20px}
+.flow .dia{gap:4px}.dia i.lp{font-size:14px}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.five{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.four{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+footer{color:var(--dim);font-size:15px}
+
+.soft{background:var(--soft)}</style>
+<foreignObject x="0" y="0" width="1100" height="3230">
+<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="en" dir="ltr" style="height:3230px">
+<section class="deep"><h2>The details</h2>
+<article class="q"><div class="qh"><div><b>How do I know it works?</b><span>You see proof, after the work and after every fix.</span></div></div><div class="in">
+<div class="dia"><div class="bx a"><b>The work or the fix is ready</b></div><i>↓</i>
+<div class="cases"><div class="bx"><b>There is a UI</b>real screenshots of the running system</div><div class="bx"><b>No UI</b>the request sent, the response received and the test results, in a diagram</div><div class="bx"><b>It can't be shown</b>the agent says so, and why</div></div></div>
+<div class="dia" style="margin-block-start:22px"><div class="bx y"><b>You asked if something in the code is really so</b>For example: are all the services on the same network?</div><i>↓</i>
+<div class="two w"><div class="bx a"><b>1. The lines themselves</b>in the chat, as they look on GitHub</div><div class="bx a"><b>2. The link</b>only after the lines</div></div></div></div></article>
+<article class="q"><div class="qh"><div><b>What happens when there is a bug?</b><span>A bug that our work caused, the agent fixes. In the other cases, you decide.</span></div></div><div class="in">
+<div class="dia"><div class="bx"><b>A bug is found</b>Which kind?</div><i>↓</i>
+<div class="cases"><div class="bx a"><b>We caused it</b>the agent fixes it and continues</div><div class="bx a"><b>An easy conflict with the requirements</b>the agent resolves it, and tells you in a line</div><div class="bx y"><b>It could do harm</b>the agent stops and explains, you decide</div><div class="bx y"><b>You asked to handle it</b>an explanation and options, you choose</div><div class="bx y"><b>Unrelated to the request</b>the agent reports, you decide</div></div></div></div></article>
+<article class="q"><div class="qh"><div><b>What is settled when a design crosses services?</b><span>The hard cases, already in the plan.</span></div></div><div class="in">
+<div class="dia"><div class="three"><div class="bx a"><b>Failure</b>what happens when something goes down</div><div class="bx a"><b>Retry</b>what happens when it is tried again</div><div class="bx a"><b>Duplicate message</b>what happens when the same message arrives twice</div></div>
+<div class="two w"><div class="bx a"><b>Compatibility</b>how it works with what already runs</div><div class="bx a"><b>Rollout</b>how the change enters the system</div></div></div></div></article>
+<article class="q"><div class="qh"><div><b>How is the code written?</b><span>In the style of the existing code, with updated docs.</span></div></div><div class="in">
+<div class="dia"><div class="bx a"><b>1. Reads the existing code first</b>and continues in the same style and structure, with the versions, libraries and tools already there. Something new goes in only when there is a proven need</div><i>↓</i>
+<div class="bx a"><b>2. Writes without duplicating</b>shared code goes into helper functions</div><i>↓</i>
+<div class="bx a"><b>3. Updates the docs</b>in the same change as the code</div></div>
+<div class="three" style="margin-block-start:22px"><div class="bx a"><b>Doesn't swallow errors</b>handles them, or passes them on with what was being done when it happened</div><div class="bx a"><b>Closes what it opened</b>connections, subscriptions and background work</div><div class="bx a"><b>Generated files</b>not edited by hand, the generator is run instead</div></div>
+<div class="two w" style="margin-block-start:22px"><div class="dia"><div class="bx"><b>Does the database structure change?</b></div><i>↓</i><div class="bx a"><b>Only with a <bdi>migration</bdi></b>a file that records every change to the tables</div></div>
+<div class="dia"><div class="bx"><b>Do services talk to each other?</b></div><i>↓</i><div class="bx a"><b>One contract file</b>for example <bdi>proto</bdi>, and each service's code is generated from it</div></div></div></div></article>
+<article class="q"><div class="qh"><div><b>How is a screen built?</b><span>In any framework, with what the project already has.</span></div></div><div class="in">
+<div class="dia"><div class="bx a"><b>1. Uses what exists</b>the project's components, colors, spacing and styles</div><i>↓</i>
+<div class="bx a"><b>2. Handles every state of the screen</b></div>
+<div class="three"><div class="bx"><b>Loading</b></div><div class="bx"><b>Empty</b></div><div class="bx"><b>Error</b></div><div class="bx"><b>Success</b></div><div class="bx"><b>Disabled</b></div><div class="bx"><b>Narrow screen</b></div></div><i>↓</i>
+<div class="bx a"><b>3. Works with a keyboard and a screen reader</b>visible focus, labels and enough contrast</div></div></div></article>
+<article class="q"><div class="qh"><div><b>What does a fix look like?</b><span>Precise: only the lines that cause the problem.</span></div></div><div class="in">
+<div class="dia"><div class="bx y"><b>You asked to fix something</b></div><i>↓</i>
+<div class="cases"><div class="bx a"><b>Changes the faulty line</b>in the place where it is</div><div class="bx a"><b>Everything else stays</b>no commands deleted, no new ones invented</div><div class="bx y"><b>Is a bigger change needed?</b>the agent explains in a sentence, you decide</div></div></div></div></article>
+<article class="q"><div class="qh"><div><b>Where are my secrets?</b><span>On your computer, outside git. The agent doesn't read the values.</span></div></div><div class="in">
+<dl><dt>A project's secrets</dt><dd>a local <bdi>.env</bdi> file, next to a <bdi>.env.example</bdi> with no values</dd>
+<dt>Keys for several projects</dt><dd>HashiCorp Vault, a secrets store in a container. If it doesn't exist, the agent asks whether to set it up. It must not be deleted without your explicit approval</dd>
+<dt>What an agent gets</dt><dd>only limited development keys, never production ones</dd></dl></div></article>
+<article class="q"><div class="qh"><div><b>How are the projects built?</b><span>Every project stands alone, and is built and checked with make commands.</span></div></div><div class="in">
+<dl><dt>Stands alone</dt><dd>runs on someone else's computer too, from any folder</dd>
+<dt>CI</dt><dd>automatic checking and building. These are make commands, with no Jenkins script</dd>
+<dt>Docker Compose</dt><dd>one complete file for each type of deployment</dd>
+<dt>Logs</dt><dd>every error is logged. Important functions also log their start and result</dd>
+<dt>Instructions for agents</dt><dd>one <bdi>AGENTS.md</bdi> in each project, for all the tools</dd>
+<dt>WSL</dt><dd>always up. The agent never shuts it down</dd></dl></div></article>
+</section><footer><div>December 26, 2026. The full rules are in <bdi>SKILL.md</bdi> and in the seven files next to it.</div></footer>
+</div>
+</foreignObject>
+</svg>

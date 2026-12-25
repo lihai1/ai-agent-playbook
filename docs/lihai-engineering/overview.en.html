@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The engineering skill at a glance</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111614);--ink:light-dark(#12201b,#eef4f1);--dim:light-dark(#4b5a54,#a9b8b1);--soft:light-dark(#f1f5f3,#1a211e);--line:light-dark(#d5dfda,#33403b);
+--ag:light-dark(#d3e8de,#24483c);--agi:light-dark(#123a2e,#dcefe6);--you:light-dark(#d6e4f5,#26405a);--youi:light-dark(#14304d,#dde9f8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Rubik,Arial,sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+section>*,header>*,footer>*{max-width:1040px;margin-inline:auto}
+header{background:var(--soft)}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.1;margin-block:0 24px}
+h2{font-size:clamp(23px,3vw,30px);line-height:1.2;margin-block:0 14px}
+h3{font-size:19px;margin:0 0 12px;padding-block-end:8px;border-block-end:1px solid var(--line)}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s}
+.chat{display:grid;gap:0;align-content:start}
+.m{display:grid;grid-template-columns:26px 64px 1fr;gap:10px;align-items:baseline;padding:9px 0;line-height:1.35;border-block-end:1px solid var(--line)}
+.m::before{counter-increment:s;content:counter(s,decimal-leading-zero);font:500 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--dim)}
+.m small{justify-self:start;font-size:14px;font-weight:500;padding:1px 9px;border-radius:99px}
+.m.y,.m.a{background:none;color:var(--ink);justify-self:stretch;border-radius:0}
+.m.y small{background:var(--you);color:var(--youi)}.m.a small{background:var(--ag);color:var(--agi)}
+.y{background:var(--you);color:var(--youi);justify-self:start;border-start-start-radius:4px}
+.a{background:var(--ag);color:var(--agi);justify-self:end;border-start-end-radius:4px}
+.note{color:var(--dim);margin-block:22px 0}
+ul{list-style:none;padding:0;margin-block:0}
+.yes{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+.yes li{padding-block:11px;border-block-end:1px solid var(--line)}
+.yes b{font-weight:500}.yes span{color:var(--dim);display:block;font-size:15px}
+.deep{background:var(--soft)}
+.q{border-block-end:1px solid var(--line);padding-block:20px;display:grid;grid-template-columns:minmax(200px,1fr) 2fr;gap:8px 32px}
+.qh b{display:block;font-size:19px;font-weight:700;margin-block-end:4px}.qh span{color:var(--dim)}
+bdi{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em}
+.in{padding:0}.in p{margin-block:0 10px;max-width:66ch}
+dl{margin:0;display:grid;grid-template-columns:minmax(120px,1fr) 2fr;gap:0 20px}
+dt,dd{margin:0;padding-block:9px;border-block-start:1px solid var(--line)}dt{font-weight:500}
+.t{display:inline-block;padding:2px 10px;border-radius:99px;font-size:15px;font-weight:500}
+.t.y{border-radius:99px}.t.a{border-radius:99px}
+.lead{color:var(--dim);margin-block:0 24px}
+section h3{margin-block-start:30px;border:0;padding:0}
+.bx{background:var(--soft);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px;line-height:1.35;justify-self:stretch}
+.bx b{display:block;font-size:16px;font-weight:700}
+.bx.a{background:var(--ag);color:var(--agi);border-color:transparent}.bx.y{background:var(--you);color:var(--youi);border-color:transparent}
+.bx.mk{border:1.5px dashed var(--youi)}
+.dia{display:grid;gap:6px;text-align:center}.dia i{font-style:normal;color:var(--dim);align-self:center}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(100%,640px);margin-inline:auto}
+.io{display:grid;grid-template-columns:1fr 20px 1.3fr 20px 1fr;gap:4px}
+.two.w{width:100%;margin-inline:auto}
+.cap{margin:8px 0 0;color:var(--dim);font-size:15px}
+.flow{display:grid;grid-template-columns:1fr 24px 1fr 24px 1fr;gap:8px;align-items:start}.flow>i{font-style:normal;color:var(--dim);align-self:center;text-align:center;font-size:20px}
+.flow .dia{gap:4px}.dia i.lp{font-size:14px}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.five{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.four{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+footer{color:var(--dim);font-size:15px}
+@media(max-width:680px){.flow{grid-template-columns:1fr}.flow>i{transform:rotate(90deg)}.ph,.yes,.q,.five,.four,.three{grid-template-columns:1fr}.bx{font-size:14px;padding:9px 8px}.bx b{font-size:15px}}
+</style></head><body>
+<header><h1>The agent does the work. You decide.</h1>
+<div class="flow">
+<div><h3>Decide</h3><div class="dia">
+<div class="bx y"><b>1. You ask</b>for something</div><i>↓</i>
+<div class="bx a"><b>2. The agent brings options</b>what each one costs, and a recommendation</div><i>↓</i>
+<div class="bx y"><b>3. You choose</b></div><i>↓</i>
+<div class="bx a"><b>4. The agent writes a spec and a plan</b>with diagrams, docs and tests</div><i>↓</i>
+<div class="bx y"><b>5. You approve the start</b></div>
+</div></div>
+<i>→</i>
+<div><h3>Build</h3><div class="dia">
+<div class="bx a"><b>6. All the code</b>only what you asked for, and the docs change with it</div><i>↓</i>
+<div class="bx a"><b>7. One test</b>until it works perfectly</div><i>↓</i>
+<div class="bx a"><b>8. The other scenarios</b>until everything passes</div>
+</div></div>
+<i>→</i>
+<div><h3>Check</h3><div class="dia">
+<div class="bx a"><b>9. The agent shows</b>that it works</div><i>↓</i>
+<div class="bx y"><b>10. You check</b>and ask for fixes</div><i>↓</i>
+<div class="bx a"><b>11. The agent fixes</b>only what is needed, and shows it again</div><i class="lp">↺ back to 10 as many times as needed</i>
+<div class="bx a"><b>12. <bdi>/code-review</bdi></b>ranks each finding: blocker, major or minor, with the file and the fix</div><i>↓</i>
+<div class="bx y"><b>13. You approve the commit</b>with a detailed message</div><i>↓</i>
+<div class="bx y"><b>14. You choose the tests</b>to run before the merge</div>
+</div></div>
+</div>
+<p class="cap">Blue is you, green is the agent.</p>
+<p class="note">A small task skips the process, and if it changes what the docs say, they change with it. Even then, there is no commit without your answer.</p></header>
+
+<section><h2>What the agent reads</h2>
+<p class="lead">One skill. The core is always read, and it points only to the file the work needs.</p>
+<div class="dia"><div class="bx a"><b>The core: <bdi>SKILL.md</bdi></b>approvals, spec, tasks and bugs, request boundaries, safety and reporting</div><i>↓</i>
+<div class="four"><div class="bx"><b>Planning</b><bdi>planning.md</bdi><br>a plan, choosing technology</div><div class="bx"><b>Building</b><bdi>building.md</bdi><br>code, and repeated work</div><div class="bx"><b>UI</b><bdi>ui.md</bdi><br>building and changing a screen</div><div class="bx"><b>Tests</b><bdi>testing.md</bdi><br>what to test and how</div><div class="bx"><b>Debugging</b><bdi>debugging.md</bdi><br>bugs and looking for bugs</div><div class="bx"><b>DevOps</b><bdi>devops.md</bdi><br>running, make, Docker, keys</div><div class="bx"><b>Upkeep</b><bdi>upkeep.md</bdi><br>changing a rule, <bdi>AGENTS.md</bdi></div></div></div></section>
+
+<section><h2>What doesn't happen without your yes</h2>
+<ul class="yes">
+<li><b>Commit</b><span>also after a fix</span></li>
+<li><b>Merge</b><span>you approve which tests run: the feature's, or all of them. For a small DevOps fix, approving the diff is enough</span></li>
+<li><b>A change in production</b><span>looking without changing is allowed</span></li>
+<li><b>Going outside the request</b><span>the agent explains briefly why</span></li>
+<li><b>Several agents in parallel</b><span>the agent explains whether it is efficient</span></li>
+<li><b>Work of more than a few minutes</b><span>with a time estimate</span></li>
+<li><b>Stopping another project that is running</b><span>or running two projects together</span></li>
+</ul></section>
+
+<section><h2>Write first, then build</h2>
+<p class="lead">All work is spec driven: first a spec, a document that says what is being built, and only then the code. Also in a new project, and also for a task that has just come in.</p>
+<h3>The order</h3>
+<div class="five"><div class="bx a"><b>1. Reads</b>the open tasks and bugs</div><div class="bx a"><b>2. Writes a spec</b>with diagrams and docs. No spec yet? It is written first</div><div class="bx y"><b>3. You approve</b></div><div class="bx a"><b>4. Builds</b>all the code, and then the tests</div><div class="bx a"><b>5. Updates</b>the docs, the tasks and the bugs</div></div>
+<h3>The project's docs</h3>
+<div class="four"><div class="bx"><b><bdi>REQUIREMENTS.md</bdi></b>what the system must do</div><div class="bx"><b><bdi>FLOWS.md</bdi></b>the flows, with diagrams</div><div class="bx"><b><bdi>ARCHITECTURE.md</bdi></b>how the system is built</div><div class="bx"><b><bdi>ADR-001-name.md</bdi></b>one big decision, and the reason for it</div></div>
+<p class="cap">These are for a project with no docs. A project that already has them keeps its own structure, and only what is missing is added.</p>
+<h3>The backlog: tasks and bugs, each in its own file</h3>
+<div class="two w"><div class="bx"><b><bdi>docs/backlog/tasks.md</bdi></b>tasks that were postponed or came up on the way</div><div class="bx"><b><bdi>docs/backlog/bugs.md</bdi></b>bugs that were found</div></div>
+<p class="cap">Each item has an ID, what it is and what to do, by urgency. A finished item moves to Done. The project already has a list? Work continues with it.</p>
+</section>
+
+<section><h2>The tests</h2>
+<p class="lead">An integration test checks a whole service through its real interface: all the inputs against the expected results. It matters more than any unit test. The plan you approve shows up front which tests there will be, in a drawing like these.</p>
+<h3>An integration test of one service</h3>
+<div class="dia">
+<div class="two"><div class="bx a"><b>Real database</b>its own container with test data, never the development one</div><div class="bx a"><b>Real message bus</b>a container with test messages</div></div>
+<div class="two ar"><i>↓</i><i>↓</i></div>
+<div class="io"><div class="bx"><b>Send an input</b>HTTP, gRPC or bus</div><i>→</i><div class="bx a"><b>The service under test</b>your real code</div><i>→</i><div class="bx"><b>Check the result</b>against what is expected</div></div>
+<div class="two ar"><i>↑</i><i>↑</i></div>
+<div class="two"><div class="bx y mk"><b>Your other services</b>mock, in the real data structure</div><div class="bx y mk"><b>Google, Facebook</b>mock, in the real data structure</div></div>
+<p class="cap">In this drawing, green is real, and blue with a dashed line is simulated.</p>
+</div>
+<h3>The order of work</h3>
+<div class="five"><div class="bx a"><b>1. All the code</b>develop first</div><div class="bx a"><b>2. One test</b>until it is perfect</div><div class="bx a"><b>3. The other tests</b>on the same base</div><div class="bx a"><b>4. Run</b>all the feature's tests</div><div class="bx y"><b>5. The agent asks you</b>before a commit and before every merge: the feature's tests, or all?</div></div>
+<h3>What happens in every run</h3>
+<div class="five"><div class="bx"><b>Containers</b>start once</div><div class="bx"><b>One login</b>serves them all</div><div class="bx"><b>One big scenario</b>from start to end</div><div class="bx"><b>A few more</b>each up to a minute</div><div class="bx"><b>Cleanup</b>deletes what was created</div></div>
+<h3>A small DevOps fix</h3>
+<div class="three"><div class="bx a"><b>1. No tests</b>and no question about which to run</div><div class="bx a"><b>2. Shows the diff</b>what was there and what changed</div><div class="bx y"><b>3. You approve</b>and the fix goes in</div></div>
+<h3>Beyond the single service</h3>
+<div class="three"><div class="bx"><b>Sanity against Google or Facebook</b>a real login that can't break anything</div><div class="bx"><b>A change only in the UI</b>a mock server is usually enough</div><div class="bx"><b>A change in several parts of the system</b>the full system, with UI tests</div></div>
+</section>
+
+<section><h2>The make commands</h2>
+<p class="lead">The same commands in every project, as far as they apply to it. They are the CI: everything needed to build and check.</p>
+<div class="three"><div class="bx"><b>Run</b><bdi>up</bdi> starts everything<br><bdi>health</bdi> what is up<br><bdi>logs-SERVICE</bdi> one service's logs<br><bdi>stop</bdi> stops</div><div class="bx"><b>Check the code</b><bdi>lint</bdi> mistakes and style<br><bdi>secret-scan</bdi> no secret in the code<br><bdi>build</bdi> builds everything</div><div class="bx"><b>Tests</b><bdi>test-SERVICE</bdi> one service<br><bdi>test-feature</bdi> one feature<br><bdi>test-system</bdi> the full system, with UI<br><bdi>test-sanity</bdi> against Google or Facebook<br><bdi>test</bdi> all the tests</div></div>
+<h3><bdi>make ci</bdi>: everything in one command</h3>
+<div class="three"><div class="bx a"><b>1. Checks the code</b></div><div class="bx a"><b>2. Builds</b></div><div class="bx a"><b>3. Runs the tests</b></div></div>
+<p class="cap">Stops at the first failure.</p>
+<h3>What may be deleted</h3>
+<div class="three"><div class="bx a"><b><bdi>stop</bdi> and <bdi>clean</bdi></b>don't delete data. If a project already does it differently, that's fine</div><div class="bx a"><b><bdi>docker compose down -v</bdi></b>deletes only the project's own volumes</div><div class="bx y"><b>Other projects</b>no command may touch their containers or data</div></div>
+<h3>What a container looks like</h3>
+<div class="three"><div class="bx a"><b>A fixed version</b>no <bdi>latest</bdi> tag, which changes by itself</div><div class="bx a"><b>health check</b>an automatic check that the container works</div><div class="bx a"><b>No root</b>runs without admin permissions, where possible</div></div>
+<h3>Something you will want again, like demo screenshots</h3>
+<div class="five"><div class="bx a"><b>1. Recognizes</b>that you will want it again, without waiting to be asked</div><div class="bx a"><b>2. A script</b>one <bdi>make</bdi> command, and all the settings fixed</div><div class="bx a"><b>3. A guide</b>an MD file in the docs, next to the results</div><div class="bx a"><b>4. A link</b>a line in <bdi>AGENTS.md</bdi></div><div class="bx a"><b>5. Improves</b>the script and the guide, when there is a better way</div></div>
+<p class="cap">For example <bdi>make screenshots</bdi>: the same screens, order, size and data every time. The project already has such a command? It is used.</p>
+</section>
+
+<section><h2>Looking for bugs</h2>
+<p class="lead">You asked to find bugs, without pointing to a specific one. The agent usually only finds and reports, and nothing is fixed until you choose.</p>
+<h3>What happens, in order</h3>
+<div class="five"><div class="bx a"><b>1. Reads the bugs</b>already known in the project</div><div class="bx a"><b>2. Checks</b>the system itself, with proof for every bug</div><div class="bx a"><b>3. Reports</b>in the chat, and updates the bugs file</div><div class="bx y"><b>4. You choose</b>what to fix</div><div class="bx a"><b>5. Fixes</b>shows proof, and waits for commit approval</div></div>
+<h3>When you are asked before starting</h3>
+<div class="two w"><div class="bx y"><b>A general request</b>How much to check: sanity, only the UI, or everything? May data change?</div><div class="bx a"><b>The project already runs in dev, and you said what to check</b>starts without asking. Test data may change</div></div>
+<h3>Where the bugs appear</h3>
+<div class="two w"><div class="bx"><b>The report, in the chat</b>how many there are, the serious ones first. One line per bug: what breaks and where</div><div class="bx"><b>The bugs file, <bdi>docs/backlog/bugs.md</bdi></b>an ID, what doesn't work and what to do, by urgency. A fixed bug moves to Done</div></div>
+</section>
+
+<section><h2>How the rules are updated</h2>
+<p class="lead">There are two places: the skill, for all projects, and an <bdi>AGENTS.md</bdi> file in each project. Each of them improves separately.</p>
+<h3>Where a new guideline goes</h3>
+<div class="dia"><div class="bx y"><b>You give a lasting guideline</b>or correct the agent, or ask for the same thing again</div><i>↓</i>
+<div class="three"><div class="bx a"><b>True for all projects</b>goes into the skill, after your yes</div><div class="bx a"><b>Only for this project</b>goes into its <bdi>AGENTS.md</bdi>, and the agent shows you the line</div><div class="bx y"><b>Not clear</b>the agent asks you</div></div></div>
+<h3>A new rule in the skill</h3>
+<div class="four"><div class="bx a"><b>1. The agent suggests</b>one line</div><div class="bx y"><b>2. You say yes</b>and only then something changes</div><div class="bx a"><b>3. Everything updates together</b>the rule, this page in Hebrew and in English, and the pictures</div><div class="bx a"><b>4. The agent shows</b>only what changed, with a translation</div></div>
+<p class="cap">One script builds the pictures, and checks that both languages have the same structure.</p>
+<h3><bdi>AGENTS.md</bdi> of a project</h3>
+<div class="four"><div class="bx"><b>Written from the code</b>only what is really in it</div><div class="bx"><b>Stands on its own</b>works without the skill too, and doesn't mention it</div><div class="bx"><b>Learns from the work</b>A more efficient way was found after long work? It is written there</div><div class="bx"><b>A copy of the rules</b>in <bdi>docs/agent/rules/</bdi>. When the skill is loaded, it is skipped</div></div>
+<p class="cap">In <bdi>AGENTS.md</bdi> too, you see every new line, and the commit waits for your approval. You asked about several projects? The agent first reads the file of each one.</p>
+</section>
+
+<section class="deep"><h2>The details</h2>
+<article class="q"><div class="qh"><div><b>How do I know it works?</b><span>You see proof, after the work and after every fix.</span></div></div><div class="in">
+<div class="dia"><div class="bx a"><b>The work or the fix is ready</b></div><i>↓</i>
+<div class="cases"><div class="bx"><b>There is a UI</b>real screenshots of the running system</div><div class="bx"><b>No UI</b>the request sent, the response received and the test results, in a diagram</div><div class="bx"><b>It can't be shown</b>the agent says so, and why</div></div></div>
+<div class="dia" style="margin-block-start:22px"><div class="bx y"><b>You asked if something in the code is really so</b>For example: are all the services on the same network?</div><i>↓</i>
+<div class="two w"><div class="bx a"><b>1. The lines themselves</b>in the chat, as they look on GitHub</div><div class="bx a"><b>2. The link</b>only after the lines</div></div></div></div></article>
+<article class="q"><div class="qh"><div><b>What happens when there is a bug?</b><span>A bug that our work caused, the agent fixes. In the other cases, you decide.</span></div></div><div class="in">
+<div class="dia"><div class="bx"><b>A bug is found</b>Which kind?</div><i>↓</i>
+<div class="cases"><div class="bx a"><b>We caused it</b>the agent fixes it and continues</div><div class="bx a"><b>An easy conflict with the requirements</b>the agent resolves it, and tells you in a line</div><div class="bx y"><b>It could do harm</b>the agent stops and explains, you decide</div><div class="bx y"><b>You asked to handle it</b>an explanation and options, you choose</div><div class="bx y"><b>Unrelated to the request</b>the agent reports, you decide</div></div></div></div></article>
+<article class="q"><div class="qh"><div><b>What is settled when a design crosses services?</b><span>The hard cases, already in the plan.</span></div></div><div class="in">
+<div class="dia"><div class="three"><div class="bx a"><b>Failure</b>what happens when something goes down</div><div class="bx a"><b>Retry</b>what happens when it is tried again</div><div class="bx a"><b>Duplicate message</b>what happens when the same message arrives twice</div></div>
+<div class="two w"><div class="bx a"><b>Compatibility</b>how it works with what already runs</div><div class="bx a"><b>Rollout</b>how the change enters the system</div></div></div></div></article>
+<article class="q"><div class="qh"><div><b>How is the code written?</b><span>In the style of the existing code, with updated docs.</span></div></div><div class="in">
+<div class="dia"><div class="bx a"><b>1. Reads the existing code first</b>and continues in the same style and structure, with the versions, libraries and tools already there. Something new goes in only when there is a proven need</div><i>↓</i>
+<div class="bx a"><b>2. Writes without duplicating</b>shared code goes into helper functions</div><i>↓</i>
+<div class="bx a"><b>3. Updates the docs</b>in the same change as the code</div></div>
+<div class="three" style="margin-block-start:22px"><div class="bx a"><b>Doesn't swallow errors</b>handles them, or passes them on with what was being done when it happened</div><div class="bx a"><b>Closes what it opened</b>connections, subscriptions and background work</div><div class="bx a"><b>Generated files</b>not edited by hand, the generator is run instead</div></div>
+<div class="two w" style="margin-block-start:22px"><div class="dia"><div class="bx"><b>Does the database structure change?</b></div><i>↓</i><div class="bx a"><b>Only with a <bdi>migration</bdi></b>a file that records every change to the tables</div></div>
+<div class="dia"><div class="bx"><b>Do services talk to each other?</b></div><i>↓</i><div class="bx a"><b>One contract file</b>for example <bdi>proto</bdi>, and each service's code is generated from it</div></div></div></div></article>
+<article class="q"><div class="qh"><div><b>How is a screen built?</b><span>In any framework, with what the project already has.</span></div></div><div class="in">
+<div class="dia"><div class="bx a"><b>1. Uses what exists</b>the project's components, colors, spacing and styles</div><i>↓</i>
+<div class="bx a"><b>2. Handles every state of the screen</b></div>
+<div class="three"><div class="bx"><b>Loading</b></div><div class="bx"><b>Empty</b></div><div class="bx"><b>Error</b></div><div class="bx"><b>Success</b></div><div class="bx"><b>Disabled</b></div><div class="bx"><b>Narrow screen</b></div></div><i>↓</i>
+<div class="bx a"><b>3. Works with a keyboard and a screen reader</b>visible focus, labels and enough contrast</div></div></div></article>
+<article class="q"><div class="qh"><div><b>What does a fix look like?</b><span>Precise: only the lines that cause the problem.</span></div></div><div class="in">
+<div class="dia"><div class="bx y"><b>You asked to fix something</b></div><i>↓</i>
+<div class="cases"><div class="bx a"><b>Changes the faulty line</b>in the place where it is</div><div class="bx a"><b>Everything else stays</b>no commands deleted, no new ones invented</div><div class="bx y"><b>Is a bigger change needed?</b>the agent explains in a sentence, you decide</div></div></div></div></article>
+<article class="q"><div class="qh"><div><b>Where are my secrets?</b><span>On your computer, outside git. The agent doesn't read the values.</span></div></div><div class="in">
+<dl><dt>A project's secrets</dt><dd>a local <bdi>.env</bdi> file, next to a <bdi>.env.example</bdi> with no values</dd>
+<dt>Keys for several projects</dt><dd>HashiCorp Vault, a secrets store in a container. If it doesn't exist, the agent asks whether to set it up. It must not be deleted without your explicit approval</dd>
+<dt>What an agent gets</dt><dd>only limited development keys, never production ones</dd></dl></div></article>
+<article class="q"><div class="qh"><div><b>How are the projects built?</b><span>Every project stands alone, and is built and checked with make commands.</span></div></div><div class="in">
+<dl><dt>Stands alone</dt><dd>runs on someone else's computer too, from any folder</dd>
+<dt>CI</dt><dd>automatic checking and building. These are make commands, with no Jenkins script</dd>
+<dt>Docker Compose</dt><dd>one complete file for each type of deployment</dd>
+<dt>Logs</dt><dd>every error is logged. Important functions also log their start and result</dd>
+<dt>Instructions for agents</dt><dd>one <bdi>AGENTS.md</bdi> in each project, for all the tools</dd>
+<dt>WSL</dt><dd>always up. The agent never shuts it down</dd></dl></div></article>
+</section>
+<footer><div>December 26, 2026. The full rules are in <bdi>SKILL.md</bdi> and in the seven files next to it.</div></footer>
+</body></html>

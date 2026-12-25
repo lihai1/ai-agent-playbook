@@ -1,0 +1,16 @@
+{
+  "name": "ai-agent-playbook",
+  "description": "Agent skills from the AI Agent Playbook",
+  "owner": {
+    "name": "lihai1"
+  },
+  "plugins": [
+    {
+      "name": "lihai-engineering",
+      "description": "Engineering working rules for any software project",
+      "source": "./.agents/skills/lihai-engineering",
+      "strict": false,
+      "skills": ["./"]
+    }
+  ]
+}
