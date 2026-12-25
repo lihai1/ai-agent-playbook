@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """Builds the pictures behind overview.md and overview.en.md from the two HTML pages.
 
-    python3 scripts/build_overview.py                                build all the pictures
-    python3 scripts/build_overview.py --check                        write nothing, only check
-    python3 scripts/build_overview.py --height en-3-approvals=560    also set a picture's height
+The pages are in docs/lihai-engineering/ of the skill's repository. Run it in a clone of
+that repository, not in an installed copy of the skill.
+
+    build_overview.py                                build all the pictures
+    build_overview.py --check                        write nothing, only check
+    build_overview.py --height en-3-approvals=560    also set a picture's height
 
 Needs only Python. Each <header> or <section> of a page becomes one picture, in the order
 the pictures appear in the page's .md file. A picture keeps the height it already has.
@@ -12,7 +15,8 @@ Writes nothing when the two languages differ in structure or a page does not fit
 import argparse, os, re, sys
 import xml.etree.ElementTree as ET
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), *[".."] * 4))
+ROOT = os.path.join(REPO, "docs", "lihai-engineering")
 WIDTH = 1100
 PAGES = (("overview.html", "overview.md", "he", "rtl"), ("overview.en.html", "overview.en.md", "en", "ltr"))
 # An image can be scaled, so sizes that depend on the window become fixed ones.
@@ -112,6 +116,8 @@ def main():
             fail(f"write it as NAME=PIXELS, not {item}")
         heights[item.split("=")[0]] = int(item.split("=")[1])
 
+    if not os.path.isdir(ROOT):
+        fail(f"no {ROOT}. Run it in a clone of the skill's repository, not in an installed copy")
     check_languages()
     pictures = {}
     for page in PAGES:

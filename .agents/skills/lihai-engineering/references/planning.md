@@ -12,7 +12,7 @@ Comes on top of `SKILL.md`, which always applies.
 ## The plan
 
 - Show the plan, with its diagrams, and wait for the user's approval before executing.
-- The plan also shows the tests up front, in a friendly, visual way: one diagram of what a test covers (the service, what is real, what is mocked, input and expected result) and one of the order of work. The overview page for people, `overview.html` next to `SKILL.md`, shows the style.
+- The plan also shows the tests up front, in a friendly, visual way: one diagram of what a test covers (the service, what is real, what is mocked, input and expected result) and one of the order of work. Use boxes and arrows with few words: green for what is real, blue with a dashed line for what is mocked.
 - Save the work plan in the project's docs before starting the work.
 - **Real feature or change:** spec, then all the code, then the tests, then verify. Use the Superpowers flow to brainstorm, plan and verify, but its test-first step does not apply to new features: the order in `testing.md` does.
 - Before the code of a feature, update the project's spec, diagrams and docs. If the code ends up different, update them again in the same change.

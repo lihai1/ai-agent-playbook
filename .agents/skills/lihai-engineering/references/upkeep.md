@@ -47,12 +47,13 @@ Comes on top of `SKILL.md`, which always applies.
 - Keep it simple: merge into an existing rule when one covers it, and remove a rule that the new one replaces.
 - Keep every rule general: true for any project, language or framework.
 - Put a new rule in the `references/` file it belongs to. A rule that applies to all work goes in `SKILL.md`. A new file also gets its line in the list in `SKILL.md`.
-- Once the user approves a rule, update everything that shows it in the same change, without being asked: the overview pages for people in Hebrew (`overview.html`, `overview.md`) and in English (`overview.en.html`, `overview.en.md`), their pictures in `images/`, and the README if it is affected. They all say the same as the rules.
+- Work in the skill's own repository, `https://github.com/lihai1/ai-agent-playbook`, not in an installed copy. If the session is not open in it, clone it to a temporary folder. The skill is in `.agents/skills/lihai-engineering/`, and the overview pages for people are in `docs/lihai-engineering/`. If you can't reach the repository, say that the pages were not updated.
+- Once the user approves a rule, update everything that shows it in the same change, without being asked: the overview pages in Hebrew (`overview.html`, `overview.md`) and in English (`overview.en.html`, `overview.en.md`), their pictures in `images/`, and the README if it is affected. They all say the same as the rules.
 - On the overview pages, draw the new rule as part of the process it belongs to, not only as a line of text. Keep the style: little to read, everything open without clicking, soft green and blue.
 - Make the pages with these steps, always the same way:
   1. Change the text or drawing in `overview.html` (Hebrew).
   2. Make the same change in the same place in `overview.en.html` (English).
-  3. Run `python3 scripts/build_overview.py` from the skill's folder. It stops if the two pages differ in structure, and otherwise builds all the pictures. A new part of the page first needs its picture's line in both `.md` files.
+  3. Run `python3 .agents/skills/lihai-engineering/scripts/build_overview.py` from the repository's root. It stops if the two pages differ in structure, and otherwise builds all the pictures. A new part of the page first needs its picture's line in both `.md` files.
   4. Look at each picture it lists as changed. If text is cut or there is empty space, set the height with `--height` and look again.
   5. Run it with `--check`. It must say that all the pictures are up to date.
 - When you find a better way to make the pages, improve the script and these steps.
