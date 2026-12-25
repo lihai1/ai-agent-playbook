@@ -156,6 +156,11 @@ footer{color:var(--dim);font-size:15px}
 <div class="two w"><div class="bx y"><b>A general request</b>How much to check: sanity, only the UI, or everything? May data change?</div><div class="bx a"><b>The project already runs in dev, and you said what to check</b>starts without asking. Test data may change</div></div>
 <h3>Where the bugs appear</h3>
 <div class="two w"><div class="bx"><b>The report, in the chat</b>how many there are, the serious ones first. One line per bug: what breaks and where</div><div class="bx"><b>The bugs file, <bdi>docs/backlog/bugs.md</bdi></b>an ID, what doesn't work and what to do, by urgency. A fixed bug moves to Done</div></div>
+<h3>Following a message between services</h3>
+<div class="four"><div class="bx"><b>UI</b>sends a request</div><div class="bx"><b>Server</b>sends a message</div><div class="bx"><b>Message bus</b>passes it on</div><div class="bx"><b>The service</b>receives it and answers</div></div>
+<p class="cap">The path is worked out from the architecture, the diagrams and the code, up to the answer that returns to the UI.</p>
+<div class="five"><div class="bx a"><b>1. Works out the path</b>who sends, what, and who receives</div><div class="bx a"><b>2. Marks gaps</b>a message nobody sends or nobody receives</div><div class="bx a"><b>3. Follows the logs</b>one real action, step by step</div><div class="bx a"><b>4. Finds the stop</b>the last step that worked, and the first that didn't</div><div class="bx a"><b>5. Shows you</b>a diagram, a log line for every step, and options for a fix</div></div>
+<p class="cap">Nothing changes on the way, except a missing log that is added.</p>
 </section>
 
 <section><h2>How the rules are updated</h2>
@@ -168,6 +173,7 @@ footer{color:var(--dim);font-size:15px}
 <p class="cap">One script builds the pictures, and checks that both languages have the same structure.</p>
 <h3><bdi>AGENTS.md</bdi> of a project</h3>
 <div class="four"><div class="bx"><b>Written from the code</b>only what is really in it</div><div class="bx"><b>Stands on its own</b>works without the skill too, and doesn't mention it</div><div class="bx"><b>Learns from the work</b>A more efficient way was found after long work? It is written there</div><div class="bx"><b>A copy of the rules</b>in <bdi>docs/agent/rules/</bdi>. When the skill is loaded, it is skipped</div></div>
+<p class="cap">It also says how to look for a bug by the path of the messages, and a line that is no longer true is corrected together with the code. No such file in the project? The agent offers to create it.</p>
 <p class="cap">In <bdi>AGENTS.md</bdi> too, you see every new line, and the commit waits for your approval. You asked about several projects? The agent first reads the file of each one.</p>
 </section>
 
@@ -206,7 +212,7 @@ footer{color:var(--dim);font-size:15px}
 <dl><dt>Stands alone</dt><dd>runs on someone else's computer too, from any folder</dd>
 <dt>CI</dt><dd>automatic checking and building. These are make commands, with no Jenkins script</dd>
 <dt>Docker Compose</dt><dd>one complete file for each type of deployment</dd>
-<dt>Logs</dt><dd>every error is logged. Important functions also log their start and result</dd>
+<dt>Logs</dt><dd>every error is logged. Important functions also log their start and result. A message between services is logged by the sender and by the receiver</dd>
 <dt>Instructions for agents</dt><dd>one <bdi>AGENTS.md</bdi> in each project, for all the tools</dd>
 <dt>WSL</dt><dd>always up. The agent never shuts it down</dd></dl></div></article>
 </section>

@@ -10,6 +10,7 @@ Comes on top of `SKILL.md`, which always applies.
 - Change the structure of a database only through a migration, a file that records each change to the tables.
 - When services talk to each other, keep one contract file between them (for example the `proto` file of gRPC), and generate each service's code from it.
 - Every function logs when it returns an error. Important functions (core logic and critical operations) also log when they start and when they return a result.
+- When a request or a message passes from one part of the system to another, both sides log it: the sender logs what it sent and to whom, the receiver logs what it got and from whom. The logs alone then show the whole path.
 - Every project stands alone: it must run in someone else's environment, under another root folder. Nothing in a repository depends on the user's home folder or personal tools.
 - Use the versions, libraries and tools the project already has. Add a new library, framework or layer of abstraction only when there is a proven need.
 - Never edit generated files by hand. Run the project's generator.

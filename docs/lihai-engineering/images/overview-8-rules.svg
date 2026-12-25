@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="810" viewBox="0 0 1100 810">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="840" viewBox="0 0 1100 840">
 <style>:root{color-scheme:light dark;--bg:light-dark(#fff,#111614);--ink:light-dark(#12201b,#eef4f1);--dim:light-dark(#4b5a54,#a9b8b1);--soft:light-dark(#f1f5f3,#1a211e);--line:light-dark(#d5dfda,#33403b);
 --ag:light-dark(#d3e8de,#24483c);--agi:light-dark(#123a2e,#dcefe6);--you:light-dark(#d6e4f5,#26405a);--youi:light-dark(#14304d,#dde9f8)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -51,8 +51,8 @@ section h3{margin-block-start:30px;border:0;padding:0}
 footer{color:var(--dim);font-size:15px}
 
 .soft{background:var(--soft)}</style>
-<foreignObject x="0" y="0" width="1100" height="810">
-<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="he" dir="rtl" style="height:810px">
+<foreignObject x="0" y="0" width="1100" height="840">
+<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="he" dir="rtl" style="height:840px">
 <section><h2>איך הכללים מתעדכנים</h2>
 <p class="lead">יש שני מקומות: הסקיל, לכל הפרויקטים, וקובץ <bdi>AGENTS.md</bdi> בכל פרויקט. כל אחד מהם משתפר בנפרד.</p>
 <h3>לאן נכנסת הנחיה חדשה</h3>
@@ -63,6 +63,7 @@ footer{color:var(--dim);font-size:15px}
 <p class="cap">סקריפט אחד בונה את התמונות, ובודק ששתי השפות באותו מבנה.</p>
 <h3><bdi>AGENTS.md</bdi> של פרויקט</h3>
 <div class="four"><div class="bx"><b>נכתב מהקוד</b>רק מה שבאמת נמצא בו</div><div class="bx"><b>עומד לבד</b>עובד גם בלי הסקיל, ולא מזכיר אותו</div><div class="bx"><b>לומד מהעבודה</b>נמצאה דרך יעילה יותר אחרי עבודה ארוכה? היא נרשמת בו</div><div class="bx"><b>עותק של הכללים</b>ב-<bdi>docs/agent/rules/</bdi>. כשהסקיל טעון, מדלגים עליו</div></div>
+<p class="cap">כתוב בו גם איך מחפשים באג לפי המסלול של ההודעות, ושורה שכבר לא נכונה מתוקנת יחד עם הקוד. אין קובץ כזה בפרויקט? הסוכן מציע ליצור אותו.</p>
 <p class="cap">גם ב-<bdi>AGENTS.md</bdi> אתה רואה כל שורה חדשה, והקומיט מחכה לאישור שלך. שאלת על כמה פרויקטים? הסוכן קורא קודם את הקובץ של כל אחד.</p>
 </section>
 </div>

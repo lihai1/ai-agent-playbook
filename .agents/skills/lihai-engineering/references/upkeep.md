@@ -11,6 +11,7 @@ Comes on top of `SKILL.md`, which always applies.
 ## AGENTS.md
 
 - Keep one `AGENTS.md` per repository as the single instructions file for every IDE and agent. Add what would save the next session effort.
+- No file yet: offer the user to create it when you start work in the project, and let the user decide.
 - New file: read the code first, then follow the structure of the user's other projects: what the project is, layout, `make` commands, services, API, database and environment variables (only those it has), conventions, gotchas. Write only what you found in the code.
 - Existing file: keep its structure and text. Add what is missing, and correct a line when the code it describes changes.
 - It must stand on its own, because not every session uses this skill. End it with these two sections if they are missing:
@@ -21,6 +22,7 @@ Comes on top of `SKILL.md`, which always applies.
   - The user makes the big decisions. Stay inside the request.
   - Work is spec driven: update the spec, diagrams and docs, get approval, then all the code, then the tests.
   - Tasks are in `docs/backlog/tasks.md` and bugs in `docs/backlog/bugs.md` (write here the project's real paths): read them before you start, add what you find or postpone, and update them when you finish.
+  - When you look for a bug, first work out the path from the architecture: which service sends each request or message, which service it should reach, and what comes next, for example UI, server, message bus, service. Then follow it step by step in the logs. The flows are in `docs/FLOWS.md` (write here the project's real path).
   - Ask before every commit, merge and production change.
   - Keep secrets out of git. Never read or print their values.
   - Say "done" only after running it and showing proof. Never show something fake as real.
@@ -32,6 +34,7 @@ Comes on top of `SKILL.md`, which always applies.
   - When the user gives a lasting guideline for this project, corrects you, or asks for the same thing again, add it to this file.
   - When something took long work or a lot of thinking and you found a more efficient way, add that way here in one or two lines, without being asked, so the next session starts from it. Only a way that you ran and that worked.
   - When the work makes something the user is likely to want again, such as demo screenshots, add a script with one `make` command and a guide in the docs, and link them here. When a better way is found, improve them too.
+  - When the code changes and a line here is no longer true, correct it in the same change.
   - Merge it with a similar rule if there is one, and remove what it replaces.
   - Show the user the exact line. The commit still waits for approval.
   - If it may hold for all projects, ask the user where it belongs.

@@ -14,7 +14,7 @@ These are pictures of the page [`overview.en.html`](overview.en.html), so it can
 
 ![The make commands: run, check the code, tests, what may be deleted, what a container looks like and what is done with things made again and again](images/overview-en-6-make.svg)
 
-![Looking for bugs: what happens in order, and when you are asked](images/overview-en-7-bugs.svg)
+![Looking for bugs: what happens in order, when you are asked, and how a message is followed between services](images/overview-en-7-bugs.svg)
 
 ![How the rules are updated: where a new guideline goes, a new rule in the skill, and a project's AGENTS.md](images/overview-en-8-rules.svg)
 
