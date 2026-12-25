@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="970" viewBox="0 0 1100 970">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="976" viewBox="0 0 1100 976">
 <style>:root{color-scheme:light dark;--bg:light-dark(#fff,#111614);--ink:light-dark(#12201b,#eef4f1);--dim:light-dark(#4b5a54,#a9b8b1);--soft:light-dark(#f1f5f3,#1a211e);--line:light-dark(#d5dfda,#33403b);
 --ag:light-dark(#d3e8de,#24483c);--agi:light-dark(#123a2e,#dcefe6);--you:light-dark(#d6e4f5,#26405a);--youi:light-dark(#14304d,#dde9f8)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -51,8 +51,8 @@ section h3{margin-block-start:30px;border:0;padding:0}
 footer{color:var(--dim);font-size:15px}
 
 .soft{background:var(--soft)}</style>
-<foreignObject x="0" y="0" width="1100" height="970">
-<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="en" dir="ltr" style="height:970px">
+<foreignObject x="0" y="0" width="1100" height="976">
+<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="en" dir="ltr" style="height:976px">
 <section><h2>Looking for bugs</h2>
 <p class="lead">You asked to find bugs, without pointing to a specific one. The agent usually only finds and reports, and nothing is fixed until you choose.</p>
 <h3>What happens, in order</h3>
@@ -64,7 +64,7 @@ footer{color:var(--dim);font-size:15px}
 <h3>Following a message between services</h3>
 <div class="four"><div class="bx"><b>UI</b>sends a request</div><div class="bx"><b>Server</b>sends a message</div><div class="bx"><b>Message bus</b>passes it on</div><div class="bx"><b>The service</b>receives it and answers</div></div>
 <p class="cap">The path is worked out from the architecture, the diagrams and the code, up to the answer that returns to the UI.</p>
-<div class="five"><div class="bx a"><b>1. Works out the path</b>who sends, what, and who receives</div><div class="bx a"><b>2. Marks gaps</b>a message nobody sends or nobody receives</div><div class="bx a"><b>3. Follows the logs</b>one real action, step by step</div><div class="bx a"><b>4. Finds the stop</b>the last step that worked, and the first that didn't</div><div class="bx a"><b>5. Shows you</b>a diagram, a log line for every step, and options for a fix</div></div>
+<div class="five" style="margin-block-start:14px"><div class="bx a"><b>1. Works out the path</b>who sends, what, and who receives</div><div class="bx a"><b>2. Marks gaps</b>a message nobody sends or nobody receives</div><div class="bx a"><b>3. Follows the logs</b>one real action, step by step</div><div class="bx a"><b>4. Finds the stop</b>the last step that worked, and the first that didn't</div><div class="bx a"><b>5. Shows you</b>a diagram, a log line for every step, and options for a fix</div></div>
 <p class="cap">Nothing changes on the way, except a missing log that is added.</p>
 </section>
 </div>

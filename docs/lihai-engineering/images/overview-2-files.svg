@@ -56,7 +56,7 @@ footer{color:var(--dim);font-size:15px}
 <section><h2>מה הסוכן קורא</h2>
 <p class="lead">סקיל אחד. הליבה נקראת תמיד, והיא מפנה רק לקובץ שהעבודה צריכה.</p>
 <div class="dia"><div class="bx a"><b>הליבה: <bdi>SKILL.md</bdi></b>אישורים, spec, משימות ובאגים, גבולות הבקשה, בטיחות ודיווח</div><i>↓</i>
-<div class="four"><div class="bx"><b>תכנון</b><bdi>planning.md</bdi><br/>תוכנית ובחירת טכנולוגיה</div><div class="bx"><b>בנייה</b><bdi>building.md</bdi><br/>כתיבת קוד, ודברים שחוזרים</div><div class="bx"><b>UI</b><bdi>ui.md</bdi><br/>בנייה ושינוי של מסך</div><div class="bx"><b>טסטים</b><bdi>testing.md</bdi><br/>מה בודקים ואיך</div><div class="bx"><b>דיבאג</b><bdi>debugging.md</bdi><br/>באגים וחיפוש באגים</div><div class="bx"><b>DevOps</b><bdi>devops.md</bdi><br/>הרצה, make, Docker, מפתחות</div><div class="bx"><b>תחזוקה</b><bdi>upkeep.md</bdi><br/>שינוי כלל, <bdi>AGENTS.md</bdi></div></div></div></section>
+<div class="four"><div class="bx"><b>תכנון</b><bdi>planning.md</bdi><br/>תוכנית ובחירת טכנולוגיה, סקירה</div><div class="bx"><b>בנייה</b><bdi>building.md</bdi><br/>כתיבת קוד, ודברים שחוזרים</div><div class="bx"><b>UI</b><bdi>ui.md</bdi><br/>בנייה ושינוי של מסך</div><div class="bx"><b>טסטים</b><bdi>testing.md</bdi><br/>מה בודקים ואיך</div><div class="bx"><b>דיבאג</b><bdi>debugging.md</bdi><br/>באגים וחיפוש באגים</div><div class="bx"><b>DevOps</b><bdi>devops.md</bdi><br/>הרצה, make, Docker, מפתחות</div><div class="bx"><b>תחזוקה</b><bdi>upkeep.md</bdi><br/>שינוי כלל, <bdi>AGENTS.md</bdi></div></div></div></section>
 </div>
 </foreignObject>
 </svg>

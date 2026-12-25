@@ -87,7 +87,7 @@ footer{color:var(--dim);font-size:15px}
 <section><h2>מה הסוכן קורא</h2>
 <p class="lead">סקיל אחד. הליבה נקראת תמיד, והיא מפנה רק לקובץ שהעבודה צריכה.</p>
 <div class="dia"><div class="bx a"><b>הליבה: <bdi>SKILL.md</bdi></b>אישורים, spec, משימות ובאגים, גבולות הבקשה, בטיחות ודיווח</div><i>↓</i>
-<div class="four"><div class="bx"><b>תכנון</b><bdi>planning.md</bdi><br>תוכנית ובחירת טכנולוגיה</div><div class="bx"><b>בנייה</b><bdi>building.md</bdi><br>כתיבת קוד, ודברים שחוזרים</div><div class="bx"><b>UI</b><bdi>ui.md</bdi><br>בנייה ושינוי של מסך</div><div class="bx"><b>טסטים</b><bdi>testing.md</bdi><br>מה בודקים ואיך</div><div class="bx"><b>דיבאג</b><bdi>debugging.md</bdi><br>באגים וחיפוש באגים</div><div class="bx"><b>DevOps</b><bdi>devops.md</bdi><br>הרצה, make, Docker, מפתחות</div><div class="bx"><b>תחזוקה</b><bdi>upkeep.md</bdi><br>שינוי כלל, <bdi>AGENTS.md</bdi></div></div></div></section>
+<div class="four"><div class="bx"><b>תכנון</b><bdi>planning.md</bdi><br>תוכנית ובחירת טכנולוגיה, סקירה</div><div class="bx"><b>בנייה</b><bdi>building.md</bdi><br>כתיבת קוד, ודברים שחוזרים</div><div class="bx"><b>UI</b><bdi>ui.md</bdi><br>בנייה ושינוי של מסך</div><div class="bx"><b>טסטים</b><bdi>testing.md</bdi><br>מה בודקים ואיך</div><div class="bx"><b>דיבאג</b><bdi>debugging.md</bdi><br>באגים וחיפוש באגים</div><div class="bx"><b>DevOps</b><bdi>devops.md</bdi><br>הרצה, make, Docker, מפתחות</div><div class="bx"><b>תחזוקה</b><bdi>upkeep.md</bdi><br>שינוי כלל, <bdi>AGENTS.md</bdi></div></div></div></section>
 
 <section><h2>מה לא קורה בלי כן שלך</h2>
 <ul class="yes">
@@ -104,6 +104,7 @@ footer{color:var(--dim);font-size:15px}
 <p class="lead">כל עבודה היא spec driven: קודם spec, מסמך שאומר מה בונים, ורק אחריו הקוד. גם בפרויקט חדש, וגם במשימה שרק הגיעה.</p>
 <h3>הסדר</h3>
 <div class="five"><div class="bx a"><b>1. קורא</b>את המשימות והבאגים הפתוחים</div><div class="bx a"><b>2. כותב spec</b>עם תרשימים ומסמכים. אין spec? הוא נכתב קודם</div><div class="bx y"><b>3. אתה מאשר</b></div><div class="bx a"><b>4. בונה</b>כל הקוד, ואחריו הטסטים</div><div class="bx a"><b>5. מעדכן</b>את המסמכים, המשימות והבאגים</div></div>
+<p class="cap">התוכנית מראה גם קטעי קוד קצרים של החלקים המרכזיים. בפיצ'ר חדש היא אומרת אם כדאי להוסיף הגדרה שמפעילה ומכבה אותו.</p>
 <h3>המסמכים של הפרויקט</h3>
 <div class="four"><div class="bx"><b><bdi>REQUIREMENTS.md</bdi></b>מה המערכת צריכה לעשות</div><div class="bx"><b><bdi>FLOWS.md</bdi></b>התהליכים, עם תרשימים</div><div class="bx"><b><bdi>ARCHITECTURE.md</bdi></b>איך המערכת בנויה</div><div class="bx"><b><bdi>ADR-001-name.md</bdi></b>החלטה גדולה אחת, והסיבה לה</div></div>
 <p class="cap">אלה לפרויקט בלי מסמכים. פרויקט שכבר יש לו ממשיך במבנה שלו, ומוסיפים רק מה שחסר.</p>
@@ -127,6 +128,9 @@ footer{color:var(--dim);font-size:15px}
 <div class="five"><div class="bx a"><b>1. כל הקוד</b>קודם מפתחים</div><div class="bx a"><b>2. טסט אחד</b>עד שהוא מושלם</div><div class="bx a"><b>3. שאר הטסטים</b>על אותו בסיס</div><div class="bx a"><b>4. מריצים</b>כל טסטי הפיצ'ר</div><div class="bx y"><b>5. שואלים אותך</b>לפני קומיט ולפני כל מרג': טסטי הפיצ'ר, או הכל?</div></div>
 <h3>מה קורה בכל הרצה</h3>
 <div class="five"><div class="bx"><b>קונטיינרים</b>עולים פעם אחת</div><div class="bx"><b>לוגין אחד</b>משמש את כולם</div><div class="bx"><b>תרחיש גדול</b>מההתחלה לסוף</div><div class="bx"><b>עוד כמה</b>כל אחד עד דקה</div><div class="bx"><b>ניקוי</b>מוחק מה שנוצר</div></div>
+<h3>איך נראה טסט אחד</h3>
+<div class="three"><div class="bx a"><b>1. מכין</b>את הקלט</div><div class="bx a"><b>2. מריץ</b>את מה שנבדק</div><div class="bx a"><b>3. בודק</b>את הפלט מול מה שמצפים</div></div>
+<p class="cap">טסט עם כמה שלבים מריץ אותם ברצף, ולכל שלב יש שם, כך שרואים מיד איזה שלב נשבר. טסט אף פעם לא בודק רק הודעה שהוא עצמו שלח.</p>
 <h3>תיקון DevOps קטן</h3>
 <div class="three"><div class="bx a"><b>1. בלי טסטים</b>וגם לא שואלים אילו להריץ</div><div class="bx a"><b>2. מראה את הדיף</b>מה היה ומה השתנה</div><div class="bx y"><b>3. אתה מאשר</b>והתיקון נכנס</div></div>
 <h3>מעבר לשירות הבודד</h3>
@@ -159,7 +163,7 @@ footer{color:var(--dim);font-size:15px}
 <h3>לעקוב אחרי הודעה בין שירותים</h3>
 <div class="four"><div class="bx"><b>UI</b>שולח בקשה</div><div class="bx"><b>שרת</b>שולח הודעה</div><div class="bx"><b>Message bus</b>מעביר אותה הלאה</div><div class="bx"><b>השירות</b>מקבל אותה ועונה</div></div>
 <p class="cap">את המסלול מבינים מהארכיטקטורה, מהתרשימים ומהקוד, עד התשובה שחוזרת ל-UI.</p>
-<div class="five"><div class="bx a"><b>1. מבין את המסלול</b>מי שולח, מה, ומי מקבל</div><div class="bx a"><b>2. מסמן חורים</b>הודעה שאף אחד לא שולח או לא מקבל</div><div class="bx a"><b>3. עוקב בלוגים</b>פעולה אמיתית אחת, שלב אחרי שלב</div><div class="bx a"><b>4. מוצא איפה נעצר</b>השלב האחרון שעבד, והראשון שלא</div><div class="bx a"><b>5. מראה לך</b>תרשים, שורת לוג לכל שלב ואפשרויות לתיקון</div></div>
+<div class="five" style="margin-block-start:14px"><div class="bx a"><b>1. מבין את המסלול</b>מי שולח, מה, ומי מקבל</div><div class="bx a"><b>2. מסמן חורים</b>הודעה שאף אחד לא שולח או לא מקבל</div><div class="bx a"><b>3. עוקב בלוגים</b>פעולה אמיתית אחת, שלב אחרי שלב</div><div class="bx a"><b>4. מוצא איפה נעצר</b>השלב האחרון שעבד, והראשון שלא</div><div class="bx a"><b>5. מראה לך</b>תרשים, שורת לוג לכל שלב ואפשרויות לתיקון</div></div>
 <p class="cap">שום דבר לא משתנה בדרך, חוץ מהוספת לוג במקום שחסר.</p>
 </section>
 
@@ -185,7 +189,8 @@ footer{color:var(--dim);font-size:15px}
 <div class="two w"><div class="bx a"><b>1. השורות עצמן</b>בצ'אט, כמו שהן נראות ב-GitHub</div><div class="bx a"><b>2. הלינק</b>רק אחרי השורות</div></div></div></div></article>
 <article class="q"><div class="qh"><div><b>מה קורה כשיש באג?</b><span>באג שהעבודה שלנו גרמה, הסוכן מתקן. בשאר אתה מחליט.</span></div></div><div class="in">
 <div class="dia"><div class="bx"><b>נמצא באג</b>איזה סוג?</div><i>↓</i>
-<div class="cases"><div class="bx a"><b>אנחנו גרמנו</b>הסוכן מתקן וממשיך</div><div class="bx a"><b>התנגשות קלה עם הדרישות</b>הסוכן פותר, ומספר לך בשורה</div><div class="bx y"><b>יכול לפגוע</b>הסוכן עוצר ומסביר, אתה מחליט</div><div class="bx y"><b>ביקשת לטפל בו</b>הסבר ואפשרויות, אתה בוחר</div><div class="bx y"><b>לא קשור לבקשה</b>הסוכן מדווח, אתה מחליט</div></div></div></div></article>
+<div class="cases"><div class="bx a"><b>אנחנו גרמנו</b>הסוכן מתקן וממשיך</div><div class="bx a"><b>התנגשות קלה עם הדרישות</b>הסוכן פותר, ומספר לך בשורה</div><div class="bx y"><b>יכול לפגוע</b>הסוכן עוצר ומסביר, אתה מחליט</div><div class="bx y"><b>ביקשת לטפל בו</b>הסבר ואפשרויות, אתה בוחר</div><div class="bx y"><b>לא קשור לבקשה</b>הסוכן מדווח, אתה מחליט</div></div></div>
+<p class="cap">משהו עבד ואז נשבר? הסוכן מוצא את הקומיט האחרון שעבד, ומראה איזה שינוי שבר אותו ומה האפשרויות לתיקון.</p></div></article>
 <article class="q"><div class="qh"><div><b>מה קובעים כשעיצוב חוצה שירותים?</b><span>את המקרים הקשים, כבר בתוכנית.</span></div></div><div class="in">
 <div class="dia"><div class="three"><div class="bx a"><b>כישלון</b>מה קורה כשמשהו נופל</div><div class="bx a"><b>ניסיון חוזר</b>מה קורה כשמנסים שוב</div><div class="bx a"><b>הודעה כפולה</b>מה קורה כשאותה הודעה מגיעה פעמיים</div></div>
 <div class="two w"><div class="bx a"><b>תאימות</b>איך זה עובד עם מה שכבר רץ</div><div class="bx a"><b>עלייה לאוויר</b>איך השינוי נכנס למערכת</div></div></div></div></article>
@@ -194,8 +199,11 @@ footer{color:var(--dim);font-size:15px}
 <div class="bx a"><b>2. כותב בלי לשכפל</b>קוד משותף יוצא לפונקציות עזר</div><i>↓</i>
 <div class="bx a"><b>3. מעדכן את המסמכים</b>באותו שינוי עם הקוד</div></div>
 <div class="three" style="margin-block-start:22px"><div class="bx a"><b>לא בולע שגיאות</b>מטפל בהן, או מעביר הלאה עם מה שנעשה כשזה קרה</div><div class="bx a"><b>סוגר מה שפתח</b>חיבורים, מנויים ועבודות רקע</div><div class="bx a"><b>קבצים שנוצרו אוטומטית</b>לא עורך ביד, אלא מריץ את הגנרטור</div></div>
+<div class="two w" style="margin-block-start:22px"><div class="bx a"><b>שמות ברורים</b>השם אומר מה הדבר עושה. שינוי שם או העברת קוד לא משנים את ההתנהגות</div><div class="bx a"><b>תלויות שלא בשימוש</b>תלות שהשינוי השאיר בלי שימוש מוסרת, מהקוד ומה-image של הקונטיינר. על אחרות מדווחים לך</div></div>
 <div class="two w" style="margin-block-start:22px"><div class="dia"><div class="bx"><b>משתנה מבנה הדאטהבייס?</b></div><i>↓</i><div class="bx a"><b>רק ב-<bdi>migration</bdi></b>קובץ שמתעד כל שינוי בטבלאות</div></div>
 <div class="dia"><div class="bx"><b>שירותים מדברים ביניהם?</b></div><i>↓</i><div class="bx a"><b>קובץ חוזה אחד</b>למשל <bdi>proto</bdi>, והקוד של כל שירות נוצר ממנו</div></div></div></div></article>
+<article class="q"><div class="qh"><div><b>מה אני מקבל כשאני מבקש סקירה?</b><span>תשובה כנה, ואתה בוחר מה לתקן.</span></div></div><div class="in">
+<div class="two w"><div class="bx a"><b>התיעוד מול הקוד</b>כל פער: מה כתוב בתיעוד, מה הקוד עושה ומה האפשרויות לתיקון</div><div class="bx a"><b>המערכת כולה</b>ארכיטקטורה, קוד וטסטים: מה טוב, מה חלש ומה לתקן קודם</div></div></div></article>
 <article class="q"><div class="qh"><div><b>איך בונים מסך?</b><span>בכל פריימוורק, עם מה שכבר יש בפרויקט.</span></div></div><div class="in">
 <div class="dia"><div class="bx a"><b>1. משתמש במה שקיים</b>הרכיבים, הצבעים, הרווחים והסגנונות של הפרויקט</div><i>↓</i>
 <div class="bx a"><b>2. מטפל בכל מצב של המסך</b></div>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1180" viewBox="0 0 1100 1180">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1345" viewBox="0 0 1100 1345">
 <style>:root{color-scheme:light dark;--bg:light-dark(#fff,#111614);--ink:light-dark(#12201b,#eef4f1);--dim:light-dark(#4b5a54,#a9b8b1);--soft:light-dark(#f1f5f3,#1a211e);--line:light-dark(#d5dfda,#33403b);
 --ag:light-dark(#d3e8de,#24483c);--agi:light-dark(#123a2e,#dcefe6);--you:light-dark(#d6e4f5,#26405a);--youi:light-dark(#14304d,#dde9f8)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -51,8 +51,8 @@ section h3{margin-block-start:30px;border:0;padding:0}
 footer{color:var(--dim);font-size:15px}
 
 .soft{background:var(--soft)}</style>
-<foreignObject x="0" y="0" width="1100" height="1180">
-<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="he" dir="rtl" style="height:1180px">
+<foreignObject x="0" y="0" width="1100" height="1345">
+<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="he" dir="rtl" style="height:1345px">
 <section><h2>הטסטים</h2>
 <p class="lead">טסט אינטגרציה בודק שירות שלם דרך הממשק האמיתי שלו: כל הקלטים מול התוצאות הצפויות. זה חשוב יותר מכל יוניט טסט. התוכנית שאתה מאשר מראה מראש אילו טסטים יהיו, בציור כמו אלה.</p>
 <h3>טסט אינטגרציה של שירות אחד</h3>
@@ -68,6 +68,9 @@ footer{color:var(--dim);font-size:15px}
 <div class="five"><div class="bx a"><b>1. כל הקוד</b>קודם מפתחים</div><div class="bx a"><b>2. טסט אחד</b>עד שהוא מושלם</div><div class="bx a"><b>3. שאר הטסטים</b>על אותו בסיס</div><div class="bx a"><b>4. מריצים</b>כל טסטי הפיצ'ר</div><div class="bx y"><b>5. שואלים אותך</b>לפני קומיט ולפני כל מרג': טסטי הפיצ'ר, או הכל?</div></div>
 <h3>מה קורה בכל הרצה</h3>
 <div class="five"><div class="bx"><b>קונטיינרים</b>עולים פעם אחת</div><div class="bx"><b>לוגין אחד</b>משמש את כולם</div><div class="bx"><b>תרחיש גדול</b>מההתחלה לסוף</div><div class="bx"><b>עוד כמה</b>כל אחד עד דקה</div><div class="bx"><b>ניקוי</b>מוחק מה שנוצר</div></div>
+<h3>איך נראה טסט אחד</h3>
+<div class="three"><div class="bx a"><b>1. מכין</b>את הקלט</div><div class="bx a"><b>2. מריץ</b>את מה שנבדק</div><div class="bx a"><b>3. בודק</b>את הפלט מול מה שמצפים</div></div>
+<p class="cap">טסט עם כמה שלבים מריץ אותם ברצף, ולכל שלב יש שם, כך שרואים מיד איזה שלב נשבר. טסט אף פעם לא בודק רק הודעה שהוא עצמו שלח.</p>
 <h3>תיקון DevOps קטן</h3>
 <div class="three"><div class="bx a"><b>1. בלי טסטים</b>וגם לא שואלים אילו להריץ</div><div class="bx a"><b>2. מראה את הדיף</b>מה היה ומה השתנה</div><div class="bx y"><b>3. אתה מאשר</b>והתיקון נכנס</div></div>
 <h3>מעבר לשירות הבודד</h3>

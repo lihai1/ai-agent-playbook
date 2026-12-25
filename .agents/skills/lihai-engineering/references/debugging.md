@@ -9,6 +9,7 @@ Comes on top of `SKILL.md`, which always applies.
   - A conflict that is easy to resolve: resolve it, and tell the user in a line.
   - Something that could do harm: stop, explain it to the user, and let the user decide.
 - **A bug the user asked you specifically to handle:** first explain what breaks and why, with the log or test that shows it, and bring the options for a fix. The user decides.
+- **Something worked and then broke:** find the last commit where it worked, compare it with the code now, and show the user which change broke it and the options to fix it.
 
 ## Following a flow through the system
 

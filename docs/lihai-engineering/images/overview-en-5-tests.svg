@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1220" viewBox="0 0 1100 1220">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1385" viewBox="0 0 1100 1385">
 <style>:root{color-scheme:light dark;--bg:light-dark(#fff,#111614);--ink:light-dark(#12201b,#eef4f1);--dim:light-dark(#4b5a54,#a9b8b1);--soft:light-dark(#f1f5f3,#1a211e);--line:light-dark(#d5dfda,#33403b);
 --ag:light-dark(#d3e8de,#24483c);--agi:light-dark(#123a2e,#dcefe6);--you:light-dark(#d6e4f5,#26405a);--youi:light-dark(#14304d,#dde9f8)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -51,8 +51,8 @@ section h3{margin-block-start:30px;border:0;padding:0}
 footer{color:var(--dim);font-size:15px}
 
 .soft{background:var(--soft)}</style>
-<foreignObject x="0" y="0" width="1100" height="1220">
-<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="en" dir="ltr" style="height:1220px">
+<foreignObject x="0" y="0" width="1100" height="1385">
+<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="en" dir="ltr" style="height:1385px">
 <section><h2>The tests</h2>
 <p class="lead">An integration test checks a whole service through its real interface: all the inputs against the expected results. It matters more than any unit test. The plan you approve shows up front which tests there will be, in a drawing like these.</p>
 <h3>An integration test of one service</h3>
@@ -68,6 +68,9 @@ footer{color:var(--dim);font-size:15px}
 <div class="five"><div class="bx a"><b>1. All the code</b>develop first</div><div class="bx a"><b>2. One test</b>until it is perfect</div><div class="bx a"><b>3. The other tests</b>on the same base</div><div class="bx a"><b>4. Run</b>all the feature's tests</div><div class="bx y"><b>5. The agent asks you</b>before a commit and before every merge: the feature's tests, or all?</div></div>
 <h3>What happens in every run</h3>
 <div class="five"><div class="bx"><b>Containers</b>start once</div><div class="bx"><b>One login</b>serves them all</div><div class="bx"><b>One big scenario</b>from start to end</div><div class="bx"><b>A few more</b>each up to a minute</div><div class="bx"><b>Cleanup</b>deletes what was created</div></div>
+<h3>What one test looks like</h3>
+<div class="three"><div class="bx a"><b>1. Prepares</b>the inputs</div><div class="bx a"><b>2. Runs</b>what is being tested</div><div class="bx a"><b>3. Checks</b>the output against what is expected</div></div>
+<p class="cap">A test with several steps runs them in sequence, and every step has a name, so a failure shows at once which one broke. A test never only checks a message that it sent itself.</p>
 <h3>A small DevOps fix</h3>
 <div class="three"><div class="bx a"><b>1. No tests</b>and no question about which to run</div><div class="bx a"><b>2. Shows the diff</b>what was there and what changed</div><div class="bx y"><b>3. You approve</b>and the fix goes in</div></div>
 <h3>Beyond the single service</h3>

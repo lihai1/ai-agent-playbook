@@ -87,7 +87,7 @@ footer{color:var(--dim);font-size:15px}
 <section><h2>What the agent reads</h2>
 <p class="lead">One skill. The core is always read, and it points only to the file the work needs.</p>
 <div class="dia"><div class="bx a"><b>The core: <bdi>SKILL.md</bdi></b>approvals, spec, tasks and bugs, request boundaries, safety and reporting</div><i>↓</i>
-<div class="four"><div class="bx"><b>Planning</b><bdi>planning.md</bdi><br>a plan, choosing technology</div><div class="bx"><b>Building</b><bdi>building.md</bdi><br>code, and repeated work</div><div class="bx"><b>UI</b><bdi>ui.md</bdi><br>building and changing a screen</div><div class="bx"><b>Tests</b><bdi>testing.md</bdi><br>what to test and how</div><div class="bx"><b>Debugging</b><bdi>debugging.md</bdi><br>bugs and looking for bugs</div><div class="bx"><b>DevOps</b><bdi>devops.md</bdi><br>running, make, Docker, keys</div><div class="bx"><b>Upkeep</b><bdi>upkeep.md</bdi><br>changing a rule, <bdi>AGENTS.md</bdi></div></div></div></section>
+<div class="four"><div class="bx"><b>Planning</b><bdi>planning.md</bdi><br>a plan, choosing technology, a review</div><div class="bx"><b>Building</b><bdi>building.md</bdi><br>code, and repeated work</div><div class="bx"><b>UI</b><bdi>ui.md</bdi><br>building and changing a screen</div><div class="bx"><b>Tests</b><bdi>testing.md</bdi><br>what to test and how</div><div class="bx"><b>Debugging</b><bdi>debugging.md</bdi><br>bugs and looking for bugs</div><div class="bx"><b>DevOps</b><bdi>devops.md</bdi><br>running, make, Docker, keys</div><div class="bx"><b>Upkeep</b><bdi>upkeep.md</bdi><br>changing a rule, <bdi>AGENTS.md</bdi></div></div></div></section>
 
 <section><h2>What doesn't happen without your yes</h2>
 <ul class="yes">
@@ -104,6 +104,7 @@ footer{color:var(--dim);font-size:15px}
 <p class="lead">All work is spec driven: first a spec, a document that says what is being built, and only then the code. Also in a new project, and also for a task that has just come in.</p>
 <h3>The order</h3>
 <div class="five"><div class="bx a"><b>1. Reads</b>the open tasks and bugs</div><div class="bx a"><b>2. Writes a spec</b>with diagrams and docs. No spec yet? It is written first</div><div class="bx y"><b>3. You approve</b></div><div class="bx a"><b>4. Builds</b>all the code, and then the tests</div><div class="bx a"><b>5. Updates</b>the docs, the tasks and the bugs</div></div>
+<p class="cap">The plan also shows short code snippets of the main parts. For a new feature it says whether a setting that turns it on and off is worth it.</p>
 <h3>The project's docs</h3>
 <div class="four"><div class="bx"><b><bdi>REQUIREMENTS.md</bdi></b>what the system must do</div><div class="bx"><b><bdi>FLOWS.md</bdi></b>the flows, with diagrams</div><div class="bx"><b><bdi>ARCHITECTURE.md</bdi></b>how the system is built</div><div class="bx"><b><bdi>ADR-001-name.md</bdi></b>one big decision, and the reason for it</div></div>
 <p class="cap">These are for a project with no docs. A project that already has them keeps its own structure, and only what is missing is added.</p>
@@ -127,6 +128,9 @@ footer{color:var(--dim);font-size:15px}
 <div class="five"><div class="bx a"><b>1. All the code</b>develop first</div><div class="bx a"><b>2. One test</b>until it is perfect</div><div class="bx a"><b>3. The other tests</b>on the same base</div><div class="bx a"><b>4. Run</b>all the feature's tests</div><div class="bx y"><b>5. The agent asks you</b>before a commit and before every merge: the feature's tests, or all?</div></div>
 <h3>What happens in every run</h3>
 <div class="five"><div class="bx"><b>Containers</b>start once</div><div class="bx"><b>One login</b>serves them all</div><div class="bx"><b>One big scenario</b>from start to end</div><div class="bx"><b>A few more</b>each up to a minute</div><div class="bx"><b>Cleanup</b>deletes what was created</div></div>
+<h3>What one test looks like</h3>
+<div class="three"><div class="bx a"><b>1. Prepares</b>the inputs</div><div class="bx a"><b>2. Runs</b>what is being tested</div><div class="bx a"><b>3. Checks</b>the output against what is expected</div></div>
+<p class="cap">A test with several steps runs them in sequence, and every step has a name, so a failure shows at once which one broke. A test never only checks a message that it sent itself.</p>
 <h3>A small DevOps fix</h3>
 <div class="three"><div class="bx a"><b>1. No tests</b>and no question about which to run</div><div class="bx a"><b>2. Shows the diff</b>what was there and what changed</div><div class="bx y"><b>3. You approve</b>and the fix goes in</div></div>
 <h3>Beyond the single service</h3>
@@ -159,7 +163,7 @@ footer{color:var(--dim);font-size:15px}
 <h3>Following a message between services</h3>
 <div class="four"><div class="bx"><b>UI</b>sends a request</div><div class="bx"><b>Server</b>sends a message</div><div class="bx"><b>Message bus</b>passes it on</div><div class="bx"><b>The service</b>receives it and answers</div></div>
 <p class="cap">The path is worked out from the architecture, the diagrams and the code, up to the answer that returns to the UI.</p>
-<div class="five"><div class="bx a"><b>1. Works out the path</b>who sends, what, and who receives</div><div class="bx a"><b>2. Marks gaps</b>a message nobody sends or nobody receives</div><div class="bx a"><b>3. Follows the logs</b>one real action, step by step</div><div class="bx a"><b>4. Finds the stop</b>the last step that worked, and the first that didn't</div><div class="bx a"><b>5. Shows you</b>a diagram, a log line for every step, and options for a fix</div></div>
+<div class="five" style="margin-block-start:14px"><div class="bx a"><b>1. Works out the path</b>who sends, what, and who receives</div><div class="bx a"><b>2. Marks gaps</b>a message nobody sends or nobody receives</div><div class="bx a"><b>3. Follows the logs</b>one real action, step by step</div><div class="bx a"><b>4. Finds the stop</b>the last step that worked, and the first that didn't</div><div class="bx a"><b>5. Shows you</b>a diagram, a log line for every step, and options for a fix</div></div>
 <p class="cap">Nothing changes on the way, except a missing log that is added.</p>
 </section>
 
@@ -185,7 +189,8 @@ footer{color:var(--dim);font-size:15px}
 <div class="two w"><div class="bx a"><b>1. The lines themselves</b>in the chat, as they look on GitHub</div><div class="bx a"><b>2. The link</b>only after the lines</div></div></div></div></article>
 <article class="q"><div class="qh"><div><b>What happens when there is a bug?</b><span>A bug that our work caused, the agent fixes. In the other cases, you decide.</span></div></div><div class="in">
 <div class="dia"><div class="bx"><b>A bug is found</b>Which kind?</div><i>↓</i>
-<div class="cases"><div class="bx a"><b>We caused it</b>the agent fixes it and continues</div><div class="bx a"><b>An easy conflict with the requirements</b>the agent resolves it, and tells you in a line</div><div class="bx y"><b>It could do harm</b>the agent stops and explains, you decide</div><div class="bx y"><b>You asked to handle it</b>an explanation and options, you choose</div><div class="bx y"><b>Unrelated to the request</b>the agent reports, you decide</div></div></div></div></article>
+<div class="cases"><div class="bx a"><b>We caused it</b>the agent fixes it and continues</div><div class="bx a"><b>An easy conflict with the requirements</b>the agent resolves it, and tells you in a line</div><div class="bx y"><b>It could do harm</b>the agent stops and explains, you decide</div><div class="bx y"><b>You asked to handle it</b>an explanation and options, you choose</div><div class="bx y"><b>Unrelated to the request</b>the agent reports, you decide</div></div></div>
+<p class="cap">Something worked and then broke? The agent finds the last commit where it worked, and shows which change broke it and the options to fix it.</p></div></article>
 <article class="q"><div class="qh"><div><b>What is settled when a design crosses services?</b><span>The hard cases, already in the plan.</span></div></div><div class="in">
 <div class="dia"><div class="three"><div class="bx a"><b>Failure</b>what happens when something goes down</div><div class="bx a"><b>Retry</b>what happens when it is tried again</div><div class="bx a"><b>Duplicate message</b>what happens when the same message arrives twice</div></div>
 <div class="two w"><div class="bx a"><b>Compatibility</b>how it works with what already runs</div><div class="bx a"><b>Rollout</b>how the change enters the system</div></div></div></div></article>
@@ -194,8 +199,11 @@ footer{color:var(--dim);font-size:15px}
 <div class="bx a"><b>2. Writes without duplicating</b>shared code goes into helper functions</div><i>↓</i>
 <div class="bx a"><b>3. Updates the docs</b>in the same change as the code</div></div>
 <div class="three" style="margin-block-start:22px"><div class="bx a"><b>Doesn't swallow errors</b>handles them, or passes them on with what was being done when it happened</div><div class="bx a"><b>Closes what it opened</b>connections, subscriptions and background work</div><div class="bx a"><b>Generated files</b>not edited by hand, the generator is run instead</div></div>
+<div class="two w" style="margin-block-start:22px"><div class="bx a"><b>Clear names</b>A name says what the thing does. Renaming or moving code doesn't change how it behaves</div><div class="bx a"><b>Unused dependencies</b>One that the change left unused is removed, from the code and from the container image. Others are reported to you</div></div>
 <div class="two w" style="margin-block-start:22px"><div class="dia"><div class="bx"><b>Does the database structure change?</b></div><i>↓</i><div class="bx a"><b>Only with a <bdi>migration</bdi></b>a file that records every change to the tables</div></div>
 <div class="dia"><div class="bx"><b>Do services talk to each other?</b></div><i>↓</i><div class="bx a"><b>One contract file</b>for example <bdi>proto</bdi>, and each service's code is generated from it</div></div></div></div></article>
+<article class="q"><div class="qh"><div><b>What do I get when I ask for a review?</b><span>An honest answer, and you choose what to fix.</span></div></div><div class="in">
+<div class="two w"><div class="bx a"><b>The docs against the code</b>every gap: what the docs say, what the code does, and the options to fix it</div><div class="bx a"><b>The whole system</b>architecture, code and tests: what is good, what is weak, and what to fix first</div></div></div></article>
 <article class="q"><div class="qh"><div><b>How is a screen built?</b><span>In any framework, with what the project already has.</span></div></div><div class="in">
 <div class="dia"><div class="bx a"><b>1. Uses what exists</b>the project's components, colors, spacing and styles</div><i>↓</i>
 <div class="bx a"><b>2. Handles every state of the screen</b></div>

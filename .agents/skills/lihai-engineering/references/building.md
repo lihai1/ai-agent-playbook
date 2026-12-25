@@ -6,6 +6,8 @@ Comes on top of `SKILL.md`, which always applies.
 
 - **Read the existing code first,** and continue in the same style and structure.
 - **Do not duplicate code.** Shared code goes into helper functions.
+- Use names that say what a thing does. When you rename or move code, its behaviour stays the same.
+- Remove a dependency that your change left unused, from the code and from the container image. Report other unused ones to the user.
 - **Docs change with the code:** update the documentation in the same change as the code it describes.
 - Change the structure of a database only through a migration, a file that records each change to the tables.
 - When services talk to each other, keep one contract file between them (for example the `proto` file of gRPC), and generate each service's code from it.
