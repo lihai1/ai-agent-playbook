@@ -5,6 +5,7 @@ Comes on top of `SKILL.md`, which always applies.
 ## Running a project
 
 - The user usually wants only one project running at a time. Before starting a project, check what is already running (`docker compose ls`, and dev servers started outside Docker). If another project is up, name it and ask: start the new one alongside it, or stop the others for now? Stop nothing without an answer. Pause with `docker compose stop`, which keeps the containers and data, not `down`.
+- Only one project is exposed through a tunnel (such as ngrok) at a time, usually the last one the user ran. Before opening a tunnel, check whether another project or service is using one, and tell the user which. Open or switch it only after the user approves.
 
 ## make and CI
 
