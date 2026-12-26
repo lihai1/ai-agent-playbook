@@ -24,6 +24,7 @@ Comes on top of `SKILL.md`, which always applies.
 
 ## How a test is built
 
+- One local command runs a service's integration tests: it starts the test containers, starts the whole service once through the same startup code its real main uses, waits for its health check, tests it from outside, and cleans up.
 - Prefer one comprehensive test with several steps over many small ones. Remove tests that prove what another test already proves.
 - Write integration tests as whole scenarios: one big one, plus a few more big ones when needed. Start with the first login to the system, then use that same login to test the system's flows.
 - Keep every test readable, in three steps: prepare the inputs, run what is tested, check the expected output. Never write a test that only checks a message the test itself sent.

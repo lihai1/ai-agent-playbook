@@ -55,7 +55,7 @@ This file holds the rules that apply to all work. The rest is in `references/`. 
 - **Secrets:** never commit them. A project's secrets live in its local `.env`, which git ignores, next to a committed `.env.example` with names and no values. Do not read, print or copy a secret value; work with variable names only. If a value is exposed, tell the user at once where, and the user replaces it.
 - Agents get only limited development keys, never production keys.
 - Never delete, reset or overwrite the store that holds the user's keys, or its container, volume or backups, without the user's explicit permission.
-- Never weaken, skip or delete a test to get a green run.
+- Never harm existing tests: don't weaken, skip, change or delete one, unless the user explicitly says so and gives the reason.
 - On a Windows computer that runs WSL, WSL should always be up, so the user can connect to it at any time. Never shut it down: no `wsl --shutdown`, no `wsl --terminate`. Stop the one process inside WSL instead.
 
 ## Commit and merge
