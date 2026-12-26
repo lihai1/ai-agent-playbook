@@ -58,6 +58,7 @@ footer{color:var(--dim);font-size:15px}
 <li><b>Commit</b><span>also after a fix</span></li>
 <li><b>Merge</b><span>you approve which tests run: the feature's, or all of them. For a small DevOps fix, approving the diff is enough</span></li>
 <li><b>A change in production</b><span>looking without changing is allowed</span></li>
+<li><b>Logging in to production</b><span>the agent asks, and you log in</span></li>
 <li><b>Going outside the request</b><span>the agent explains briefly why</span></li>
 <li><b>Several agents in parallel</b><span>the agent explains whether it is efficient</span></li>
 <li><b>Work of more than a few minutes</b><span>with a time estimate</span></li>

@@ -18,4 +18,4 @@ These are pictures of the page [`overview.en.html`](overview.en.html), so it can
 
 ![How the rules are updated: where a new guideline goes, a new rule in the skill, and a project's AGENTS.md](images/overview-en-8-rules.svg)
 
-![The details: proof, bugs, a design that crosses services, writing code, a review, building a screen, fixes, secrets and how projects are built](images/overview-en-9-details.svg)
+![The details: proof, opening a screen for you, bugs, a design that crosses services, writing code, a review, building a screen, fixes, secrets and how projects are built](images/overview-en-9-details.svg)

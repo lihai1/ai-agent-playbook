@@ -94,6 +94,7 @@ footer{color:var(--dim);font-size:15px}
 <li><b>Commit</b><span>also after a fix</span></li>
 <li><b>Merge</b><span>you approve which tests run: the feature's, or all of them. For a small DevOps fix, approving the diff is enough</span></li>
 <li><b>A change in production</b><span>looking without changing is allowed</span></li>
+<li><b>Logging in to production</b><span>the agent asks, and you log in</span></li>
 <li><b>Going outside the request</b><span>the agent explains briefly why</span></li>
 <li><b>Several agents in parallel</b><span>the agent explains whether it is efficient</span></li>
 <li><b>Work of more than a few minutes</b><span>with a time estimate</span></li>
@@ -193,7 +194,11 @@ footer{color:var(--dim);font-size:15px}
 <div class="bx a"><b>The verifier gets the spec and the diff</b>It didn't write the code and can't change it. Each requirement counts as not met until it is proven</div><i>↓</i>
 <div class="three"><div class="bx"><b>Works</b>each part is connected and works, not only that the file exists</div><div class="bx"><b>Complete</b>what is missing, what was added without being asked, and what a user would expect</div><div class="bx"><b>Precise</b>an exact line and a concrete failure for every problem, without style remarks</div></div></div>
 <div class="dia" style="margin-block-start:22px"><div class="bx y"><b>You asked if something in the code is really so</b>For example: are all the services on the same network?</div><i>↓</i>
-<div class="two w"><div class="bx a"><b>1. The lines themselves</b>in the chat, as they look on GitHub</div><div class="bx a"><b>2. The link</b>only after the lines</div></div></div></div></article>
+<div class="two w"><div class="bx a"><b>1. The lines themselves</b>in the chat, as they look on GitHub</div><div class="bx a"><b>2. The link</b>only after the lines</div></div></div>
+<div class="dia" style="margin-block-start:22px"><div class="bx y"><b>You need to see or do something on a screen</b>For example: the admin screen</div><i>↓</i>
+<div class="bx a"><b>The agent opens it for you</b>with Playwright, a tool that controls a browser, in a window you can see on your computer. The window stays open</div><i>↓</i>
+<div class="three"><div class="bx a"><b>There is a test user</b>the agent logs in by itself, and never shows the password</div><div class="bx y"><b>No test user</b>you log in</div><div class="bx y"><b>Production</b>the agent always asks first, and you log in</div></div></div>
+<p class="cap" style="margin-block-start:18px">The agent works with Playwright through its MCP server, the connection that lets it use the tool. Is it missing? The agent offers to add it. Keys and your own choices stay with you.</p></div></article>
 <article class="q"><div class="qh"><div><b>What happens when there is a bug?</b><span>A bug that our work caused, the agent fixes. In the other cases, you decide.</span></div></div><div class="in">
 <div class="dia"><div class="bx"><b>A bug is found</b>Which kind?</div><i>↓</i>
 <div class="cases"><div class="bx a"><b>We caused it</b>the agent fixes it and continues</div><div class="bx a"><b>An easy conflict with the requirements</b>the agent resolves it, and tells you in a line</div><div class="bx y"><b>It could do harm</b>the agent stops and explains, you decide</div><div class="bx y"><b>You asked to handle it</b>an explanation and options, you choose</div><div class="bx y"><b>Unrelated to the request</b>the agent reports, you decide</div></div></div>
