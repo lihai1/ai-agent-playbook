@@ -80,6 +80,9 @@ This file holds the rules that apply to all work. The rest is in `references/`. 
   - Work without a UI: show the request that was sent, the real response and the test results, laid out in a diagram.
   - A question about whether something in the code or config is really so: the proof is the relevant lines themselves, shown in the conversation as they look on GitHub, with less drawing. The link comes only after them, so the user doesn't have to leave the conversation.
   - If something can't be shown, say so and say why. Never present a mock-up or an invented result as proof.
+- **When the user needs to see or do something on a screen,** open it for them with Playwright, through the Playwright MCP server when it is available, in a visible browser window on their computer. Don't only send the address. If the server is missing, offer to add it. Leave the window open, and leave keys and the user's own choices to the user.
+  - Login: always check first whether the project has a test user. If it has one with a password, log in with it without asking, and never show the password. If it has none, let the user log in.
+  - Production: always ask the user before logging in, and let the user log in.
 - Nothing fake or demo is presented as a real feature.
 - When there are many problems, don't overload the user: give the count and the most important ones first, one precise line each (what breaks and where), and keep the rest for when the user asks.
 - Explain how a tool or workflow works, so the user learns it and doesn't only get the result.

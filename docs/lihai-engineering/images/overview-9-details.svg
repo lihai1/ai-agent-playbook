@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="3825" viewBox="0 0 1100 3825">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="4229" viewBox="0 0 1100 4229">
 <style>:root{color-scheme:light dark;--bg:light-dark(#fff,#111614);--ink:light-dark(#12201b,#eef4f1);--dim:light-dark(#4b5a54,#a9b8b1);--soft:light-dark(#f1f5f3,#1a211e);--line:light-dark(#d5dfda,#33403b);
 --ag:light-dark(#d3e8de,#24483c);--agi:light-dark(#123a2e,#dcefe6);--you:light-dark(#d6e4f5,#26405a);--youi:light-dark(#14304d,#dde9f8)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -51,8 +51,8 @@ section h3{margin-block-start:30px;border:0;padding:0}
 footer{color:var(--dim);font-size:15px}
 
 .soft{background:var(--soft)}</style>
-<foreignObject x="0" y="0" width="1100" height="3825">
-<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="he" dir="rtl" style="height:3825px">
+<foreignObject x="0" y="0" width="1100" height="4229">
+<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="he" dir="rtl" style="height:4229px">
 <section class="deep"><h2>הפרטים</h2>
 <article class="q"><div class="qh"><div><b>איך אני יודע שזה עובד?</b><span>אתה רואה הוכחה, אחרי העבודה ואחרי כל תיקון.</span></div></div><div class="in">
 <div class="dia"><div class="bx a"><b>העבודה או התיקון מוכנים</b></div><i>↓</i>
@@ -63,7 +63,11 @@ footer{color:var(--dim);font-size:15px}
 <div class="bx a"><b>הבודק מקבל את האפיון ואת השינוי בקוד</b>הוא לא כתב את הקוד ולא יכול לשנות אותו. כל דרישה נחשבת לא מתקיימת עד שיש הוכחה</div><i>↓</i>
 <div class="three"><div class="bx"><b>עובד</b>כל חלק מחובר ועובד, ולא רק שהקובץ קיים</div><div class="bx"><b>שלם</b>מה חסר, מה נוסף בלי שביקשת, ומה משתמש היה מצפה לקבל</div><div class="bx"><b>מדויק</b>שורה מדויקת וכישלון מוגדר לכל בעיה, בלי הערות סגנון</div></div></div>
 <div class="dia" style="margin-block-start:22px"><div class="bx y"><b>שאלת אם משהו בקוד באמת ככה</b>למשל: האם כל השירותים על אותה רשת?</div><i>↓</i>
-<div class="two w"><div class="bx a"><b>1. השורות עצמן</b>בצ'אט, כמו שהן נראות ב-GitHub</div><div class="bx a"><b>2. הלינק</b>רק אחרי השורות</div></div></div></div></article>
+<div class="two w"><div class="bx a"><b>1. השורות עצמן</b>בצ'אט, כמו שהן נראות ב-GitHub</div><div class="bx a"><b>2. הלינק</b>רק אחרי השורות</div></div></div>
+<div class="dia" style="margin-block-start:22px"><div class="bx y"><b>צריך לראות או לעשות משהו במסך</b>למשל: מסך המנהל</div><i>↓</i>
+<div class="bx a"><b>הסוכן פותח לך אותו</b>עם Playwright, כלי ששולט בדפדפן, בחלון שאתה רואה במחשב שלך. החלון נשאר פתוח</div><i>↓</i>
+<div class="three"><div class="bx a"><b>יש משתמש בדיקה</b>הסוכן מתחבר לבד, ואף פעם לא מציג את הסיסמה</div><div class="bx y"><b>אין משתמש בדיקה</b>אתה מתחבר</div><div class="bx y"><b>פרודקשן</b>הסוכן תמיד שואל קודם, ואתה מתחבר</div></div></div>
+<p class="cap" style="margin-block-start:18px">הסוכן עובד עם Playwright דרך שרת ה-MCP שלו, החיבור שמאפשר לו להשתמש בכלי. השרת חסר? הסוכן מציע להוסיף אותו. המפתחות והבחירות נשארים שלך.</p></div></article>
 <article class="q"><div class="qh"><div><b>מה קורה כשיש באג?</b><span>באג שהעבודה שלנו גרמה, הסוכן מתקן. בשאר אתה מחליט.</span></div></div><div class="in">
 <div class="dia"><div class="bx"><b>נמצא באג</b>איזה סוג?</div><i>↓</i>
 <div class="cases"><div class="bx a"><b>אנחנו גרמנו</b>הסוכן מתקן וממשיך</div><div class="bx a"><b>התנגשות קלה עם הדרישות</b>הסוכן פותר, ומספר לך בשורה</div><div class="bx y"><b>יכול לפגוע</b>הסוכן עוצר ומסביר, אתה מחליט</div><div class="bx y"><b>ביקשת לטפל בו</b>הסבר ואפשרויות, אתה בוחר</div><div class="bx y"><b>לא קשור לבקשה</b>הסוכן מדווח, אתה מחליט</div></div></div>
