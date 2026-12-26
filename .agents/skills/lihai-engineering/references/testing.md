@@ -24,7 +24,8 @@ Comes on top of `SKILL.md`, which always applies.
 
 ## How a test is built
 
-- Prefer one comprehensive test with several steps over many small ones. Remove tests that prove what another test already proves.
+- One local command runs a service's integration tests: it starts the test containers, starts the whole service once through the same startup code its real main uses, waits for its health check, tests it from outside, and cleans up.
+- Prefer one comprehensive test with several steps over many small ones. When a test is clearly a duplicate, delete it. When it differs from another test only by a small check, move that check to the end of the other test and delete the duplicate. These are only the simple cases: use judgment in the others too. When two tests overlap or are awkward apart, merge them into one scenario. Merging must not lower the quality of the tests: keep every input and every check that either one had, as strict as before, and show the user what was merged.
 - Write integration tests as whole scenarios: one big one, plus a few more big ones when needed. Start with the first login to the system, then use that same login to test the system's flows.
 - Keep every test readable, in three steps: prepare the inputs, run what is tested, check the expected output. Never write a test that only checks a message the test itself sent.
 - In a test with several steps, run them in sequence, each one continuing from the last. Name every step, so a failure shows at once which step broke.

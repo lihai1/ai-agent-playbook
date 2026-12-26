@@ -26,7 +26,7 @@ Comes on top of `SKILL.md`, which always applies.
   - Ask before every commit, merge and production change.
   - Keep secrets out of git. Never read or print their values.
   - Say "done" only after running it and showing proof. Never show something fake as real.
-  - Never change an existing test unless the user asked for it and said why.
+  - Never change an existing test unless the user asked for it and said why. The one exception is duplicate or overlapping tests: merge them into one scenario that keeps every input and every check, as strict as before, and show the user what was merged.
   - Read `docs/agent/rules/core.md` first, then only the file the work needs.
 
   ## Keeping this file up to date
