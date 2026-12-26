@@ -129,7 +129,7 @@ footer{color:var(--dim);font-size:15px}
 <h3>What happens in every run</h3>
 <div class="five"><div class="bx"><b>Containers</b>start once</div><div class="bx"><b>One login</b>serves them all</div><div class="bx"><b>One big scenario</b>from start to end</div><div class="bx"><b>A few more</b>each up to a minute</div><div class="bx"><b>Cleanup</b>deletes what was created</div></div>
 <p class="cap">One local command does all of this. The whole service starts once, through the same startup code its real main uses, and the tests begin after its health check passes and check it from outside.</p>
-<p class="cap">Existing tests are never harmed: not weakened, skipped, changed or deleted, unless you explicitly say so and give the reason.</p>
+<p class="cap">Existing tests are never harmed: not weakened, skipped, changed or deleted, unless you explicitly say so and give the reason. The one exception is duplicate or overlapping tests: they are merged into one scenario that keeps every input and every check, as strict as before, and you are shown what was merged.</p>
 <h3>What one test looks like</h3>
 <div class="three"><div class="bx a"><b>1. Prepares</b>the inputs</div><div class="bx a"><b>2. Runs</b>what is being tested</div><div class="bx a"><b>3. Checks</b>the output against what is expected</div></div>
 <p class="cap">A test with several steps runs them in sequence, and every step has a name, so a failure shows at once which one broke. A test never only checks a message that it sent itself.</p>
