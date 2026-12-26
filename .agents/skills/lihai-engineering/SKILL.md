@@ -73,6 +73,7 @@ This file holds the rules that apply to all work. The rest is in `references/`. 
 ## Reporting
 
 - Lead with the result. Keep it short, with no narration or recap.
+- **Check your own work before saying "done".** Go over the spec, or the request when there is no spec, requirement by requirement. For each one, show fresh evidence: the command that ran and its result, or a screenshot. Mark each one met, not met or not checked.
 - Say "done" only after the last green run, and give its results. Say plainly what was not run.
 - **Show proof that it works, as visually as possible**, when the work is finished and after each fix. Saying that it works is not enough.
   - UI work: show the user real screenshots of the running system, in the conversation. They don't have to be kept once the user has seen them.

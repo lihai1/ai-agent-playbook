@@ -19,6 +19,15 @@ Comes on top of `SKILL.md`, which always applies.
 - Never swallow an error. Handle it, or pass it on with what was being done when it happened.
 - Whatever the code opens or starts, it also closes or stops: connections, subscriptions, background work.
 
+## A separate verifier, for a large feature
+
+- After your own check, offer one verifier: an agent that didn't write the code and can't change it. It is another agent, so ask first.
+- Give it the spec and the diff, not your reasoning or summary. Tell it to:
+  - Assume each requirement is not met until the code, or a check it ran itself, proves it.
+  - Check that each part is connected and works, not only that the file exists.
+  - Report what is missing, what was added without being asked, and what the spec doesn't say but a user would expect.
+  - Give the exact line and a concrete failure for every problem. Skip style. Finding nothing is fine.
+
 ## Before a commit
 
 - Run `/code-review` before every commit or pull request. Rank what it finds as blocker, major or minor, each with the file and the fix.

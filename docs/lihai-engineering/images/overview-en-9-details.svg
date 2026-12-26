@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="3575" viewBox="0 0 1100 3575">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="4125" viewBox="0 0 1100 4125">
 <style>:root{color-scheme:light dark;--bg:light-dark(#fff,#111614);--ink:light-dark(#12201b,#eef4f1);--dim:light-dark(#4b5a54,#a9b8b1);--soft:light-dark(#f1f5f3,#1a211e);--line:light-dark(#d5dfda,#33403b);
 --ag:light-dark(#d3e8de,#24483c);--agi:light-dark(#123a2e,#dcefe6);--you:light-dark(#d6e4f5,#26405a);--youi:light-dark(#14304d,#dde9f8)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -51,18 +51,23 @@ section h3{margin-block-start:30px;border:0;padding:0}
 footer{color:var(--dim);font-size:15px}
 
 .soft{background:var(--soft)}</style>
-<foreignObject x="0" y="0" width="1100" height="3575">
-<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="en" dir="ltr" style="height:3575px">
+<foreignObject x="0" y="0" width="1100" height="4125">
+<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="en" dir="ltr" style="height:4125px">
 <section class="deep"><h2>The details</h2>
 <article class="q"><div class="qh"><div><b>How do I know it works?</b><span>You see proof, after the work and after every fix.</span></div></div><div class="in">
 <div class="dia"><div class="bx a"><b>The work or the fix is ready</b></div><i>↓</i>
 <div class="cases"><div class="bx"><b>There is a UI</b>real screenshots of the running system</div><div class="bx"><b>No UI</b>the request sent, the response received and the test results, in a diagram</div><div class="bx"><b>It can't be shown</b>the agent says so, and why</div></div></div>
+<div class="dia" style="margin-block-start:22px"><div class="bx a"><b>Before "done", the agent checks itself</b>against the spec, requirement by requirement, with fresh evidence for each one</div><i>↓</i>
+<div class="three"><div class="bx"><b>Met</b>there is evidence that it works</div><div class="bx"><b>Not met</b>something is missing or fails</div><div class="bx"><b>Not checked</b>the agent says so</div></div></div>
+<div class="dia" style="margin-block-start:22px"><div class="bx y"><b>A large feature? You decide on a separate verifier</b>The agent offers it, and it runs only if you agree</div><i>↓</i>
+<div class="bx a"><b>The verifier gets the spec and the diff</b>It didn't write the code and can't change it. Each requirement counts as not met until it is proven</div><i>↓</i>
+<div class="three"><div class="bx"><b>Works</b>each part is connected and works, not only that the file exists</div><div class="bx"><b>Complete</b>what is missing, what was added without being asked, and what a user would expect</div><div class="bx"><b>Precise</b>an exact line and a concrete failure for every problem, without style remarks</div></div></div>
 <div class="dia" style="margin-block-start:22px"><div class="bx y"><b>You asked if something in the code is really so</b>For example: are all the services on the same network?</div><i>↓</i>
 <div class="two w"><div class="bx a"><b>1. The lines themselves</b>in the chat, as they look on GitHub</div><div class="bx a"><b>2. The link</b>only after the lines</div></div></div></div></article>
 <article class="q"><div class="qh"><div><b>What happens when there is a bug?</b><span>A bug that our work caused, the agent fixes. In the other cases, you decide.</span></div></div><div class="in">
 <div class="dia"><div class="bx"><b>A bug is found</b>Which kind?</div><i>↓</i>
 <div class="cases"><div class="bx a"><b>We caused it</b>the agent fixes it and continues</div><div class="bx a"><b>An easy conflict with the requirements</b>the agent resolves it, and tells you in a line</div><div class="bx y"><b>It could do harm</b>the agent stops and explains, you decide</div><div class="bx y"><b>You asked to handle it</b>an explanation and options, you choose</div><div class="bx y"><b>Unrelated to the request</b>the agent reports, you decide</div></div></div>
-<p class="cap">Something worked and then broke? The agent finds the last commit where it worked, and shows which change broke it and the options to fix it.</p></div></article>
+<p class="cap" style="margin-block-start:18px">Something worked and then broke? The agent finds the last commit where it worked, and shows which change broke it and the options to fix it.</p></div></article>
 <article class="q"><div class="qh"><div><b>What is settled when a design crosses services?</b><span>The hard cases, already in the plan.</span></div></div><div class="in">
 <div class="dia"><div class="three"><div class="bx a"><b>Failure</b>what happens when something goes down</div><div class="bx a"><b>Retry</b>what happens when it is tried again</div><div class="bx a"><b>Duplicate message</b>what happens when the same message arrives twice</div></div>
 <div class="two w"><div class="bx a"><b>Compatibility</b>how it works with what already runs</div><div class="bx a"><b>Rollout</b>how the change enters the system</div></div></div></div></article>

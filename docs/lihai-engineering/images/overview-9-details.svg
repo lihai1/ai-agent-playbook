@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="3335" viewBox="0 0 1100 3335">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="3825" viewBox="0 0 1100 3825">
 <style>:root{color-scheme:light dark;--bg:light-dark(#fff,#111614);--ink:light-dark(#12201b,#eef4f1);--dim:light-dark(#4b5a54,#a9b8b1);--soft:light-dark(#f1f5f3,#1a211e);--line:light-dark(#d5dfda,#33403b);
 --ag:light-dark(#d3e8de,#24483c);--agi:light-dark(#123a2e,#dcefe6);--you:light-dark(#d6e4f5,#26405a);--youi:light-dark(#14304d,#dde9f8)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -51,18 +51,23 @@ section h3{margin-block-start:30px;border:0;padding:0}
 footer{color:var(--dim);font-size:15px}
 
 .soft{background:var(--soft)}</style>
-<foreignObject x="0" y="0" width="1100" height="3335">
-<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="he" dir="rtl" style="height:3335px">
+<foreignObject x="0" y="0" width="1100" height="3825">
+<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="he" dir="rtl" style="height:3825px">
 <section class="deep"><h2>הפרטים</h2>
 <article class="q"><div class="qh"><div><b>איך אני יודע שזה עובד?</b><span>אתה רואה הוכחה, אחרי העבודה ואחרי כל תיקון.</span></div></div><div class="in">
 <div class="dia"><div class="bx a"><b>העבודה או התיקון מוכנים</b></div><i>↓</i>
 <div class="cases"><div class="bx"><b>יש UI</b>צילומי מסך אמיתיים מהמערכת הרצה</div><div class="bx"><b>אין UI</b>הבקשה שנשלחה, התשובה שחזרה ותוצאות הטסטים, בתרשים</div><div class="bx"><b>אי אפשר להראות</b>הסוכן אומר את זה, ולמה</div></div></div>
+<div class="dia" style="margin-block-start:22px"><div class="bx a"><b>לפני "סיימתי", הסוכן בודק את עצמו</b>מול האפיון, דרישה אחר דרישה, עם הוכחה חדשה לכל אחת</div><i>↓</i>
+<div class="three"><div class="bx"><b>מתקיימת</b>יש הוכחה שזה עובד</div><div class="bx"><b>לא מתקיימת</b>משהו חסר או נכשל</div><div class="bx"><b>לא נבדקה</b>הסוכן אומר את זה</div></div></div>
+<div class="dia" style="margin-block-start:22px"><div class="bx y"><b>פיצ'ר גדול? אתה מחליט על בודק נפרד</b>הסוכן מציע אותו, והוא רץ רק אם אישרת</div><i>↓</i>
+<div class="bx a"><b>הבודק מקבל את האפיון ואת השינוי בקוד</b>הוא לא כתב את הקוד ולא יכול לשנות אותו. כל דרישה נחשבת לא מתקיימת עד שיש הוכחה</div><i>↓</i>
+<div class="three"><div class="bx"><b>עובד</b>כל חלק מחובר ועובד, ולא רק שהקובץ קיים</div><div class="bx"><b>שלם</b>מה חסר, מה נוסף בלי שביקשת, ומה משתמש היה מצפה לקבל</div><div class="bx"><b>מדויק</b>שורה מדויקת וכישלון מוגדר לכל בעיה, בלי הערות סגנון</div></div></div>
 <div class="dia" style="margin-block-start:22px"><div class="bx y"><b>שאלת אם משהו בקוד באמת ככה</b>למשל: האם כל השירותים על אותה רשת?</div><i>↓</i>
 <div class="two w"><div class="bx a"><b>1. השורות עצמן</b>בצ'אט, כמו שהן נראות ב-GitHub</div><div class="bx a"><b>2. הלינק</b>רק אחרי השורות</div></div></div></div></article>
 <article class="q"><div class="qh"><div><b>מה קורה כשיש באג?</b><span>באג שהעבודה שלנו גרמה, הסוכן מתקן. בשאר אתה מחליט.</span></div></div><div class="in">
 <div class="dia"><div class="bx"><b>נמצא באג</b>איזה סוג?</div><i>↓</i>
 <div class="cases"><div class="bx a"><b>אנחנו גרמנו</b>הסוכן מתקן וממשיך</div><div class="bx a"><b>התנגשות קלה עם הדרישות</b>הסוכן פותר, ומספר לך בשורה</div><div class="bx y"><b>יכול לפגוע</b>הסוכן עוצר ומסביר, אתה מחליט</div><div class="bx y"><b>ביקשת לטפל בו</b>הסבר ואפשרויות, אתה בוחר</div><div class="bx y"><b>לא קשור לבקשה</b>הסוכן מדווח, אתה מחליט</div></div></div>
-<p class="cap">משהו עבד ואז נשבר? הסוכן מוצא את הקומיט האחרון שעבד, ומראה איזה שינוי שבר אותו ומה האפשרויות לתיקון.</p></div></article>
+<p class="cap" style="margin-block-start:18px">משהו עבד ואז נשבר? הסוכן מוצא את הקומיט האחרון שעבד, ומראה איזה שינוי שבר אותו ומה האפשרויות לתיקון.</p></div></article>
 <article class="q"><div class="qh"><div><b>מה קובעים כשעיצוב חוצה שירותים?</b><span>את המקרים הקשים, כבר בתוכנית.</span></div></div><div class="in">
 <div class="dia"><div class="three"><div class="bx a"><b>כישלון</b>מה קורה כשמשהו נופל</div><div class="bx a"><b>ניסיון חוזר</b>מה קורה כשמנסים שוב</div><div class="bx a"><b>הודעה כפולה</b>מה קורה כשאותה הודעה מגיעה פעמיים</div></div>
 <div class="two w"><div class="bx a"><b>תאימות</b>איך זה עובד עם מה שכבר רץ</div><div class="bx a"><b>עלייה לאוויר</b>איך השינוי נכנס למערכת</div></div></div></div></article>
