@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="4360" viewBox="0 0 1100 4360">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="4385" viewBox="0 0 1100 4385">
 <style>:root{color-scheme:light dark;--bg:light-dark(#fff,#111614);--ink:light-dark(#12201b,#eef4f1);--dim:light-dark(#4b5a54,#a9b8b1);--soft:light-dark(#f1f5f3,#1a211e);--line:light-dark(#d5dfda,#33403b);
 --ag:light-dark(#d3e8de,#24483c);--agi:light-dark(#123a2e,#dcefe6);--you:light-dark(#d6e4f5,#26405a);--youi:light-dark(#14304d,#dde9f8)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -51,8 +51,8 @@ section h3{margin-block-start:30px;border:0;padding:0}
 footer{color:var(--dim);font-size:15px}
 
 .soft{background:var(--soft)}</style>
-<foreignObject x="0" y="0" width="1100" height="4360">
-<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="he" dir="rtl" style="height:4360px">
+<foreignObject x="0" y="0" width="1100" height="4385">
+<div xmlns="http://www.w3.org/1999/xhtml" class="page" lang="he" dir="rtl" style="height:4385px">
 <section class="deep"><h2>הפרטים</h2>
 <article class="q"><div class="qh"><div><b>איך אני יודע שזה עובד?</b><span>אתה רואה הוכחה, אחרי העבודה ואחרי כל תיקון.</span></div></div><div class="in">
 <div class="dia"><div class="bx a"><b>העבודה או התיקון מוכנים</b></div><i>↓</i>
@@ -94,7 +94,7 @@ footer{color:var(--dim);font-size:15px}
 <div class="dia"><div class="bx y"><b>ביקשת לתקן משהו</b></div><i>↓</i>
 <div class="cases"><div class="bx a"><b>משנה את השורה הבעייתית</b>במקום שבו היא נמצאת</div><div class="bx a"><b>כל השאר נשאר</b>לא מוחק פקודות ולא ממציא חדשות</div><div class="bx y"><b>צריך שינוי גדול יותר?</b>הסוכן מסביר במשפט, אתה מחליט</div></div></div></div></article>
 <article class="q"><div class="qh"><div><b>איפה הסודות שלי?</b><span>במחשב שלך, מחוץ לגיט. הסוכן לא קורא את הערכים.</span></div></div><div class="in">
-<div class="dia"><div class="bx y"><b>הסוכן שואל פעם אחת בכל פרויקט, ומנמק</b>מה כל אפשרות נותנת, מה היא עולה, ועל מה הוא ממליץ</div><i>↓</i>
+<div class="dia"><div class="bx y"><b>הסוכן שואל פעם אחת בכל פרויקט, ומנמק</b>מה כל אפשרות נותנת, מה היא עולה, ועל מה הוא ממליץ. זו הצעה לפיתוח מקומי בלבד, והכספת לא חובה</div><i>↓</i>
 <div class="cases"><div class="bx a"><b>1. קובץ <bdi>.env</bdi> בפרויקט</b>פשוט ועובד מיד. הערכים נמצאים בתיקייה, וסוכן שעובר עליה יכול לקרוא אותם</div><div class="bx a"><b>2. הכספת המשותפת</b>אין סודות בתיקייה, וכל פרויקט מגיע רק לסודות שלו. הכספת צריכה לרוץ</div><div class="bx a"><b>3. כספת עם נעילה לכל משתמש</b>סוד של לקוח נפתח רק כשהוא מחובר. דורש יותר פיתוח</div></div></div>
 <dl><dt>הכספת</dt><dd>HashiCorp Vault, מחסן סודות בקונטיינר. הוא עונה רק מהמחשב הזה, ואסור למחוק אותו בלי אישור מפורש שלך</dd>
 <dt>אם בחרת בכספת</dt><dd>הסוכן שואל גם אם היא תיפתח לבד אחרי הפעלה מחדש, ואם סוד חדש נכנס לתוקף מיד או בהפעלה הבאה</dd>

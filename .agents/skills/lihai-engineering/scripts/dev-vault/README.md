@@ -9,7 +9,7 @@ sh dev-vault.sh project shop ~/.config/dev-vault/shop.env app=payments mailer=ma
 sh dev-vault.sh status
 ```
 
-Whether a project uses it at all is the person's choice, asked per project (`references/devops.md`).
+It is a suggestion for local development, not a requirement: whether a project uses it at all is the person's choice, asked per project (`references/devops.md`). It is not for production.
 
 It needs Docker with Compose 2.23.1 or later. In WSL with Docker Desktop, run it inside WSL.
 

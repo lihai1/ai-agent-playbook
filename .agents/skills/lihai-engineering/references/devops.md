@@ -26,6 +26,7 @@ Comes on top of `SKILL.md`, which always applies.
 
 ## Where a project's secrets live
 
+- **This is a suggestion for local development only.** The user doesn't have to use the Vault, and may choose another way of their own. Production secrets follow the project's own deployment and are decided separately.
 - **Ask once per project**, when it first needs a secret. Never connect a project to the shared Vault unasked. Show the options that fit it, what each gives and costs, and recommend one with a reason taken from this project. Write the answer in its `AGENTS.md`, and don't ask again unless the user raises it or the project starts to keep secrets that its users give it.
 
   | Option | What it gives | What it costs | Fits when |
