@@ -132,7 +132,7 @@ path \"secret/data/$project/people/*\" { capabilities = [\"create\", \"update\",
 path \"secret/metadata/$project/people/*\" { capabilities = [\"read\", \"list\", \"delete\"] }"
   shift 2
   for reader in "$@"; do
-    printf '%s' "$reader" | grep -Eq '^[a-z][a-z-]*=[a-z0-9-]+(,[a-z0-9-]+)*$' && [ "${reader%%=*}" != start ] || die "a reader looks like app=livekit or sign-in=google,mail"
+    printf '%s' "$reader" | grep -Eq '^[a-z][a-z-]*=[a-z0-9-]+(,[a-z0-9-]+)*$' && [ "${reader%%=*}" != start ] || die "a reader looks like app=payments or mailer=mail,sms"
   done
   uses="start app"
   rules start "$start_rules"

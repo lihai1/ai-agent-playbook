@@ -4,10 +4,12 @@ HashiCorp Vault in a container of its own. It keeps its secrets over restarts, a
 
 ```sh
 sh dev-vault.sh up auto                  # or: up manual. The person chooses, see below
-sh dev-vault.sh project shop ~/shop/.env # access for one project, written into its settings file
-sh dev-vault.sh project shop ~/shop/.env app=payments mailer=mail # and a running part reads a setting itself
+sh dev-vault.sh project shop ~/.config/dev-vault/shop.env # access for one project, written into this file
+sh dev-vault.sh project shop ~/.config/dev-vault/shop.env app=payments mailer=mail # and a running part reads a setting itself
 sh dev-vault.sh status
 ```
+
+Whether a project uses it at all is the person's choice, asked per project (`references/devops.md`).
 
 It needs Docker with Compose 2.23.1 or later. In WSL with Docker Desktop, run it inside WSL.
 
@@ -26,7 +28,14 @@ In both, whoever can use Docker on the computer can read the administration key 
 
 ## What a project gets
 
-`project NAME FILE` writes five lines into `FILE`, which git must ignore, and changes no other line:
+`FILE` holds the project's access keys, so keep it outside the project's folder. Make it once, readable by its owner only, and start the project with it beside its own settings:
+
+```sh
+mkdir -p ~/.config/dev-vault && (umask 077; touch ~/.config/dev-vault/shop.env)
+docker compose --env-file .env --env-file ~/.config/dev-vault/shop.env up
+```
+
+`project NAME FILE` writes five lines into `FILE` and changes no other line. A file inside a repository is refused unless git ignores it:
 
 | Line | What it is |
 | --- | --- |
@@ -36,18 +45,24 @@ In both, whoever can use Docker on the computer can read the administration key 
 | `VAULT_START_TOKEN` | reads `settings/`, for the command that starts the project. Give it to no container |
 | `VAULT_APP_TOKEN` | for the running project: writes `settings/` and sees which exist, without reading them; reads, writes and deletes `people/` |
 
-`settings/` is what the project itself needs, such as the key of a service. `people/` is what its users gave it, each under their own name; that one user sees only their own is the project's work. The project loads its settings when it starts, and says clearly when the Vault is locked or missing.
+`settings/` is what the project itself needs, such as the key of a service. `people/` is what its users gave it, each under their own name; that one user sees only their own is the project's work, unless the place is locked per user, below. The project loads its settings when it starts, and says clearly when the Vault is locked or missing.
 
 ### A setting that counts at once
 
-By default nothing that runs can read `settings/`, so a new value counts from the next start. When it must count at once, name who reads what, and only what that part needs:
+Ask the person when a changed setting counts. Without a reader nothing that runs can read `settings/`, so it counts from the next start. To make it count at once, name who reads what, and only what that part needs:
 
 - `app=payments`: the running project may also read `settings/payments`.
 - `mailer=mail,sms`: another part gets a key of its own, `VAULT_MAILER_TOKEN`, that reads these two and nothing else.
 
-Prefer a part of its own for whatever is not needed by the program that faces the internet. The part reads the value when it uses it and keeps no copy.
-
 Running `project` again sets the rights to exactly what the command says, so repeat the readers. Secrets stay, and so do the keys that work. When a key leaked, cancel it in the Vault and run `project` again: it makes a new one.
+
+### Locking `people/` per user
+
+For a project whose users give it secrets, when the person chose it. The script does not set this up; the project does, in the Vault and in its own code:
+
+- The Vault checks the user's sign-in token itself (its JWT login), against the service that issued it, and gives a short key for `people/<that user>/` alone (a templated policy).
+- The project's own key loses the right to read `people/`. It may keep deleting, so that a removed user's secrets go too. Running `project` again gives the right back, so take it away again after it.
+- Check it: a user opens their own, another user's is refused, and the project's key alone is refused.
 
 ## What must not happen
 

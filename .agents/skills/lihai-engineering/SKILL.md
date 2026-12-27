@@ -20,7 +20,7 @@ This file holds the rules that apply to all work. The rest is in `references/`. 
 - `references/ui.md`: building or changing a screen, in any framework.
 - `references/testing.md`: writing tests or choosing which to run.
 - `references/debugging.md`: a failure, a bug, or QA of an existing system.
-- `references/devops.md`: running a project, `make`, CI, Docker, deployment, shared keys.
+- `references/devops.md`: running a project, `make`, CI, Docker, deployment, where secrets live.
 - `references/upkeep.md`: changing a rule in this skill, or an `AGENTS.md`.
 
 ## Decisions and approvals
@@ -52,7 +52,7 @@ This file holds the rules that apply to all work. The rest is in `references/`. 
 ## Safety
 
 - **No command may ever touch another project's containers, volumes or data.** `docker compose down -v` may delete only the project's own volumes. Never write a command that acts on every container or volume on the machine.
-- **Secrets:** never commit them. A project's secrets live in its local `.env`, which git ignores, next to a committed `.env.example` with names and no values. Do not read, print or copy a secret value; work with variable names only. If a value is exposed, tell the user at once where, and the user replaces it.
+- **Secrets:** never commit them. Where a project keeps them is the user's choice, asked once per project: "Where a project's secrets live" in `references/devops.md`. Until it is made, they live in the project's local `.env`, which git ignores. A committed `.env.example` lists the names, with no values. Do not read, print or copy a secret value; work with variable names only. If a value is exposed, tell the user at once where, and the user replaces it.
 - Agents get only limited development keys, never production keys.
 - Never delete, reset or overwrite the store that holds the user's keys, or its container, volume or backups, without the user's explicit permission.
 - Never harm existing tests: don't weaken, skip, change or delete one, unless the user explicitly says so and gives the reason. The one exception is duplicate or overlapping tests, handled as `references/testing.md` says.
