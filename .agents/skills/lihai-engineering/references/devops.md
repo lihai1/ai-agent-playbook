@@ -24,6 +24,20 @@ Comes on top of `SKILL.md`, which always applies.
 - Pin versions. No floating `latest` tag.
 - Containers have a health check, and run without root where possible.
 
-## Shared keys
+## Where a project's secrets live
 
-- **Shared keys:** keys used by several projects are kept in one persistent HashiCorp Vault container, outside every repository. On a new computer or in a new project, check whether it is there. If it is not, ask the user whether to set it up, and whether it should unlock itself after every restart or stay locked until they type its key, with what each costs. Install nothing without a yes. Set it up, and give each project access, with `scripts/dev-vault/dev-vault.sh` (guide: the `README.md` beside it): it answers on this computer only, and a project reaches its own secrets and no other project's. Without it, the project works from its own `.env`. Keys are loaded into the containers when the project starts, so go on developing and testing without looking for them.
+- **This is a suggestion for local development only.** The user doesn't have to use the Vault, and may choose another way of their own. Production secrets follow the project's own deployment and are decided separately.
+- **Ask once per project**, when it first needs a secret. Never connect a project to the shared Vault unasked. Show the options that fit it, what each gives and costs, and recommend one with a reason taken from this project. Write the answer in its `AGENTS.md`, and don't ask again unless the user raises it or the project starts to keep secrets that its users give it.
+
+  | Option | What it gives | What it costs | Fits when |
+  | --- | --- | --- | --- |
+  | **1. The project's own `.env`** | nothing to install, works at once | the values lie in the project's folder, and an agent that goes over the folder can read them | a small or short project, with limited development keys |
+  | **2. The shared Vault** | no secret in the folder, and a running project reaches only its own | the Vault must be up and unlocked when the project needs a secret, and the project needs a change to read from it | a leaked key would hurt, or several projects keep keys |
+  | **3. The shared Vault, locked per user** | also: what a user or customer gave opens only with their own sign-in, so the project's key alone does not open it | more development, a sign-in that issues signed tokens (JWT), and no use of that secret while its owner is not signed in | users or customers give the project secrets of their own |
+
+- None of them stops an agent or a person who may use the whole computer or its Docker. Say so when you show the options.
+- **When the answer is the Vault**, ask also, with what each costs:
+  - Is there no Vault on this computer yet? Whether to set it up, and whether it unlocks itself after every restart or stays locked until the user types its key. Install nothing without a yes.
+  - When does a changed secret count? From the next start: no running part can read it, but a change needs a restart. At once: the part that uses it may read it, so a break-in to that part reaches it too.
+- **Whatever the user chose for the Vault, these hold:** a project reaches only its own secrets, and each part of it only those it needs; the access keys are in a file outside the project's folder; a secret is never in code, in logs, or shown again after it was saved. The Vault's own rules enforce this, and the project checks it too.
+- The Vault is one persistent HashiCorp Vault container, outside every repository, that answers on this computer only. Set it up and give a project access with `scripts/dev-vault/dev-vault.sh` (guide: the `README.md` beside it).
