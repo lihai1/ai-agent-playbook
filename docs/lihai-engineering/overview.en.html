@@ -227,7 +227,7 @@ footer{color:var(--dim);font-size:15px}
 <div class="cases"><div class="bx a"><b>Changes the faulty line</b>in the place where it is</div><div class="bx a"><b>Everything else stays</b>no commands deleted, no new ones invented</div><div class="bx y"><b>Is a bigger change needed?</b>the agent explains in a sentence, you decide</div></div></div></div></article>
 <article class="q"><div class="qh"><div><b>Where are my secrets?</b><span>On your computer, outside git. The agent doesn't read the values.</span></div></div><div class="in">
 <dl><dt>A project's secrets</dt><dd>a local <bdi>.env</bdi> file, next to a <bdi>.env.example</bdi> with no values</dd>
-<dt>Keys for several projects</dt><dd>HashiCorp Vault, a secrets store in a container. If it doesn't exist, the agent asks whether to set it up. It must not be deleted without your explicit approval</dd>
+<dt>Keys for several projects</dt><dd>HashiCorp Vault, a secrets store in a container. If it doesn't exist, the agent asks whether to set it up, and whether it should unlock itself after every restart or stay locked until you type a key. It answers only from this computer, and each project reaches only its own secrets. It must not be deleted without your explicit approval</dd>
 <dt>What an agent gets</dt><dd>only limited development keys, never production ones</dd></dl></div></article>
 <article class="q"><div class="qh"><div><b>How are the projects built?</b><span>Every project stands alone, and is built and checked with make commands.</span></div></div><div class="in">
 <dl><dt>Stands alone</dt><dd>runs on someone else's computer too, from any folder</dd>

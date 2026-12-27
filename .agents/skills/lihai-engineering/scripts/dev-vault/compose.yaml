@@ -1,0 +1,71 @@
+# One development Vault for all the projects on this computer. Run by dev-vault.sh,
+# never by a project. Its data and its keys are in two volumes that Docker Compose
+# only uses and did not make (external), so no `docker compose down -v` can delete them.
+name: ${DEV_VAULT_NAME:-dev-vault}
+
+services:
+  vault:
+    image: hashicorp/vault:2.2.3
+    container_name: ${DEV_VAULT_NAME:-dev-vault}
+    restart: unless-stopped # comes back with Docker
+    user: "0" # only to give the volumes to Vault, which then runs as its own user
+    entrypoint: ["/bin/sh", "/dev-vault/start.sh"]
+    # This computer only: Windows, WSL and what runs in them. Never another address here.
+    ports: ["127.0.0.1:${DEV_VAULT_PORT:-8200}:8200"]
+    environment:
+      VAULT_ADDR: http://127.0.0.1:8200
+    healthcheck:
+      test: ["CMD", "vault", "status"] # fails while it is locked
+      interval: 3s
+      timeout: 3s
+      retries: 10
+    configs:
+      - source: start
+        target: /dev-vault/start.sh
+      - source: settings
+        target: /dev-vault/config/vault.hcl
+    volumes:
+      - data:/vault/file
+      - keys:/vault/keys
+
+configs:
+  # As text and not as mounted files, so that the container does not depend on this folder.
+  settings:
+    content: |
+      storage "raft" {
+        path    = "/vault/file"
+        node_id = "dev"
+      }
+      listener "tcp" {
+        address     = "0.0.0.0:8200"
+        tls_disable = true
+      }
+      api_addr      = "http://127.0.0.1:8200"
+      cluster_addr  = "http://127.0.0.1:8201"
+      disable_mlock = true
+      ui            = true
+      max_lease_ttl = "87600h"
+  start:
+    content: |
+      # Vault locks itself at every start. When the person chose automatic unlocking,
+      # its key is in the keys volume and is used here.
+      chown vault:vault /vault/file /vault/keys
+      chmod 700 /vault/file /vault/keys
+      unlock() {
+        [ -s /vault/keys/unseal ] || return 0
+        for _ in $$(seq 60); do
+          code=0; vault status > /dev/null 2>&1 || code=$$?
+          case $$code in
+            0) return 0;;
+            2) vault write sys/unseal key=@/vault/keys/unseal > /dev/null 2>&1 || true;;
+          esac
+          sleep 1
+        done
+        echo "the vault did not unlock itself"
+      }
+      unlock &
+      exec su-exec vault vault server -config=/dev-vault/config
+
+volumes:
+  data: {external: true, name: "${DEV_VAULT_NAME:-dev-vault}-data"}
+  keys: {external: true, name: "${DEV_VAULT_NAME:-dev-vault}-keys"}
