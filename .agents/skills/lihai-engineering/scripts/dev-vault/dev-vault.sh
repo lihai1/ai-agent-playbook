@@ -7,9 +7,12 @@
 #   dev-vault.sh up            start it again, as it was set up
 #   dev-vault.sh unlock        unlock it by hand: the key is asked for and not shown
 #   dev-vault.sh status
-#   dev-vault.sh project NAME FILE
+#   dev-vault.sh project NAME FILE [WHO=SETTING,SETTING ...]
 #                              gives a project access to its own secrets and nothing
-#                              else, and writes what it needs into its settings file
+#                              else, and writes what it needs into its settings file.
+#                              WHO=...: a running part of the project that reads these
+#                              settings when it needs them (README.md). Running it again
+#                              changes the rules; keys that work and secrets stay
 #   dev-vault.sh stop          the secrets stay
 #
 # Nothing here deletes a secret, a volume or a container of another project, and
@@ -99,6 +102,10 @@ unlock() {
   status
 }
 
+rules() { # who, what it may do
+  printf '%s\n' "$2" | in_vault "$as_root"'vault policy write "$1" - > /dev/null' "$project-$1" || die "the access rules were not made"
+}
+
 project() {
   project=${1:-}; file=${2:-}
   printf '%s' "$project" | grep -Eq '^[a-z0-9][a-z0-9-]{0,40}$' || die "a project's name is small letters, digits and hyphens"
@@ -112,20 +119,35 @@ project() {
   # Two places for each project. settings/: what the project itself needs, such as the
   # key of a service. people/: what its users gave it, each their own.
   # Two access keys. The one for starting reads the settings. The one for the running
-  # project writes settings and sees which exist, but can neither read nor delete one, so
-  # a hole in the project does not give them away. What a person gave, it reads,
+  # project (app) writes settings and sees which exist, but can neither read nor delete
+  # one, so a hole in the project does not give them away. What a person gave, it reads,
   # writes and deletes, because it works with it and the person may take it back.
-  in_vault "$as_root"'
-    vault policy write "$1-start" - > /dev/null <<P
-path "secret/data/$1/settings/*" { capabilities = ["read"] }
-path "secret/metadata/$1/settings/*" { capabilities = ["read"] }
-P
-    vault policy write "$1-app" - > /dev/null <<P
-path "secret/data/$1/settings/*" { capabilities = ["create", "update"] }
-path "secret/metadata/$1/settings/*" { capabilities = ["read"] }
-path "secret/data/$1/people/*" { capabilities = ["create", "update", "read"] }
-path "secret/metadata/$1/people/*" { capabilities = ["read", "list", "delete"] }
-P' "$project" || die "the access rules were not made"
+  # Beyond that a running part reads only the settings named for it. app=... adds them
+  # to the running project's key; any other WHO gets a key of its own, for these alone.
+  start_rules="path \"secret/data/$project/settings/*\" { capabilities = [\"read\"] }
+path \"secret/metadata/$project/settings/*\" { capabilities = [\"read\"] }"
+  app_rules="path \"secret/data/$project/settings/*\" { capabilities = [\"create\", \"update\"] }
+path \"secret/metadata/$project/settings/*\" { capabilities = [\"read\"] }
+path \"secret/data/$project/people/*\" { capabilities = [\"create\", \"update\", \"read\"] }
+path \"secret/metadata/$project/people/*\" { capabilities = [\"read\", \"list\", \"delete\"] }"
+  shift 2
+  for reader in "$@"; do
+    printf '%s' "$reader" | grep -Eq '^[a-z][a-z-]*=[a-z0-9-]+(,[a-z0-9-]+)*$' && [ "${reader%%=*}" != start ] || die "a reader looks like app=livekit or sign-in=google,mail"
+  done
+  uses="start app"
+  rules start "$start_rules"
+  for reader in "$@"; do
+    who=${reader%%=*} may='"read"' own=""
+    [ "$who" != app ] || may='"create", "update", "read"'
+    for setting in $(printf '%s' "${reader#*=}" | tr , ' '); do
+      own="$own
+path \"secret/data/$project/settings/$setting\" { capabilities = [$may] }"
+      [ "$who" = app ] || own="$own
+path \"secret/metadata/$project/settings/$setting\" { capabilities = [\"read\"] }"
+    done
+    if [ "$who" = app ]; then app_rules="$app_rules$own"; else rules "$who" "$own"; uses="$uses $who"; fi
+  done
+  rules app "$app_rules"
   network="$name-$project"
   docker network inspect "$network" > /dev/null 2>&1 || docker network create --label "dev-vault=$name" "$network" > /dev/null
   join "$network"
@@ -133,16 +155,20 @@ P' "$project" || die "the access rules were not made"
   umask 077
   new=$(mktemp "$folder/.dev-vault.XXXXXX")
   trap 'rm -f "$new"' EXIT
-  grep -Ev '^VAULT_(ADDR|PROJECT|NETWORK|START_TOKEN|APP_TOKEN)=' "$file" > "$new" || true
+  grep -Ev '^VAULT_(ADDR|PROJECT|NETWORK|[A-Z_]+_TOKEN)=' "$file" > "$new" || true
   [ -z "$(tail -c 1 "$new")" ] || echo >> "$new"
   {
     echo "VAULT_ADDR=http://127.0.0.1:$DEV_VAULT_PORT"
     echo "VAULT_PROJECT=$project"
     echo "VAULT_NETWORK=$network"
-    for use in START:start APP:app; do
-      token=$(in_vault "$as_root"'vault token create -orphan -no-default-policy -policy="$1" -ttl=87600h -display-name="$1" -field=token' "$project-${use#*:}")
+    for use in $uses; do
+      line=VAULT_$(printf '%s' "$use" | tr a-z- A-Z_)_TOKEN
+      token=$(sed -n "s/^$line=//p" "$file" | tail -n 1 | tr -d ' \r')
+      if [ -z "$token" ] || ! printf '%s' "$token" | in_vault "$as_root"'vault write -field=policies auth/token/lookup token=- 2> /dev/null' | grep -Eq "(\[|[[:space:]])$project-$use(\]|[[:space:]]|$)"; then
+        token=$(in_vault "$as_root"'vault token create -orphan -no-default-policy -policy="$1" -ttl=87600h -display-name="$1" -field=token' "$project-$use")
+      fi
       [ -n "$token" ] || die "no access key was made. $file was left as it was."
-      echo "VAULT_${use%%:*}_TOKEN=$token"
+      echo "$line=$token"
     done
   } >> "$new"
   cat "$new" > "$file" # the file keeps its owner and its rights
@@ -152,7 +178,7 @@ P' "$project" || die "the access rules were not made"
 case ${1:-} in
   up) up "${2:-}";;
   unlock|status) "$1";;
-  project) project "${2:-}" "${3:-}";;
+  project) shift; [ $# -ge 2 ] || die "dev-vault.sh project NAME FILE [WHO=SETTING,SETTING ...]"; project "$@";;
   stop) compose stop;;
   *) sed -n '2,/^set -eu/p' "$0" | sed '$d; s/^# \{0,1\}//'; exit 1;;
 esac

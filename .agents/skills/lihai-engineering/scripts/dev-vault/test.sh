@@ -46,6 +46,16 @@ for use in APP START; do
   check "another project reaches none of it ($use)" '[ "$(ask two $use GET data/one/settings/a)$(ask two $use POST data/one/settings/a)$(ask two $use GET data/one/people/q)$(ask two $use GET metadata/one/people/?list=true)$(ask two $use GET metadata/?list=true)" = 403403403403403 ]'
 done
 
+# Running parts that read a few settings themselves. The keys that are there stay.
+for a in a b c; do ask one APP POST "data/one/settings/$a" > /dev/null; done
+kept=$(line one VAULT_APP_TOKEN)
+run project one "$tmp/one.env" app=a sign-in=b,c
+check "readers are added: the project's keys and secrets stay as they were" '[ $status -eq 0 ] && [ "$(line one VAULT_APP_TOKEN)" = "$kept" ] && [ "$(ask one START GET data/one/settings/a)" = 200 ] && [ "$(line one MINE)" = kept ]'
+check "the running project reads the one setting named for it, and still writes all" '[ "$(ask one APP GET data/one/settings/a)$(ask one APP GET data/one/settings/b)$(ask one APP POST data/one/settings/a)$(ask one APP POST data/one/settings/b)$(ask one APP DELETE data/one/settings/a)" = 200403200200403 ]'
+check "another part reads its own two, and nothing else" '[ "$(ask one SIGN_IN GET data/one/settings/b)$(ask one SIGN_IN GET metadata/one/settings/c)$(ask one SIGN_IN GET data/one/settings/a)$(ask one SIGN_IN POST data/one/settings/b)$(ask one SIGN_IN GET data/one/people/q)$(ask one SIGN_IN GET data/two/settings/a)" = 200200403403403403 ]'
+cp "$tmp/one.env" "$tmp/before"; run project one "$tmp/one.env" 'app=../two'
+check "a setting that is not a plain word is refused, and nothing changes" '[ $status -ne 0 ] && cmp -s "$tmp/one.env" "$tmp/before"'
+
 inside() { docker run --rm --network "$1" --entrypoint wget hashicorp/vault:2.2.3 -qO- "http://dev-vault:8200/v1/sys/health" 2> /dev/null; }
 check "a project's containers reach it by name" 'inside $name-one | grep -q "\"sealed\":false"'
 docker restart "$name" > /dev/null; opens || true

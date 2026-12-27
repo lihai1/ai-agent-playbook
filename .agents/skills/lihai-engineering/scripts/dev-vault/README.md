@@ -5,6 +5,7 @@ HashiCorp Vault in a container of its own. It keeps its secrets over restarts, a
 ```sh
 sh dev-vault.sh up auto                  # or: up manual. The person chooses, see below
 sh dev-vault.sh project shop ~/shop/.env # access for one project, written into its settings file
+sh dev-vault.sh project shop ~/shop/.env app=payments mailer=mail # and a running part reads a setting itself
 sh dev-vault.sh status
 ```
 
@@ -37,7 +38,16 @@ In both, whoever can use Docker on the computer can read the administration key 
 
 `settings/` is what the project itself needs, such as the key of a service. `people/` is what its users gave it, each under their own name; that one user sees only their own is the project's work. The project loads its settings when it starts, and says clearly when the Vault is locked or missing.
 
-Running `project` again makes new access keys. The ones before stay valid, so when one leaked, cancel it in the Vault.
+### A setting that counts at once
+
+By default nothing that runs can read `settings/`, so a new value counts from the next start. When it must count at once, name who reads what, and only what that part needs:
+
+- `app=payments`: the running project may also read `settings/payments`.
+- `mailer=mail,sms`: another part gets a key of its own, `VAULT_MAILER_TOKEN`, that reads these two and nothing else.
+
+Prefer a part of its own for whatever is not needed by the program that faces the internet. The part reads the value when it uses it and keeps no copy.
+
+Running `project` again sets the rights to exactly what the command says, so repeat the readers. Secrets stay, and so do the keys that work. When a key leaked, cancel it in the Vault and run `project` again: it makes a new one.
 
 ## What must not happen
 
